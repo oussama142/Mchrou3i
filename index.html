@@ -8,45 +8,54 @@
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}
 :root{--green:#0B3D2E;--gold:#C9A227;--cream:#FFF8E7}
-body{background:var(--cream);color:#222}
-header{background:var(--green);color:#fff;padding:12px 16px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10;border-bottom:3px solid var(--gold);box-shadow:0 4px 16px #0003}
-.menu-btn{font-size:26px;background:none;border:0;color:#fff;cursor:pointer}
-.logo{width:66px;height:66px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;cursor:pointer;flex-shrink:0;border:3px solid var(--gold);outline:2px solid var(--gold);outline-offset:3px}
-.logo b{font-size:24px;font-weight:900}.logo b i{color:var(--gold);font-style:normal}
-.logo small{font-size:6px;letter-spacing:1px;color:var(--gold);margin-top:2px}
-.head-t h1{font-size:20px}.head-t p{font-size:11px;letter-spacing:2px;color:var(--gold)}
-.langs{display:flex;gap:6px;flex-wrap:wrap;padding:10px;background:#fff;border-bottom:2px solid var(--gold)}
-.langs button{flex:1;min-width:62px;padding:11px 4px;border:2px solid var(--green);background:#fff;border-radius:20px;font-weight:800;cursor:pointer}
-.langs button.active{background:var(--green);color:#fff}
-nav{position:fixed;top:0;right:-280px;width:280px;height:100%;background:var(--green);color:#fff;transition:.3s;z-index:20;padding:20px}
+body{background:var(--cream);color:#1a1a1a}
+header{background:#fff;padding:14px 18px;display:flex;align-items:center;gap:12px;position:sticky;top:0;z-index:10;border-bottom:1px solid #eee}
+.menu{font-size:26px;background:none;border:0;cursor:pointer;color:var(--green)}
+.logo{width:62px;height:62px;border-radius:50%;background:var(--green);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;line-height:1;cursor:pointer;border:3px solid var(--gold);outline:2px solid var(--gold);outline-offset:3px;flex-shrink:0}
+.logo b{font-size:22px}.logo b i{color:var(--gold);font-style:normal}.logo small{font-size:6px;letter-spacing:1px;color:var(--gold);margin-top:2px}
+.head h1{font-size:20px;color:var(--green)}.head p{font-size:10px;letter-spacing:2px;color:var(--gold)}
+.langs{display:flex;gap:6px;padding:10px;background:#fff;border-bottom:1px solid #eee}
+.langs button{flex:1;padding:11px 2px;border:1.5px solid #ddd;background:#fff;border-radius:20px;font-weight:800;cursor:pointer}
+.langs button.active{background:var(--green);color:#fff;border-color:var(--green)}
+nav{position:fixed;top:0;right:-280px;width:280px;height:100%;background:var(--green);color:#fff;transition:.3s;z-index:20;padding:22px}
 nav.open{right:0}nav h3{color:var(--gold);margin-bottom:14px}
 nav button{display:block;width:100%;text-align:right;background:transparent;border:0;color:#fff;padding:13px 8px;font-size:16px;border-bottom:1px solid #ffffff22;cursor:pointer}
 .overlay{position:fixed;inset:0;background:#0008;display:none;z-index:15}.overlay.show{display:block}
-main{padding:16px;max-width:900px;margin:auto}
+main{padding:18px;max-width:920px;margin:auto}
 .page{display:none}.page.active{display:block}
-.card{background:#fff;border:1.5px solid #C9A22744;border-radius:20px;padding:16px;margin-bottom:14px;box-shadow:0 8px 24px #0B3D2E11}
-.card h2,.card h3{color:var(--green);margin-bottom:8px}
-.badge{display:inline-block;background:var(--gold);color:#fff;padding:5px 11px;border-radius:20px;font-size:12px;font-weight:800}
-input,textarea,select{width:100%;padding:12px;border:1.5px solid #ddd;border-radius:12px;margin:8px 0;font-size:15px;background:#fff}
-textarea{resize:vertical;min-height:90px}
-.btn{background:var(--green);color:#fff;border:0;padding:13px;border-radius:12px;font-weight:800;width:100%;cursor:pointer;font-size:16px;box-shadow:0 4px 12px #0B3D2E22}
+.hero{background:var(--green);color:#fff;border-radius:24px;padding:26px 20px;text-align:center;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;width:180px;height:180px;border:2px solid #C9A22744;border-radius:50%;top:-60px;left:-60px}
+.hero h2{font-size:26px;margin-bottom:8px}.hero p{opacity:.85;font-size:14px;line-height:1.7}
+.hero .badge{display:inline-block;background:var(--gold);color:#fff;padding:6px 14px;border-radius:20px;font-size:12px;font-weight:800;margin-top:12px}
+.stats{display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:10px;margin:14px 0}
+.stat{background:#fff;border-radius:16px;padding:14px;text-align:center;border:1px solid #eee}
+.stat b{font-size:22px;color:var(--green);display:block}.stat span{font-size:12px;color:#888}
+.icons{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin:14px 0}
+.icon-card{background:#fff;border-radius:20px;padding:18px 8px;text-align:center;cursor:pointer;border:1px solid #eee;transition:.2s}
+.icon-card:active{transform:scale(.97)}
+.icon-circle{width:56px;height:56px;border-radius:50%;margin:0 auto 10px;display:flex;align-items:center;justify-content:center;font-size:22px;font-weight:900;color:#fff}
+.icon-card h3{font-size:14px;color:var(--green);margin-bottom:4px}.icon-card p{font-size:11px;color:#999}
+.card{background:#fff;border-radius:20px;padding:18px;margin-bottom:14px;border:1px solid #eee}
+.card h2{color:var(--green);margin-bottom:8px}
+input,textarea,select{width:100%;padding:13px;border:1.5px solid #e5e5e5;border-radius:14px;margin:8px 0;font-size:15px;background:#fcfcfc}
+textarea{min-height:100px;resize:vertical}
+.btn{background:var(--green);color:#fff;border:0;padding:14px;border-radius:14px;font-weight:800;width:100%;cursor:pointer;font-size:16px}
 .btn.gold{background:var(--gold)}.btn.out{background:#fff;color:var(--green);border:2px solid var(--green)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.small{font-size:13px;color:#666;line-height:1.6}
-.top{display:flex;justify-content:space-between;align-items:center;gap:10px}
-.pill{background:var(--cream);border:1px solid var(--gold);padding:6px 10px;border-radius:20px;font-size:12px}
-.fav{float:left;font-size:20px;background:none;border:0;cursor:pointer}
+.pill{background:var(--cream);border:1px solid var(--gold);padding:5px 10px;border-radius:20px;font-size:12px}
+.badge2{background:var(--gold);color:#fff;padding:5px 11px;border-radius:20px;font-size:12px;font-weight:800}
+.small{font-size:13px;color:#777;line-height:1.7}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .modal{position:fixed;inset:0;background:#0008;display:none;align-items:center;justify-content:center;z-index:30;padding:16px}
-.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:440px;border-radius:18px;padding:18px;max-height:90vh;overflow:auto}
-footer{text-align:center;padding:20px;color:#777;font-size:13px}
-@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:440px;border-radius:20px;padding:18px;max-height:90vh;overflow:auto}
+footer{text-align:center;padding:22px;color:#999;font-size:12px}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr}.icons{grid-template-columns:1fr 1fr}.grid2{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <header>
-<button class="menu-btn" onclick="toggleNav()">☰</button>
+<button class="menu" onclick="toggleNav()">☰</button>
 <div class="logo" id="logoBtn"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div>
-<div class="head-t"><h1>Mchrou3i</h1><p>MEIN PROJEKT</p></div>
+<div class="head"><h1>Mchrou3i</h1><p>MEIN PROJEKT</p></div>
 <div style="margin-inline-start:auto"><span class="pill" id="userPill">ضيف</span></div>
 </header>
 <div class="langs">
@@ -57,59 +66,68 @@ footer{text-align:center;padding:20px;color:#777;font-size:13px}
 <button onclick="setLang('es')" id="l-es">Español</button>
 </div>
 <div class="overlay" id="overlay" onclick="toggleNav()"></div>
-<nav id="sideNav">
-<h3>Mchrou3i • MEIN PROJEKT</h3>
-<button onclick="showPage('home')"><span data-t="home">الرئيسية</span></button>
-<button onclick="showPage('projects')"><span data-t="projects">المشاريع</span></button>
-<button onclick="showPage('inventions')"><span data-t="inventions">الاختراعات</span></button>
-<button onclick="showPage('categories')"><span data-t="cats">التصنيفات</span></button>
-<button onclick="showPage('contracts')"><span data-t="contracts">الاتفاقات</span></button>
-<button onclick="showPage('favs')"><span data-t="favs">المفضلة</span></button>
-<button onclick="showPage('activity')"><span data-t="activity">النشاط</span></button>
-<button onclick="showPage('support')"><span data-t="support">الدعم</span></button>
-<button onclick="showPage('account')"><span data-t="account">حسابي</span></button>
-</nav>
+<nav id="sideNav"><h3>Mchrou3i • MEIN PROJEKT</h3>
+<button onclick="showPage('home')">الرئيسية</button>
+<button onclick="showPage('projects')">المشاريع</button>
+<button onclick="showPage('add')">نشر مشروع</button>
+<button onclick="showPage('inventions')">الاختراعات</button>
+<button onclick="showPage('categories')">التصنيفات</button>
+<button onclick="showPage('contracts')">الاتفاقات</button>
+<button onclick="showPage('favs')">المفضلة</button>
+<button onclick="showPage('activity')">النشاط</button>
+<button onclick="showPage('support')">الدعم</button>
+<button onclick="showPage('account')">حسابي</button></nav>
+
 <main>
+<!-- HOME CLEAN -->
 <section id="home" class="page active">
-<div class="card"><div class="top"><h2 data-t="welcome">مرحبا بك في مشروعي</h2><span class="badge">مجاني • نظيف • حقيقي</span></div><p class="small" data-t="welcome2">منصة مجانية لعرض المشاريع والاختراعات والتواصل. بدون مال، بدون عمولة، بدون اشتراك.</p><br>
-<div class="grid"><div class="card" style="margin:0"><h3 id="cProjects">0</h3><p data-t="tProjects">مشروع</p></div><div class="card" style="margin:0"><h3 id="cInv">0</h3><p data-t="tInv">اختراع</p></div><div class="card" style="margin:0"><h3 id="cContracts">0</h3><p data-t="tContracts">اتفاق</p></div><div class="card" style="margin:0"><h3 id="cUsers">0</h3><p data-t="tUsers">مستخدم</p></div></div></div>
-<div class="card"><h2 data-t="addProject">أنشر مشروعك</h2><p class="small" data-t="limitInfo">أقصى حد: 3 مشاريع لكل حساب • الوصف 500 حرف كحد أقصى • بدون روابط</p><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="500" placeholder="وصف المشروع - 500 حرف كحد أقصى"></textarea><input id="pCity" placeholder="المدينة"><button class="btn" onclick="addProject()" data-t="publish">نشر المشروع</button></div>
-<div class="card"><h2 data-t="latest">أحدث المشاريع</h2><div id="homeList"></div></div>
+<div class="hero"><h2>مرحبا بك في مشروعي</h2><p>منصة مجانية، نظيفة وحقيقية.<br>اعرض مشروعك، اكتشف الاختراعات، وتواصل بلا حدود.</p><span class="badge">مجاني • بدون مال • بدون عمولة</span></div>
+<div class="stats"><div class="stat"><b id="cProjects">0</b><span>مشروع</span></div><div class="stat"><b id="cInv">0</b><span>اختراع</span></div><div class="stat"><b id="cContracts">0</b><span>اتفاق</span></div><div class="stat"><b id="cUsers">0</b><span>مستخدم</span></div></div>
+<div class="icons">
+<div class="icon-card" onclick="showPage('projects')"><div class="icon-circle" style="background:#0B3D2E">P</div><h3>المشاريع</h3><p>اكتشف الكل</p></div>
+<div class="icon-card" onclick="showPage('add')"><div class="icon-circle" style="background:#C9A227">+</div><h3>نشر مشروع</h3><p>أضف مشروعك</p></div>
+<div class="icon-card" onclick="showPage('inventions')"><div class="icon-circle" style="background:#1A7A5A">I</div><h3>الاختراعات</h3><p>أفكار جديدة</p></div>
+<div class="icon-card" onclick="showPage('categories')"><div class="icon-circle" style="background:#2B4A3E">#</div><h3>التصنيفات</h3><p>14 تصنيف</p></div>
+<div class="icon-card" onclick="showPage('contracts')"><div class="icon-circle" style="background:#8A6D1B">C</div><h3>الاتفاقات</h3><p>10 كحد أقصى</p></div>
+<div class="icon-card" onclick="showPage('favs')"><div class="icon-circle" style="background:#B42318">♥</div><h3>المفضلة</h3><p>ما أعجبك</p></div>
+<div class="icon-card" onclick="showPage('activity')"><div class="icon-circle" style="background:#3B3B3B">•</div><h3>النشاط</h3><p>إشعاراتك</p></div>
+<div class="icon-card" onclick="showPage('support')"><div class="icon-circle" style="background:#0B3D2E">?</div><h3>الدعم</h3><p>نحن معك</p></div>
+<div class="icon-card" onclick="showPage('account')"><div class="icon-circle" style="background:#C9A227">A</div><h3>حسابي</h3><p>خاص بك</p></div>
+</div>
+<div class="card"><h2>أحدث المشاريع</h2><div id="homeList"><p class="small">لا توجد مشاريع بعد</p></div><br><button class="btn out" onclick="showPage('projects')">عرض كل المشاريع</button></div>
 </section>
+
+<!-- PROJECTS ONLY -->
 <section id="projects" class="page">
-<div class="card"><h2 data-t="projects">المشاريع</h2><input id="searchP" oninput="renderProjects()" placeholder="بحث..."><select id="filterCat" onchange="renderProjects()"><option value="">كل التصنيفات</option></select></div>
+<div class="card"><h2>المشاريع</h2><input id="searchP" oninput="renderProjects()" placeholder="بحث..."><select id="filterCat" onchange="renderProjects()"><option value="">كل التصنيفات</option></select></div>
 <div id="projectList"></div>
 </section>
-<section id="inventions" class="page">
-<div class="card"><h2 data-t="inventions">الاختراعات</h2><p class="small" data-t="invInfo">مولد أفكار + نقاط الابتكار. شارك فكرتك واحصل على تقييم.</p><input id="iTitle" placeholder="اسم الاختراع"><textarea id="iDesc" maxlength="500" placeholder="وصف الاختراع"></textarea><button class="btn gold" onclick="addInvention()" data-t="publishInv">نشر الاختراع</button></div>
-<div id="invList"></div>
+
+<!-- ADD ONLY -->
+<section id="add" class="page">
+<div class="card"><h2>أنشر مشروعك</h2><p class="small">3 مشاريع كحد أقصى • الوصف 500 حرف • بدون روابط</p><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="500" placeholder="وصف المشروع"></textarea><input id="pCity" placeholder="المدينة"><button class="btn" onclick="addProject()">نشر المشروع</button></div>
+<div class="card"><h2>أنشر اختراعك</h2><input id="iTitle" placeholder="اسم الاختراع"><textarea id="iDesc" maxlength="500" placeholder="وصف الاختراع"></textarea><button class="btn gold" onclick="addInvention()">نشر الاختراع</button></div>
 </section>
-<section id="categories" class="page">
-<div class="card"><h2 data-t="cats">التصنيفات - 14</h2><p class="small">اضغط على أي تصنيف لعرض مشاريعه</p></div>
-<div id="catGrid" class="grid"></div>
-</section>
-<section id="contracts" class="page">
-<div class="card"><h2 data-t="contracts">الاتفاقات</h2><p class="small" data-t="contractInfo">أقصى حد: 10 اتفاقات. اتفاق شفاف بين الطرفين، بدون مال داخل المنصة.</p><input id="ctTitle" placeholder="عنوان الاتفاق"><textarea id="ctDesc" maxlength="500" placeholder="تفاصيل الاتفاق"></textarea><button class="btn" onclick="addContract()" data-t="createContract">إنشاء اتفاق</button></div>
-<div id="contractList"></div>
-</section>
-<section id="favs" class="page"><div class="card"><h2 data-t="favs">المفضلة</h2><div id="favList"></div></div></section>
-<section id="activity" class="page"><div class="card"><h2 data-t="activity">النشاط والإشعارات</h2><div id="notifList"><p class="small">لا توجد إشعارات بعد - 0</p></div></div></section>
-<section id="support" class="page">
-<div class="card"><h2 data-t="support">الدعم</h2><p class="small">راسلنا، نجيبك بسرعة. الرسائل غير محدودة.</p><textarea id="supMsg" placeholder="اكتب رسالتك..."></textarea><button class="btn" onclick="sendSupport()" data-t="send">إرسال</button><div id="supList"></div></div>
-</section>
+
+<!-- INVENTIONS ONLY -->
+<section id="inventions" class="page"><div class="card"><h2>الاختراعات</h2><p class="small">نقاط الابتكار لكل فكرة</p></div><div id="invList"></div></section>
+
+<!-- CATS ONLY -->
+<section id="categories" class="page"><div class="card"><h2>التصنيفات - 14</h2><p class="small">كل تصنيف صفحة بوحدها</p></div><div id="catGrid" class="grid2"></div></section>
+
+<!-- CONTRACTS ONLY -->
+<section id="contracts" class="page"><div class="card"><h2>الاتفاقات</h2><p class="small">10 اتفاقات كحد أقصى • بدون مال داخل المنصة</p><input id="ctTitle" placeholder="عنوان الاتفاق"><textarea id="ctDesc" maxlength="500" placeholder="تفاصيل الاتفاق"></textarea><button class="btn" onclick="addContract()">إنشاء اتفاق</button></div><div id="contractList"></div></section>
+
+<section id="favs" class="page"><div class="card"><h2>المفضلة</h2><div id="favList"></div></div></section>
+<section id="activity" class="page"><div class="card"><h2>النشاط</h2><p class="small">لا توجد إشعارات بعد - 0</p></div></section>
+<section id="support" class="page"><div class="card"><h2>الدعم</h2><p class="small">الرسائل غير محدودة</p><textarea id="supMsg" placeholder="اكتب رسالتك..."></textarea><button class="btn" onclick="sendSupport()">إرسال</button><div id="supList"></div></div></section>
 <section id="account" class="page">
-<div class="card"><h2 data-t="account">حسابي</h2><p class="small" data-t="privateInfo">حسابك خاص بك وحدك. المشاريع والاختراعات هي فقط ما يراه الجميع.</p><input id="uName" placeholder="الاسم"><input id="uEmail" placeholder="البريد الإلكتروني"><input id="uCity" placeholder="المدينة"><button class="btn" onclick="saveProfile()" data-t="save">حفظ حسابي</button><br><br><button class="btn out" onclick="logout()" data-t="logout">تسجيل الخروج</button></div>
-<div class="card"><h3 data-t="myProjects">مشاريعي</h3><div id="myList"></div></div>
+<div class="card"><h2>حسابي</h2><p class="small">حسابك خاص بك وحدك. المشاريع فقط هي العامة.</p><input id="uName" placeholder="الاسم"><input id="uEmail" placeholder="البريد"><input id="uCity" placeholder="المدينة"><button class="btn" onclick="saveProfile()">حفظ حسابي</button><br><br><button class="btn out" onclick="logout()">تسجيل الخروج</button></div>
+<div class="card"><h3>مشاريعي</h3><div id="myList"></div></div>
 </section>
 <section id="admin" class="page">
-<div class="card"><h2>لوحة المدير - Admin</h2><p class="small">تحكم في الحدود والبلاغات والمستخدمين</p>
-<div class="grid"><div class="card" style="margin:0"><h3 id="aProjects">0</h3><p>المشاريع</p></div><div class="card" style="margin:0"><h3 id="aUsers">0</h3><p>المستخدمون</p></div></div>
-<label>أقصى مشاريع لكل حساب</label><input id="limProj" type="number" value="3">
-<label>أقصى اتفاقات</label><input id="limCont" type="number" value="10">
-<label>أقصى وصف (حرف)</label><input id="limDesc" type="number" value="500">
-<button class="btn gold" onclick="saveLimits()">حفظ الحدود</button></div>
+<div class="card"><h2>لوحة المدير</h2><label>أقصى مشاريع</label><input id="limProj" type="number" value="3"><label>أقصى اتفاقات</label><input id="limCont" type="number" value="10"><label>أقصى وصف</label><input id="limDesc" type="number" value="500"><button class="btn gold" onclick="saveLimits()">حفظ الحدود</button></div>
 <div class="card"><h3>كل المشاريع</h3><div id="adminList"></div></div>
-<div class="card"><h3>البلاغات</h3><div id="reportList"><p class="small">لا توجد بلاغات</p></div></div>
 </section>
 </main>
 <footer>Mchrou3i • MEIN PROJEKT • مجاني ونظيف • 2026</footer>
@@ -121,105 +139,35 @@ const SUPABASE_KEY="PUT_YOUR_SUPABASE_ANON_KEY_HERE";
 const sb=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);
 let currentUser=JSON.parse(localStorage.getItem("mch_user")||"null");
 let projects=[],inventions=[],contracts=[],favs=JSON.parse(localStorage.getItem("mch_favs")||"[]");
-let limits={proj:3,cont:10,desc:500};
-let clicks=0,currentProj=null;
+let limits={proj:3,cont:10,desc:500};let clicks=0;
 const CATS=["مبرمجون","فلاحة","تكنولوجيا واختراعات","حرفيون","نساء","أكل ومقاهي","تجارة","تعليم","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"];
-const T={
-ar:{home:"الرئيسية",projects:"المشاريع",inventions:"الاختراعات",cats:"التصنيفات",contracts:"الاتفاقات",favs:"المفضلة",activity:"النشاط",support:"الدعم",account:"حسابي",welcome:"مرحبا بك في مشروعي",welcome2:"منصة مجانية لعرض المشاريع والاختراعات والتواصل. بدون مال، بدون عمولة، بدون اشتراك.",addProject:"أنشر مشروعك",limitInfo:"أقصى حد: 3 مشاريع لكل حساب • الوصف 500 حرف كحد أقصى • بدون روابط",publish:"نشر المشروع",latest:"أحدث المشاريع",tProjects:"مشروع",tInv:"اختراع",tContracts:"اتفاق",tUsers:"مستخدم",invInfo:"مولد أفكار + نقاط الابتكار. شارك فكرتك واحصل على تقييم.",publishInv:"نشر الاختراع",contractInfo:"أقصى حد: 10 اتفاقات. اتفاق شفاف بين الطرفين، بدون مال داخل المنصة.",createContract:"إنشاء اتفاق",save:"حفظ حسابي",logout:"تسجيل الخروج",myProjects:"مشاريعي",privateInfo:"حسابك خاص بك وحدك. المشاريع والاختراعات هي فقط ما يراه الجميع.",send:"إرسال"},
-fr:{home:"Accueil",projects:"Projets",inventions:"Inventions",cats:"Catégories",contracts:"Accords",favs:"Favoris",activity:"Activité",support:"Support",account:"Mon compte",welcome:"Bienvenue sur Mchrou3i",welcome2:"Plateforme gratuite pour projets et inventions. Sans argent, sans commission.",addProject:"Publier mon projet",limitInfo:"Max: 3 projets par compte • Description 500 caractères • Sans liens",publish:"Publier le projet",latest:"Derniers projets",tProjects:"projets",tInv:"inventions",tContracts:"accords",tUsers:"utilisateurs",invInfo:"Générateur d'idées + score d'innovation.",publishInv:"Publier l'invention",contractInfo:"Max: 10 accords. Accord transparent, sans argent sur la plateforme.",createContract:"Créer un accord",save:"Enregistrer",logout:"Déconnexion",myProjects:"Mes projets",privateInfo:"Votre compte est privé. Seuls projets et inventions sont publics.",send:"Envoyer"},
-en:{home:"Home",projects:"Projects",inventions:"Inventions",cats:"Categories",contracts:"Agreements",favs:"Favorites",activity:"Activity",support:"Support",account:"My account",welcome:"Welcome to Mchrou3i",welcome2:"Free platform for projects and inventions. No money, no commission.",addProject:"Publish my project",limitInfo:"Max: 3 projects per account • Description 500 chars • No links",publish:"Publish project",latest:"Latest projects",tProjects:"projects",tInv:"inventions",tContracts:"agreements",tUsers:"users",invInfo:"Idea generator + innovation score.",publishInv:"Publish invention",contractInfo:"Max: 10 agreements. Transparent, no money inside platform.",createContract:"Create agreement",save:"Save",logout:"Logout",myProjects:"My projects",privateInfo:"Your account is private. Only projects and inventions are public.",send:"Send"},
-de:{home:"Start",projects:"Projekte",inventions:"Erfindungen",cats:"Kategorien",contracts:"Vereinbarungen",favs:"Favoriten",activity:"Aktivität",support:"Support",account:"Mein Konto",welcome:"Willkommen bei Mein Projekt",welcome2:"Kostenlose Plattform für Projekte und Erfindungen. Kein Geld, keine Provision.",addProject:"Mein Projekt veröffentlichen",limitInfo:"Max: 3 Projekte pro Konto • Beschreibung 500 Zeichen • Keine Links",publish:"Projekt veröffentlichen",latest:"Neueste Projekte",tProjects:"Projekte",tInv:"Erfindungen",tContracts:"Vereinbarungen",tUsers:"Benutzer",invInfo:"Ideengenerator + Innovationsscore.",publishInv:"Erfindung veröffentlichen",contractInfo:"Max: 10 Vereinbarungen. Transparent, kein Geld auf der Plattform.",createContract:"Vereinbarung erstellen",save:"Speichern",logout:"Abmelden",myProjects:"Meine Projekte",privateInfo:"Dein Konto ist privat. Nur Projekte und Erfindungen sind öffentlich.",send:"Senden"},
-es:{home:"Inicio",projects:"Proyectos",inventions:"Inventos",cats:"Categorías",contracts:"Acuerdos",favs:"Favoritos",activity:"Actividad",support:"Ayuda",account:"Mi cuenta",welcome:"Bienvenido a Mchrou3i",welcome2:"Plataforma gratuita para proyectos e inventos. Sin dinero, sin comisión.",addProject:"Publicar mi proyecto",limitInfo:"Máx: 3 proyectos por cuenta • Descripción 500 caracteres • Sin enlaces",publish:"Publicar proyecto",latest:"Últimos proyectos",tProjects:"proyectos",tInv:"inventos",tContracts:"acuerdos",tUsers:"usuarios",invInfo:"Generador de ideas + puntuación de innovación.",publishInv:"Publicar invento",contractInfo:"Máx: 10 acuerdos. Transparente, sin dinero en la plataforma.",createContract:"Crear acuerdo",save:"Guardar",logout:"Cerrar sesión",myProjects:"Mis proyectos",privateInfo:"Tu cuenta es privada. Solo proyectos e inventos son públicos.",send:"Enviar"}
-};
 let lang=localStorage.getItem("mch_lang")||"ar";
-function setLang(l){lang=l;localStorage.setItem("mch_lang",l);document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";document.querySelectorAll(".langs button").forEach(b=>b.classList.remove("active"));document.getElementById("l-"+l).classList.add("active");document.querySelectorAll("[data-t]").forEach(e=>{let k=e.getAttribute("data-t");if(T[lang]&&T[lang][k])e.textContent=T[lang][k]});renderCats();renderProjects();}
+function setLang(l){lang=l;localStorage.setItem("mch_lang",l);document.documentElement.lang=l;document.documentElement.dir=l==="ar"?"rtl":"ltr";document.querySelectorAll(".langs button").forEach(b=>b.classList.remove("active"));document.getElementById("l-"+l).classList.add("active");}
 function toggleNav(){document.getElementById("sideNav").classList.toggle("open");document.getElementById("overlay").classList.toggle("show");}
-function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.getElementById(id).classList.add("active");toggleNav();window.scrollTo(0,0);if(id==="account")loadMy();if(id==="admin")loadAdmin();}
-function renderCats(){
-let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");
-sel.innerHTML="";f.innerHTML='<option value="">كل التصنيفات</option>';
-CATS.forEach(c=>{let o=document.createElement("option");o.value=c;o.textContent=c;sel.appendChild(o);let o2=o.cloneNode(true);f.appendChild(o2);});
-let g=document.getElementById("catGrid");g.innerHTML="";
-CATS.forEach(c=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<h3>"+c+"</h3><p class='small'>"+n+" مشروع</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showPage("projects");renderProjects();};g.appendChild(d);});
-}
-async function loadData(){
-try{let r=await sb.from("projects").select("*").order("created_at",{ascending:false});if(r.data)projects=r.data;}catch(e){projects=[];}
-try{let r=await sb.from("inventions").select("*").order("created_at",{ascending:false});if(r.data)inventions=r.data;}catch(e){inventions=[];}
-try{let r=await sb.from("contracts").select("*").order("created_at",{ascending:false});if(r.data)contracts=r.data;}catch(e){contracts=[];}
-document.getElementById("cProjects").textContent=projects.length;
-document.getElementById("cInv").textContent=inventions.length;
-document.getElementById("cContracts").textContent=contracts.length;
-document.getElementById("cUsers").textContent="0";
-renderProjects();renderInventions();renderContracts();renderCats();
-}
-function cardProject(p){
-let isFav=favs.includes(p.id);
-return '<div class="card"><button class="fav" onclick="event.stopPropagation();toggleFav(\''+p.id+'\')">'+(isFav?"♥":"♡")+'</button><h3>'+escapeHtml(p.title||"")+'</h3><span class="badge">'+escapeHtml(p.category||"")+'</span> <span class="pill">'+escapeHtml(p.city||"")+'</span><p class="small" style="margin-top:8px">'+escapeHtml((p.description||"").slice(0,180))+'</p><br><button class="btn out" onclick="openProject(\''+p.id+'\')">عرض التفاصيل</button></div>';
-}
-function renderProjects(){
-let q=(document.getElementById("searchP").value||"").toLowerCase();
-let cat=document.getElementById("filterCat").value;
-let list=projects.filter(p=>(!cat||p.category===cat)&&(!q||(p.title||"").toLowerCase().includes(q)));
-document.getElementById("projectList").innerHTML=list.length?list.map(cardProject).join(""):"<div class='card'><p class='small'>لا توجد مشاريع بعد - 0</p></div>";
-document.getElementById("homeList").innerHTML=projects.slice(0,3).map(cardProject).join("")||"<p class='small'>لا توجد مشاريع بعد</p>";
-}
-function renderInventions(){
-let score=(t,d)=>{let s=50;if((d||"").length>100)s+=20;if((t||"").length>5)s+=10;return Math.min(98,s);};
-document.getElementById("invList").innerHTML=inventions.length?inventions.map(i=>'<div class="card"><h3>'+escapeHtml(i.title||"")+'</h3><span class="badge">نقاط الابتكار: '+score(i.title,i.description)+'/100</span><p class="small" style="margin-top:8px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>لا توجد اختراعات بعد - 0</p></div>";
-}
-function renderContracts(){
-document.getElementById("contractList").innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+'</h3><p class="small">'+escapeHtml(c.description||"")+'</p><span class="pill">اتفاق</span></div>').join(""):"<div class='card'><p class='small'>لا توجد اتفاقات بعد - 0</p></div>";
-}
+function showPage(id){document.querySelectorAll(".page").forEach(p=>p.classList.remove("active"));document.getElementById(id).classList.add("active");let n=document.getElementById("sideNav");if(n.classList.contains("open"))toggleNav();window.scrollTo(0,0);if(id==="account")loadMy();if(id==="admin")loadAdmin();}
+function renderCats(){let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");sel.innerHTML="";f.innerHTML='<option value="">كل التصنيفات</option>';CATS.forEach(c=>{let o=document.createElement("option");o.value=c;o.textContent=c;sel.appendChild(o);let o2=o.cloneNode(true);f.appendChild(o2);});let g=document.getElementById("catGrid");g.innerHTML="";CATS.forEach(c=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<h3>"+c+"</h3><p class='small'>"+n+" مشروع</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showPage("projects");renderProjects();};g.appendChild(d);});}
+async function loadData(){try{let r=await sb.from("projects").select("*").order("created_at",{ascending:false});if(r.data)projects=r.data;}catch(e){}try{let r=await sb.from("inventions").select("*").order("created_at",{ascending:false});if(r.data)inventions=r.data;}catch(e){}try{let r=await sb.from("contracts").select("*").order("created_at",{ascending:false});if(r.data)contracts=r.data;}catch(e){}document.getElementById("cProjects").textContent=projects.length;document.getElementById("cInv").textContent=inventions.length;document.getElementById("cContracts").textContent=contracts.length;renderProjects();renderInventions();renderContracts();renderCats();}
+function cardProject(p){let isFav=favs.includes(p.id);return '<div class="card"><h3>'+escapeHtml(p.title||"")+'</h3><span class="badge2">'+escapeHtml(p.category||"")+'</span> <span class="pill">'+escapeHtml(p.city||"")+'</span><p class="small" style="margin-top:8px">'+escapeHtml((p.description||"").slice(0,180))+'</p><br><div style="display:flex;gap:8px"><button class="btn out" style="flex:1" onclick="openProject(\''+p.id+'\')">عرض التفاصيل</button><button class="btn out" style="width:50px" onclick="toggleFav(\''+p.id+'\')">'+(isFav?"♥":"♡")+'</button></div></div>';}
+function renderProjects(){let q=(document.getElementById("searchP").value||"").toLowerCase();let cat=document.getElementById("filterCat").value;let list=projects.filter(p=>(!cat||p.category===cat)&&(!q||(p.title||"").toLowerCase().includes(q)));document.getElementById("projectList").innerHTML=list.length?list.map(cardProject).join(""):"<div class='card'><p class='small'>لا توجد مشاريع بعد - 0</p></div>";document.getElementById("homeList").innerHTML=projects.slice(0,2).map(cardProject).join("")||"<p class='small'>لا توجد مشاريع بعد</p>";}
+function renderInventions(){let score=(t,d)=>{let s=50;if((d||"").length>100)s+=20;if((t||"").length>5)s+=10;return Math.min(98,s);};document.getElementById("invList").innerHTML=inventions.length?inventions.map(i=>'<div class="card"><h3>'+escapeHtml(i.title||"")+'</h3><span class="badge2">نقاط الابتكار: '+score(i.title,i.description)+'/100</span><p class="small" style="margin-top:8px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>لا توجد اختراعات بعد - 0</p></div>";}
+function renderContracts(){document.getElementById("contractList").innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+'</h3><p class="small">'+escapeHtml(c.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>لا توجد اتفاقات بعد - 0</p></div>";}
 function escapeHtml(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 function hasLink(s){return /(http|www\.|\.com|\.ma)/i.test(s||"");}
-async function ensureUser(){
-if(!currentUser){let name=prompt("اسمك؟")||"ضيف";let email=prompt("بريدك؟")||("user"+Date.now()+"@mchrou3i.com");currentUser={name,email,city:""};localStorage.setItem("mch_user",JSON.stringify(currentUser));}
-document.getElementById("userPill").textContent=currentUser.name||"ضيف";
-document.getElementById("uName").value=currentUser.name||"";document.getElementById("uEmail").value=currentUser.email||"";document.getElementById("uCity").value=currentUser.city||"";
-return currentUser;
-}
-async function addProject(){
-let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();
-if(!t||!d)return alert("كمل الاسم والوصف");
-if(d.length>limits.desc)return alert("الوصف طويل");
-if(hasLink(t+d+city))return alert("ممنوع الروابط");
-let u=await ensureUser();
-let mine=projects.filter(p=>p.owner_email===u.email);
-if(mine.length>=limits.proj)return alert("وصلتي ل 3 مشاريع");
-let {data,error}=await sb.from("projects").insert([{title:t,description:d,category:cat,city:city,owner_email:u.email,owner_name:u.name}]).select();
-if(error)return alert("خطأ: "+error.message);
-document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";loadData();alert("تم نشر مشروعك ✅");
-}
-async function addInvention(){
-let t=document.getElementById("iTitle").value.trim();let d=document.getElementById("iDesc").value.trim();
-if(!t||!d)return alert("كمل الاسم والوصف");
-if(hasLink(t+d))return alert("ممنوع الروابط");
-let u=await ensureUser();
-let {error}=await sb.from("inventions").insert([{title:t,description:d,owner_email:u.email,owner_name:u.name}]);
-if(error)return alert(error.message);
-document.getElementById("iTitle").value="";document.getElementById("iDesc").value="";loadData();alert("تم نشر اختراعك ✅");
-}
-async function addContract(){
-let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();
-if(!t||!d)return alert("كمل العنوان والتفاصيل");
-if(contracts.length>=limits.cont)return alert("وصلتي ل 10 اتفاقات");
-let u=await ensureUser();
-let {error}=await sb.from("contracts").insert([{title:t,description:d,owner_email:u.email}]);
-if(error)return alert(error.message);
-loadData();alert("تم إنشاء الاتفاق ✅");
-}
+async function ensureUser(){if(!currentUser){let name=prompt("اسمك؟")||"ضيف";let email=prompt("بريدك؟")||("user"+Date.now()+"@mchrou3i.com");currentUser={name,email,city:""};localStorage.setItem("mch_user",JSON.stringify(currentUser));}document.getElementById("userPill").textContent=currentUser.name||"ضيف";document.getElementById("uName").value=currentUser.name||"";document.getElementById("uEmail").value=currentUser.email||"";document.getElementById("uCity").value=currentUser.city||"";return currentUser;}
+async function addProject(){let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();if(!t||!d)return alert("كمل الاسم والوصف");if(d.length>limits.desc)return alert("الوصف طويل");if(hasLink(t+d+city))return alert("ممنوع الروابط");let u=await ensureUser();if(projects.filter(p=>p.owner_email===u.email).length>=limits.proj)return alert("وصلتي ل 3 مشاريع");let {error}=await sb.from("projects").insert([{title:t,description:d,category:cat,city:city,owner_email:u.email,owner_name:u.name}]).select();if(error)return alert(error.message);document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";loadData();alert("تم نشر مشروعك ✅");showPage("projects");}
+async function addInvention(){let t=document.getElementById("iTitle").value.trim();let d=document.getElementById("iDesc").value.trim();if(!t||!d)return alert("كمل الاسم والوصف");if(hasLink(t+d))return alert("ممنوع الروابط");let u=await ensureUser();let {error}=await sb.from("inventions").insert([{title:t,description:d,owner_email:u.email,owner_name:u.name}]);if(error)return alert(error.message);document.getElementById("iTitle").value="";document.getElementById("iDesc").value="";loadData();alert("تم نشر اختراعك ✅");showPage("inventions");}
+async function addContract(){let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();if(!t||!d)return alert("كمل العنوان والتفاصيل");if(contracts.length>=limits.cont)return alert("وصلتي ل 10 اتفاقات");let u=await ensureUser();let {error}=await sb.from("contracts").insert([{title:t,description:d,owner_email:u.email}]);if(error)return alert(error.message);loadData();alert("تم إنشاء الاتفاق ✅");}
 function toggleFav(id){if(favs.includes(id))favs=favs.filter(x=>x!==id);else favs.push(id);localStorage.setItem("mch_favs",JSON.stringify(favs));renderProjects();renderFavs();}
 function renderFavs(){let list=projects.filter(p=>favs.includes(p.id));document.getElementById("favList").innerHTML=list.length?list.map(cardProject).join(""):"<p class='small'>لا توجد مفضلة بعد</p>";}
-function openProject(id){currentProj=projects.find(p=>p.id==id);if(!currentProj)return;document.getElementById("projDetail").innerHTML="<h2>"+escapeHtml(currentProj.title)+"</h2><span class='badge'>"+escapeHtml(currentProj.category||"")+"</span><p class='small' style='margin-top:10px'>"+escapeHtml(currentProj.description||"")+"</p><p class='small'>المدينة: "+escapeHtml(currentProj.city||"")+" • صاحب المشروع: "+escapeHtml(currentProj.owner_name||"")+"</p><br><button class='btn out' onclick=\"reportProject()\">إبلاغ</button>";document.getElementById("msgList").innerHTML="<p class='small'>الرسائل غير محدودة - ابدأ المحادثة</p>";document.getElementById("projModal").classList.add("show");}
+function openProject(id){let p=projects.find(x=>x.id==id);if(!p)return;document.getElementById("projDetail").innerHTML="<h2>"+escapeHtml(p.title)+"</h2><span class='badge2'>"+escapeHtml(p.category||"")+"</span><p class='small' style='margin-top:10px'>"+escapeHtml(p.description||"")+"</p><p class='small'>المدينة: "+escapeHtml(p.city||"")+" • صاحب المشروع: "+escapeHtml(p.owner_name||"")+"</p>";document.getElementById("msgList").innerHTML="<p class='small'>الرسائل غير محدودة</p>";document.getElementById("projModal").classList.add("show");}
 function closeModal(){document.getElementById("projModal").classList.remove("show");}
 function sendMsg(){let v=document.getElementById("msgInput").value.trim();if(!v)return;let d=document.createElement("div");d.className="card";d.textContent=v;document.getElementById("msgList").appendChild(d);document.getElementById("msgInput").value="";}
-function reportProject(){alert("تم إرسال البلاغ للمدير ✅");}
 function sendSupport(){let v=document.getElementById("supMsg").value.trim();if(!v)return;let d=document.createElement("div");d.className="card";d.textContent=v;document.getElementById("supList").appendChild(d);document.getElementById("supMsg").value="";alert("تم إرسال رسالتك ✅");}
 function saveProfile(){let n=document.getElementById("uName").value.trim();let e=document.getElementById("uEmail").value.trim();let c=document.getElementById("uCity").value.trim();currentUser={name:n,email:e,city:c};localStorage.setItem("mch_user",JSON.stringify(currentUser));document.getElementById("userPill").textContent=n||"ضيف";alert("تم حفظ حسابك ✅");}
 function logout(){localStorage.removeItem("mch_user");currentUser=null;document.getElementById("userPill").textContent="ضيف";alert("تم تسجيل الخروج");}
 function loadMy(){if(!currentUser)return;let mine=projects.filter(p=>p.owner_email===currentUser.email);document.getElementById("myList").innerHTML=mine.length?mine.map(cardProject).join(""):"<p class='small'>ليس لديك مشاريع بعد</p>";}
-function loadAdmin(){document.getElementById("aProjects").textContent=projects.length;document.getElementById("aUsers").textContent="0";document.getElementById("adminList").innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button class="btn" style="width:auto;padding:8px 12px;margin-top:8px" onclick="deleteProj(\''+p.id+'\')">حذف</button></div>').join("")||"لا توجد مشاريع";}
-async function deleteProj(id){if(!confirm("حذف هذا المشروع؟"))return;await sb.from("projects").delete().eq("id",id);loadData();loadAdmin();}
+function loadAdmin(){document.getElementById("adminList").innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button class="btn" style="width:auto;padding:8px 12px;margin-top:8px" onclick="deleteProj(\''+p.id+'\')">حذف</button></div>').join("")||"لا توجد مشاريع";}
+async function deleteProj(id){if(!confirm("حذف؟"))return;await sb.from("projects").delete().eq("id",id);loadData();loadAdmin();}
 function saveLimits(){limits.proj=+document.getElementById("limProj").value||3;limits.cont=+document.getElementById("limCont").value||10;limits.desc=+document.getElementById("limDesc").value||500;alert("تم حفظ الحدود ✅");}
 document.getElementById("logoBtn").addEventListener("click",()=>{clicks++;if(clicks>=5){clicks=0;document.getElementById("pinModal").classList.add("show");}setTimeout(()=>clicks=0,2000);});
 function checkPin(){if(document.getElementById("pinInput").value==="1234"){document.getElementById("pinModal").classList.remove("show");showPage("admin");}else alert("رمز خاطئ");}
