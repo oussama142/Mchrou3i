@@ -6,28 +6,34 @@
 <title>Mchrou3i - مشروعي</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#F6F7F5;color:#111}
-header{background:#0E7A5F;color:#fff;padding:14px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
-.logo{width:60px;height:60px;border-radius:50%;background:#FF7A1A;display:flex;align-items:center;justify-content:center;font-size:30px;cursor:pointer;border:3px solid #fff;flex-shrink:0}
-.card{background:#fff;border-radius:16px;padding:16px;margin:14px;box-shadow:0 4px 16px rgba(0,0,0,.08)}
-.big{padding:13px 16px;font-size:16px;border-radius:12px;border:2px solid #0E7A5F;background:#fff;cursor:pointer;margin:4px;font-weight:700}
+header{background:#0E7A5F;color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;position:sticky;top:0;z-index:10}
+.logo{width:56px;height:56px;border-radius:50%;background:#FF7A1A;display:flex;align-items:center;justify-content:center;font-size:28px;cursor:pointer;border:3px solid #fff}
+.hero{background:linear-gradient(135deg,#0E7A5F,#0A5A46);color:#fff;padding:28px 18px;border-radius:0 0 24px 24px}
+.hero h1{font-size:32px;margin:0;line-height:1.3}
+.hero p{opacity:.9;font-size:17px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:14px;box-shadow:0 4px 16px rgba(0,0,0,.06)}
+.big{padding:11px 14px;font-size:15px;border-radius:999px;border:2px solid #0E7A5F;background:#fff;cursor:pointer;margin:3px;font-weight:700}
 .big.active{background:#0E7A5F;color:#fff}
-.btn{padding:13px 18px;border-radius:12px;border:0;background:#FF7A1A;color:#fff;font-weight:700;cursor:pointer;font-size:16px;margin:4px}
-.btn2{background:#0E7A5F;color:#fff;padding:13px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer;font-size:16px;margin:4px}
-.btnGray{background:#eee;color:#111;padding:13px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer;font-size:16px;margin:4px}
+.btn{padding:13px 20px;border-radius:12px;border:0;background:#FF7A1A;color:#fff;font-weight:700;cursor:pointer;font-size:16px;margin:4px}
+.btn2{background:#fff;color:#0E7A5F;padding:13px 20px;border-radius:12px;border:0;font-weight:700;cursor:pointer;font-size:16px;margin:4px}
 input,select,textarea{width:100%;padding:13px;border-radius:12px;border:1px solid #ddd;font-size:15px;margin:6px 0}
-.logoBtn{font-size:28px;padding:13px;border-radius:14px;border:2px solid #ddd;background:#fff;cursor:pointer;margin:4px}
-.logoBtn.active{border-color:#FF7A1A;background:#FFF3E0;transform:scale(1.1)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:10px}
-.proj{border:1px solid #eee;border-radius:14px;padding:12px;background:#fff}
-.catBtn{padding:11px 14px;border-radius:999px;border:2px solid #eee;background:#fff;cursor:pointer;font-weight:700;margin:4px;font-size:15px}
+.logoBtn{font-size:26px;padding:12px;border-radius:14px;border:2px solid #eee;background:#fff;cursor:pointer;margin:4px}
+.logoBtn.active{border-color:#FF7A1A;background:#FFF3E0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px}
+.proj{border:1px solid #eee;border-radius:16px;padding:14px;background:#fff}
+.proj img{width:100%;height:110px;object-fit:cover;border-radius:12px;background:#eee}
+.catBtn{padding:10px 14px;border-radius:999px;border:2px solid #eee;background:#fff;cursor:pointer;font-weight:700;margin:3px;font-size:14px}
 .catBtn.active{background:#0E7A5F;color:#fff;border-color:#0E7A5F}
-.tab{padding:11px 14px;border-radius:999px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:700;margin:3px}
+.tab{padding:10px 14px;border-radius:999px;border:1px solid #ddd;background:#fff;cursor:pointer;font-weight:700;margin:3px}
 .tab.active{background:#111;color:#fff}
-.hidden{display:none}.badge{background:#FFF3E0;padding:4px 10px;border-radius:999px;font-size:13px;font-weight:700}
-.story{background:#E8F5E9;border-radius:12px;padding:12px;margin:8px 0}
-.tip{background:#FFF8E1;border-radius:12px;padding:12px;margin:8px 0}
-table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid #ddd;padding:8px;text-align:start}th{background:#0E7A5F;color:#fff}
-#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:14px 22px;border-radius:999px;font-weight:700;z-index:9999;display:none;max-width:90%;text-align:center;box-shadow:0 10px 30px rgba(0,0,0,.3)}
+.hidden{display:none}.badge{background:#FFF3E0;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700}
+.stat{background:#fff;border-radius:16px;padding:14px;text-align:center;flex:1;min-width:100px}
+.stat b{font-size:22px;display:block}
+#toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#111;color:#fff;padding:13px 22px;border-radius:999px;font-weight:700;z-index:9999;display:none;max-width:90%;text-align:center}
+.bottomNav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0;border-top:1px solid #eee;z-index:20}
+.bottomNav button{border:0;background:none;font-size:13px;cursor:pointer;font-weight:700;padding:6px}
+.bottomNav button.active{color:#0E7A5F}
+body{padding-bottom:70px}
 </style>
 </head>
 <body>
@@ -35,349 +41,223 @@ table{width:100%;border-collapse:collapse;font-size:14px}th,td{border:1px solid 
 <header>
 <div style="display:flex;gap:12px;align-items:center">
 <div id="myLogo" class="logo" onclick="adminClick()">🟢</div>
-<div><b style="font-size:22px">Mchrou3i - مشروعي</b><div id="langNow">اللغة الحالية: العربية</div><div id="logoNow" style="font-size:12px">اللوغو: 🟢 - كليكي على اللوغو 5 مرات باش تدخل Admin</div></div>
+<div><b style="font-size:21px">Mchrou3i</b><div style="font-size:12px;opacity:.9">مشروعي - من فكرة لمشروع حقيقي</div></div>
 </div>
-<div><span class="badge">✅ كل الأزرار خدامين</span></div>
+<div style="display:flex;gap:4px">
+<button class="big active" onclick="setLang('ar',this)">🇲🇦 AR</button>
+<button class="big" onclick="setLang('fr',this)">🇫🇷 FR</button>
+<button class="big" onclick="setLang('en',this)">🇬🇧 EN</button>
+<button class="big" onclick="setLang('de',this)">🇩🇪 DE</button>
+<button class="big" onclick="setLang('es',this)">🇪🇸 ES</button>
+</div>
 </header>
 
-<div class="card">
-<b>1) اللغة - أزرار كبار - كليكي وشوف التبديل:</b><br>
-<button class="big active" onclick="setLang('ar',this)">🇲🇦 العربية</button>
-<button class="big" onclick="setLang('fr',this)">🇫🇷 Français</button>
-<button class="big" onclick="setLang('en',this)">🇬🇧 English</button>
-<button class="big" onclick="setLang('de',this)">🇩🇪 Deutsch</button>
-<button class="big" onclick="setLang('es',this)">🇪🇸 Español</button>
-<div id="result" style="background:#E8F5E9;padding:14px;border-radius:12px;margin-top:12px;font-weight:700;font-size:18px">الرئيسية | المشاريع | المحفظة | العقود | مركز الدعم | قاعدة البيانات</div>
-<p id="langProof" style="color:#0E7A5F;font-weight:700">الدليل: العربية - الرئيسية / المشاريع / استثمر</p>
+<div class="hero">
+<h1 id="heroTitle">من فكرة لمشروع حقيقي</h1>
+<p id="heroSub">مشاريع مربحة - استثمار من 100 درهم - حماية كاملة</p>
+<button class="btn" onclick="go('projects')">استثمر الآن</button>
+<button class="btn2" onclick="go('add')">أضف مشروعك</button>
+<div style="display:flex;gap:10px;margin-top:18px">
+<div class="stat" style="color:#111"><b id="statProj">28</b><span>مشروع</span></div>
+<div class="stat" style="color:#111"><b id="statInv">120</b><span>مستثمر</span></div>
+<div class="stat" style="color:#111"><b>4.8 ⭐</b><span>تقييم</span></div>
+</div>
 </div>
 
 <div class="card">
-<h2 id="hero" style="margin:0">من فكرة لمشروع حقيقي</h2>
-<p id="sub">صحاب المشاريع بلا رأسمال كيلاقاو المستثمرين - من 100 درهم</p>
-<button class="btn" onclick="go('projects')">استثمر دابا</button>
-<button class="btn2" onclick="go('add')">زيد مشروعك</button>
-<button class="btn2" onclick="go('wallet')">المحفظة</button>
-<button class="btn2" onclick="go('database')">🗄️ قاعدة البيانات</button>
-<button class="btn2" onclick="go('support')">مركز الدعم</button>
-<button class="btnGray" onclick="toast('مرحبا بيك ف Mchrou3i ✅')">جرب زر</button>
-<p>✅ دفع 30% / 40% / 30% - صندوق الضمان 1% - عقد 200 درهم - عمولة 5% - VIP 99 - PRO 49</p>
+<div style="display:flex;gap:8px;overflow-x:auto;padding-bottom:4px" id="catRow"></div>
+<input id="searchProj" placeholder="ابحث عن مشروع..." oninput="renderProjects()">
+<div id="projList" class="grid" style="margin-top:12px"></div>
 </div>
 
 <div class="card">
-<h3>2) اللوغو - كيفما طلبتي بالضبط - أزرار كبار + بحث:</h3>
-<p>اللوغو الأصلي هو 🟢 - إلا بغيتي تبدلو، ختار من هادو، وإلا خليتيه 🟢 كيبقى هو هو:</p>
-<input id="searchLogo" placeholder="قلب... مقهى / عصير / فلاحة / مبرمجين" oninput="renderLogos()">
-<div id="logoGrid"></div>
-<button class="btnGray" onclick="resetLogo()">رجع اللوغو الأصلي 🟢</button>
-<p id="logoResult" style="font-weight:700">اللوغو الحالي: 🟢 - هو اللوغو الأصلي</p>
+<h3 style="margin:0 0 10px">مجالات مميزة</h3>
+<div id="allCats" class="grid"></div>
 </div>
 
 <div class="card">
-<button class="tab active" onclick="showTab('projects',this)">المشاريع</button>
-<button class="tab" onclick="showTab('invest',this)">المستثمرين</button>
-<button class="tab" onclick="showTab('cats',this)">كل المجالات</button>
-<button class="tab" onclick="showTab('add',this)">زيد مشروع</button>
+<h3 style="margin:0 0 10px">قصص نجاح</h3>
+<div id="stories"></div>
+</div>
+
+<div class="card" id="moreSection">
+<button class="tab active" onclick="showTab('invest',this)">استثمر</button>
+<button class="tab" onclick="showTab('add',this)">أضف مشروع</button>
 <button class="tab" onclick="showTab('wallet',this)">المحفظة</button>
 <button class="tab" onclick="showTab('contracts',this)">العقود</button>
-<button class="tab" onclick="showTab('database',this)">🗄️ قاعدة البيانات</button>
-<button class="tab" onclick="showTab('support',this)">مركز الدعم</button>
+<button class="tab" onclick="showTab('database',this)">قاعدة البيانات</button>
+<button class="tab" onclick="showTab('support',this)">الدعم</button>
 <button class="tab" onclick="showTab('banks',this)">البنوك</button>
-<button class="tab" onclick="showTab('tips',this)">نصائح</button>
-
-<div id="sec-projects">
-<h3>المشاريع</h3>
-<input id="searchProj" placeholder="قلب على مشروع..." oninput="renderProjects()">
-<div id="catButtons" style="margin:10px 0"></div>
-<div id="projList" class="grid"></div>
-<div id="catInfo"></div>
-<button class="btn2" onclick="toast('تم تحديث قائمة المشاريع ✅')">تحديث المشاريع</button>
-</div>
-
-<div id="sec-cats" class="hidden"><h3>كل المجالات - 14 مجال</h3><div id="allCats" class="grid"></div></div>
+<button class="tab" onclick="showTab('logo',this)">اللوغو</button>
 
 <div id="sec-invest" class="hidden">
-<h3>المستثمرين</h3>
-<input id="invName" placeholder="سميتك">
-<input id="invPhone" placeholder="رقمك">
-<button class="btn" onclick="invest(100)">استثمر 100 درهم</button>
-<button class="btn" onclick="invest(200)">استثمر 200 درهم</button>
-<button class="btn" onclick="invest(500)">استثمر 500 درهم</button>
-<button class="btn" onclick="invest(1000)">استثمر 1000 درهم</button>
-<button class="btn" onclick="invest(5000)">استثمر 5000 درهم</button>
+<h3>استثمر</h3>
+<input id="invName" placeholder="الاسم">
+<input id="invPhone" placeholder="الهاتف">
+<button class="btn" onclick="invest(100)">100 درهم</button>
+<button class="btn" onclick="invest(200)">200 درهم</button>
+<button class="btn" onclick="invest(500)">500 درهم</button>
+<button class="btn" onclick="invest(1000)">1000 درهم</button>
 <p id="invResult"></p>
 <div id="investorList"></div>
 </div>
 
 <div id="sec-add" class="hidden">
-<h3>زيد مشروعك</h3>
-<input id="ownerName" placeholder="سميتك - صاحب المشروع">
-<input id="ownerPhone" placeholder="رقمك">
+<h3>أضف مشروعك</h3>
+<input id="ownerName" placeholder="اسمك">
+<input id="ownerPhone" placeholder="هاتفك">
 <input id="pName" placeholder="اسم المشروع">
 <input id="pAmount" type="number" placeholder="المبلغ المطلوب">
 <select id="pCat"></select>
-<textarea id="pDesc" placeholder="شرح المشروع..."></textarea>
-<button class="btn2" onclick="addProject()">نشر المشروع ✅</button>
-<button class="btnGray" onclick="clearAdd()">مسح الخانات</button>
+<textarea id="pDesc" placeholder="وصف المشروع..."></textarea>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="addProject()">نشر</button>
 <p id="addResult"></p>
 </div>
 
 <div id="sec-wallet" class="hidden">
 <h3>المحفظة</h3>
-<p><b>الرصيد:</b> <span id="balance">0</span> درهم | <b>أرباحك:</b> <span id="profit">0</span> درهم</p>
+<p><b>الرصيد:</b> <span id="balance">0</span> درهم | <b>الأرباح:</b> <span id="profit">0</span> درهم</p>
 <input id="depAmount" type="number" placeholder="مبلغ الإيداع">
-<button class="btn2" onclick="deposit()">إيداع ✅</button>
-<button class="btn" onclick="withdraw()">سحب للبنك ✅</button>
-<button class="btnGray" onclick="showBalance()">شوف الرصيد</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="deposit()">إيداع</button>
+<button class="btn" onclick="withdraw()">سحب</button>
 <p id="walletResult"></p>
-<button class="btn2" onclick="buyVIP()">VIP - 99 درهم ✅</button>
-<button class="btn2" onclick="buyPRO()">PRO - 49 درهم ✅</button>
-<button class="btn2" onclick="buyContractBtn()">عقد - 200 درهم ✅</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="buyVIP()">VIP - 99 درهم</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="buyPRO()">PRO - 49 درهم</button>
 </div>
 
 <div id="sec-contracts" class="hidden">
 <h3>العقود</h3>
-<p>المرحلة 1: 30% - المرحلة 2: 40% - المرحلة 3: 30% - 3 توقيعات</p>
-<input id="contractProj" placeholder="اسم المشروع للعقد">
-<button class="btn2" onclick="makeContract()">دير عقد جديد ✅</button>
-<button class="btnGray" onclick="showContracts()">شوف العقود</button>
+<p>30% عند البداية - 40% في المنتصف - 30% عند النهاية</p>
+<input id="contractProj" placeholder="اسم المشروع">
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="makeContract()">عقد جديد - 200 درهم</button>
 <div id="contractList"></div>
 </div>
 
 <div id="sec-database" class="hidden">
 <h3>🗄️ قاعدة البيانات</h3>
-<p><b>الإحصائيات:</b> <span id="dbStats"></span></p>
-<button class="btn2" onclick="showTable('projects')">جدول المشاريع</button>
-<button class="btn2" onclick="showTable('investors')">جدول المستثمرين</button>
-<button class="btn2" onclick="showTable('contracts')">جدول العقود</button>
-<button class="btn2" onclick="showTable('wallet')">جدول المحفظة</button>
-<button class="btn2" onclick="showTable('messages')">رسائل الدعم</button>
-<button class="btn2" onclick="showTable('all')">كلشي</button>
+<p><b id="dbStats"></b></p>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="showTable('projects')">المشاريع</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="showTable('investors')">المستثمرين</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="showTable('contracts')">العقود</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="showTable('all')">الكل</button>
 <div id="dbTable"></div>
-<button class="btn2" onclick="exportDB()">📥 تحميل نسخة</button>
-<button class="btn2" onclick="document.getElementById('importFile').click()">📤 استرجاع نسخة</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="exportDB()">تحميل نسخة</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="document.getElementById('importFile').click()">استرجاع</button>
 <input type="file" id="importFile" accept=".json" style="display:none" onchange="importDB(event)">
-<button style="background:#E53935;color:#fff;padding:13px 18px;border-radius:12px;border:0;font-weight:700;cursor:pointer" onclick="resetDB()">🗑️ مسح قاعدة البيانات</button>
+<button style="background:#E53935;color:#fff;padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer" onclick="resetDB()">مسح الكل</button>
 <p id="dbResult"></p>
 </div>
 
 <div id="sec-support" class="hidden">
-<h3>مركز الدعم</h3>
-<input id="supName" placeholder="سميتك">
-<input id="supMsg" placeholder="كتب مشكلتك...">
-<button class="btn2" onclick="sendSupport()">صيفط للدعم ✅</button>
-<button class="btnGray" onclick="toast('تم التوصل برسالتك، غادي نجاوبوك ✅')">جرب زر الدعم</button>
+<h3>الدعم</h3>
+<input id="supName" placeholder="الاسم">
+<input id="supMsg" placeholder="رسالتك...">
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="sendSupport()">إرسال</button>
 <p id="supResult"></p>
-<p>واتساب: <button class="btn2" onclick="toast('واتساب: 0612345678 - صيفط لينا ✅')">واتساب</button></p>
 </div>
 
 <div id="sec-banks" class="hidden">
-<h3>البنوك - الإدارة</h3>
-<p id="bankInfo">البنك: Attijariwafa - RIB: 007 780 000123456789 - صاحب الحساب: Mchrou3i - الفرع: القنيطرة</p>
-<input id="bankRIB" placeholder="RIB جديد">
+<h3>البنوك</h3>
+<p id="bankInfo">Attijariwafa - 007 780 000123456789 - Mchrou3i - القنيطرة</p>
+<input id="bankRIB" placeholder="RIB">
 <input id="bankHolder" placeholder="صاحب الحساب">
 <input id="bankBranch" placeholder="الفرع">
-<button class="btn2" onclick="saveBank()">حفظ البنك ✅</button>
-<button class="btnGray" onclick="showBank()">شوف البنك الحالي</button>
+<button class="btn2" style="background:#0E7A5F;color:#fff" onclick="saveBank()">حفظ</button>
 <p id="bankResult"></p>
 </div>
 
-<div id="sec-tips" class="hidden">
-<h3>نصائح + قصص نجاح</h3>
-<div id="tipsBox"></div>
-<button class="btn2" onclick="toast('نصيحة: ديما طلب عقد قبل ما تعطي فلوسك ✅')">نصيحة سريعة</button>
+<div id="sec-logo" class="hidden">
+<h3>اللوغو</h3>
+<input id="searchLogo" placeholder="ابحث..." oninput="renderLogos()">
+<div id="logoGrid"></div>
+<button class="btn2" style="background:#eee;color:#111" onclick="resetLogo()">🟢 اللوغو الأصلي</button>
+<p id="logoResult">اللوغو الحالي: 🟢</p>
 </div>
 </div>
 
-<div class="card"><p>Mchrou3i - من فكرة لمشروع حقيقي - كل الأزرار خدامين ✅</p>
-<button class="btnGray" onclick="toast('شكرا على استعمال Mchrou3i ❤️')">شكرا</button>
+<div class="bottomNav">
+<button class="active" onclick="goHome(this)">🏠<br>الرئيسية</button>
+<button onclick="go('projects',this)">📁<br>المشاريع</button>
+<button onclick="go('add',this)">➕<br>أضف مشروع</button>
+<button onclick="go('wallet',this)">💰<br>المحفظة</button>
+<button onclick="go('support',this)">💬<br>الدعم</button>
 </div>
 
 <script>
-function toast(msg){
-let t=document.getElementById('toast');t.textContent=msg;t.style.display='block';
-setTimeout(()=>{t.style.display='none';},2500);
-}
-function go(tab){showTab(tab);toast('مشيتي لـ '+tab+' ✅');}
-// ===== DATABASE =====
-const DB_KEY='mchrou3i_db_v2';
-function defaultDB(){
-return {
-projects:[
-{id:1,owner:'يوسف',phone:'0611111111',name:'☕ مقهى عصري',cat:'مقهى',amount:5000,desc:'مقهى صغير فالقنيطرة',date:new Date().toLocaleDateString()},
-{id:2,owner:'فاطمة',phone:'0622222222',name:'🌾 فلاحة بيولوجية',cat:'فلاحة',amount:8000,desc:'خضر بيولوجية',date:new Date().toLocaleDateString()},
-{id:3,owner:'كريم',phone:'0633333333',name:'💻 تطبيق توصيل',cat:'مبرمجين',amount:10000,desc:'تطبيق توصيل سريع',date:new Date().toLocaleDateString()}
-],
-investors:[{id:1,name:'محمد',phone:'0612345678',amount:500,date:new Date().toLocaleDateString()}],
-contracts:[{id:1,project:'مقهى عصري',amount:200,stage:'30%',date:new Date().toLocaleDateString()}],
-wallet:{balance:0,profit:0,transactions:[]},
-messages:[{id:1,name:'سارة',msg:'بغيت نستثمر',date:new Date().toLocaleDateString()}],
-banks:[{id:1,bank:'Attijariwafa',rib:'007 780 000123456789',holder:'Mchrou3i',branch:'القنيطرة'}],
-settings:{lang:'ar',logo:'🟢'}
-};
-}
-let DB;
-function loadDB(){try{let s=localStorage.getItem(DB_KEY);if(s){DB=JSON.parse(s);}else{DB=defaultDB();saveDB();}}catch(e){DB=defaultDB();}}
+function toast(m){let t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2200);}
+function go(tab,btn){if(tab==='projects'){window.scrollTo({top:0,behavior:'smooth'});showTab('invest');}else{showTab(tab);}document.querySelectorAll('.bottomNav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');}
+function goHome(btn){window.scrollTo({top:0,behavior:'smooth'});document.querySelectorAll('.bottomNav button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');}
+// DATABASE
+const DB_KEY='mchrou3i_db_v3';
+function defaultDB(){return{projects:[
+{id:1,owner:'يوسف',phone:'0611111111',name:'مقهى عصري',cat:'مقهى',amount:5000,desc:'مقهى صغير فالقنيطرة',date:new Date().toLocaleDateString(),img:'☕'},
+{id:2,owner:'فاطمة',phone:'0622222222',name:'فلاحة بيولوجية',cat:'فلاحة',amount:8000,desc:'خضر بيولوجية',date:new Date().toLocaleDateString(),img:'🌾'},
+{id:3,owner:'كريم',phone:'0633333333',name:'تطبيق توصيل',cat:'مبرمجين',amount:10000,desc:'تطبيق توصيل سريع',date:new Date().toLocaleDateString(),img:'💻'},
+{id:4,owner:'سارة',phone:'0644444444',name:'حلويات منزلية',cat:'نساء',amount:3000,desc:'حلويات منزلية',date:new Date().toLocaleDateString(),img:'🍰'},
+{id:5,owner:'عمر',phone:'0655555555',name:'متجر ملابس',cat:'تجارة',amount:4000,desc:'متجر أونلاين',date:new Date().toLocaleDateString(),img:'🛍️'},
+{id:6,owner:'ليلى',phone:'0666666666',name:'صالون تجميل',cat:'صحة',amount:6000,desc:'صالون تجميل عصري',date:new Date().toLocaleDateString(),img:'💄'}
+],investors:[{id:1,name:'محمد',phone:'0612345678',amount:500,date:new Date().toLocaleDateString()}],contracts:[{id:1,project:'مقهى عصري',amount:200,stage:'30%',date:new Date().toLocaleDateString()}],wallet:{balance:0,profit:0,transactions:[]},messages:[],banks:[{id:1,bank:'Attijariwafa',rib:'007 780 000123456789',holder:'Mchrou3i',branch:'القنيطرة'}],settings:{lang:'ar',logo:'🟢'}};}
+let DB;function loadDB(){try{let s=localStorage.getItem(DB_KEY);DB=s?JSON.parse(s):defaultDB();if(!s)saveDB();}catch(e){DB=defaultDB();}}
 function saveDB(){localStorage.setItem(DB_KEY,JSON.stringify(DB));updateDBStats();}
-function updateDBStats(){let el=document.getElementById('dbStats');if(el)el.textContent='مشاريع: '+DB.projects.length+' | مستثمرين: '+DB.investors.length+' | عقود: '+DB.contracts.length+' | رسائل: '+DB.messages.length+' | الرصيد: '+DB.wallet.balance+' درهم';}
-function exportDB(){let blob=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download='Mchrou3i-DB.json';a.click();document.getElementById('dbResult').textContent='تم تحميل نسخة قاعدة البيانات ✅';toast('تم تحميل قاعدة البيانات ✅');}
-function importDB(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{DB=JSON.parse(r.result);saveDB();refreshAll();document.getElementById('dbResult').textContent='تم استرجاع قاعدة البيانات ✅';toast('تم استرجاع قاعدة البيانات ✅');}catch(err){toast('الملف غالط ❌');}};r.readAsText(f);}
-function resetDB(){if(!confirm('واش متأكد بغيتي تمسح كلشي؟'))return;localStorage.removeItem(DB_KEY);DB=defaultDB();saveDB();refreshAll();document.getElementById('dbResult').textContent='تم مسح قاعدة البيانات ✅';toast('تم مسح قاعدة البيانات ✅');}
-function showTable(which){
-let h='';
-if(which==='projects'||which==='all'){h+='<h4>جدول المشاريع</h4><table><tr><th>ID</th><th>صاحب المشروع</th><th>المشروع</th><th>المجال</th><th>المبلغ</th><th>التاريخ</th><th>مسح</th></tr>'+DB.projects.map(p=>'<tr><td>'+p.id+'</td><td>'+p.owner+'</td><td>'+p.name+'</td><td>'+p.cat+'</td><td>'+p.amount+'</td><td>'+p.date+'</td><td><button onclick="deleteProject('+p.id+')">🗑️</button></td></tr>').join('')+'</table>';}
-if(which==='investors'||which==='all'){h+='<h4>جدول المستثمرين</h4><table><tr><th>ID</th><th>الاسم</th><th>الهاتف</th><th>المبلغ</th><th>التاريخ</th></tr>'+DB.investors.map(x=>'<tr><td>'+x.id+'</td><td>'+x.name+'</td><td>'+x.phone+'</td><td>'+x.amount+'</td><td>'+x.date+'</td></tr>').join('')+'</table>';}
-if(which==='contracts'||which==='all'){h+='<h4>جدول العقود</h4><table><tr><th>ID</th><th>المشروع</th><th>المبلغ</th><th>المرحلة</th><th>التاريخ</th></tr>'+DB.contracts.map(x=>'<tr><td>'+x.id+'</td><td>'+x.project+'</td><td>'+x.amount+'</td><td>'+x.stage+'</td><td>'+x.date+'</td></tr>').join('')+'</table>';}
-if(which==='wallet'||which==='all'){h+='<h4>جدول المحفظة</h4><p>الرصيد: '+DB.wallet.balance+' | الأرباح: '+DB.wallet.profit+'</p><table><tr><th>النوع</th><th>المبلغ</th><th>التاريخ</th></tr>'+DB.wallet.transactions.map(x=>'<tr><td>'+x.type+'</td><td>'+x.amount+'</td><td>'+x.date+'</td></tr>').join('')+'</table>';}
-if(which==='messages'||which==='all'){h+='<h4>رسائل الدعم</h4><table><tr><th>ID</th><th>الاسم</th><th>الرسالة</th><th>التاريخ</th></tr>'+DB.messages.map(x=>'<tr><td>'+x.id+'</td><td>'+x.name+'</td><td>'+x.msg+'</td><td>'+x.date+'</td></tr>').join('')+'</table>';}
-document.getElementById('dbTable').innerHTML=h;toast('تم عرض الجدول ✅');
-}
-function deleteProject(id){DB.projects=DB.projects.filter(p=>p.id!==id);saveDB();refreshAll();showTable('projects');toast('تم مسح المشروع ✅');}
-// ===== LANGUE =====
+function updateDBStats(){let el=document.getElementById('dbStats');if(el)el.textContent='مشاريع: '+DB.projects.length+' | مستثمرين: '+DB.investors.length+' | عقود: '+DB.contracts.length;}
+function exportDB(){let b=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='Mchrou3i-DB.json';a.click();toast('تم تحميل النسخة ✅');}
+function importDB(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{DB=JSON.parse(r.result);saveDB();refreshAll();toast('تم الاسترجاع ✅');}catch(err){toast('الملف غير صالح');}};r.readAsText(f);}
+function resetDB(){if(!confirm('مسح الكل؟'))return;localStorage.removeItem(DB_KEY);DB=defaultDB();saveDB();refreshAll();toast('تم المسح ✅');}
+function showTable(w){let h='';if(w==='projects'||w==='all')h+='<h4>المشاريع</h4><table style="width:100%;border-collapse:collapse;font-size:13px"><tr><th>المشروع</th><th>المجال</th><th>المبلغ</th><th></th></tr>'+DB.projects.map(p=>'<tr><td>'+p.name+'</td><td>'+p.cat+'</td><td>'+p.amount+'</td><td><button onclick="deleteProject('+p.id+')">🗑️</button></td></tr>').join('')+'</table>';if(w==='investors'||w==='all')h+='<h4>المستثمرين</h4>'+DB.investors.map(x=>'<div>'+x.name+' - '+x.amount+' درهم</div>').join('');if(w==='contracts'||w==='all')h+='<h4>العقود</h4>'+DB.contracts.map(x=>'<div>'+x.project+' - '+x.amount+'</div>').join('');document.getElementById('dbTable').innerHTML=h;}
+function deleteProject(id){DB.projects=DB.projects.filter(p=>p.id!==id);saveDB();refreshAll();toast('تم المسح ✅');}
 const T={
-ar:{hero:'من فكرة لمشروع حقيقي',sub:'صحاب المشاريع بلا رأسمال كيلاقاو المستثمرين - من 100 درهم',nav:'الرئيسية | المشاريع | المحفظة | العقود | مركز الدعم | قاعدة البيانات',now:'اللغة الحالية: العربية',dir:'rtl',proof:'الدليل: العربية - الرئيسية / المشاريع / استثمر'},
-fr:{hero:"D’une idée à un vrai projet",sub:'Porteurs de projets sans capital rencontrent investisseurs - dès 100 MAD',nav:'Accueil | Projets | Portefeuille | Contrats | Centre d’aide | Base de données',now:'Langue actuelle: Français',dir:'ltr',proof:'Preuve: Français - Accueil / Projets / Investir'},
-en:{hero:'From idea to real project',sub:'Project owners without capital meet investors - from 100 MAD',nav:'Home | Projects | Wallet | Contracts | Support | Database',now:'Current language: English',dir:'ltr',proof:'Proof: English - Home / Projects / Invest'},
-de:{hero:'Von der Idee zum echten Projekt',sub:'Gründer ohne Kapital treffen Investoren - ab 100 MAD',nav:'Start | Projekte | Wallet | Verträge | Support | Datenbank',now:'Aktuelle Sprache: Deutsch',dir:'ltr',proof:'Beweis: Deutsch - Start / Projekte / Investieren'},
-es:{hero:'De una idea a un proyecto real',sub:'Emprendedores sin capital encuentran inversores - desde 100 MAD',nav:'Inicio | Proyectos | Billetera | Contratos | Ayuda | Base de datos',now:'Idioma actual: Español',dir:'ltr',proof:'Prueba: Español - Inicio / Proyectos / Invertir'}
+ar:{hero:'من فكرة لمشروع حقيقي',sub:'مشاريع مربحة - استثمار من 100 درهم - حماية كاملة',dir:'rtl'},
+fr:{hero:"D’une idée à un vrai projet",sub:'Projets rentables - dès 100 MAD - Protection totale',dir:'ltr'},
+en:{hero:'From idea to real project',sub:'Profitable projects - from 100 MAD - Full protection',dir:'ltr'},
+de:{hero:'Von der Idee zum echten Projekt',sub:'Rentable Projekte - ab 100 MAD - Voller Schutz',dir:'ltr'},
+es:{hero:'De una idea a un proyecto real',sub:'Proyectos rentables - desde 100 MAD - Protección total',dir:'ltr'}
 };
-let lang='ar',cat='all',clicks=0;
+let cat='all',clicks=0;
 const CATS=[
-{id:'مبرمجين',emoji:'💻',name:'مبرمجين / تطبيقات',tip:'بدا بتطبيق صغير، جرب السوق.',story:'✅ يوسف - تطبيق توصيل: بدا بـ 3000 درهم، دابا 8000 درهم / شهر'},
-{id:'فلاحة',emoji:'🌾',name:'فلاحة',tip:'خضر بيولوجية مطلوبة.',story:'✅ فاطمة - خضر بيولوجية: بدات بـ 5000 درهم'},
-{id:'اختراعات',emoji:'🔬',name:'تكنولوجيا / اختراعات',tip:'دير نموذج صغير قبل تمويل كبير.',story:'✅ كريم - لوحة شمسية'},
-{id:'حرف',emoji:'🎨',name:'حرفيين',tip:'الصناعة التقليدية كتباع مزيان برا.',story:'✅ حنان - زربية'},
-{id:'نساء',emoji:'👩‍💼',name:'نساء مقترحات مشاريع',tip:'مشاريع النساء عندهم دعم خاص.',story:'✅ سارة - حلويات'},
-{id:'مقهى',emoji:'☕',name:'أكل / مقاهي',tip:'الموقع هو كلشي.',story:'✅ عمر - مقهى'},
-{id:'تجارة',emoji:'🛍️',name:'تجارة / أونلاين',tip:'بدا بمنتج واحد.',story:'✅ أيوب - متجر ملابس'},
-{id:'تعليم',emoji:'🎓',name:'تعليم / تكوين',tip:'الدورات أونلاين مربحة.',story:'✅ مريم - دروس دعم'},
-{id:'صحة',emoji:'💄',name:'صحة / جمال',tip:'الجمال سوق كبير.',story:'✅ ليلى - صالون تجميل'},
-{id:'عقار',emoji:'🏡',name:'عقار / بناء',tip:'بدا بترميم شقة صغيرة.',story:'✅ رضا - ترميم شقق'},
-{id:'بيئة',emoji:'♻️',name:'بيئة / تدوير',tip:'إعادة تدوير مربحة.',story:'✅ سعاد - تدوير بلاستيك'},
-{id:'رياضة',emoji:'⚽',name:'رياضة / ترفيه',tip:'قاعات صغيرة مطلوبين.',story:'✅ ياسين - قاعة رياضة'},
-{id:'سياحة',emoji:'✈️',name:'سياحة / ضيافة',tip:'السياحة الداخلية كبرات.',story:'✅ نادية - دار ضيافة'},
-{id:'خدمات',emoji:'🛠️',name:'خدمات / صيانة',tip:'الصيانة ديما مطلوبة.',story:'✅ حمزة - صيانة هواتف'}
+{id:'مبرمجين',emoji:'💻',name:'برمجة'}, {id:'فلاحة',emoji:'🌾',name:'فلاحة'}, {id:'اختراعات',emoji:'🔬',name:'اختراعات'}, {id:'حرف',emoji:'🎨',name:'حرف'}, {id:'نساء',emoji:'👩‍💼',name:'نساء'}, {id:'مقهى',emoji:'☕',name:'مقاهي'}, {id:'تجارة',emoji:'🛍️',name:'تجارة'}, {id:'تعليم',emoji:'🎓',name:'تعليم'}, {id:'صحة',emoji:'💄',name:'جمال'}, {id:'عقار',emoji:'🏡',name:'عقار'}, {id:'بيئة',emoji:'♻️',name:'بيئة'}, {id:'رياضة',emoji:'⚽',name:'رياضة'}, {id:'سياحة',emoji:'✈️',name:'سياحة'}, {id:'خدمات',emoji:'🛠️',name:'خدمات'}
 ];
-let logos=[
-{e:'🟢',n:'أصلي original'}, {e:'☕',n:'مقهى cafe'}, {e:'🍹',n:'عصير jus'}, {e:'👕',n:'ملابس vetement'}, {e:'🌾',n:'فلاحة agriculture'}, {e:'💻',n:'مبرمجين programmeur'}, {e:'🛍️',n:'تجارة commerce'}, {e:'🎨',n:'حرف artisan'}, {e:'🎓',n:'تعليم education'}, {e:'💄',n:'تجميل beaute'}, {e:'🏡',n:'عقار immobilier'}, {e:'♻️',n:'بيئة recyclage'}, {e:'⚽',n:'رياضة sport'}, {e:'👩‍💼',n:'نساء femmes'}, {e:'🔬',n:'اختراعات invention'}, {e:'✈️',n:'سياحة tourisme'}
+const STORIES=[
+{emoji:'💻',text:'يوسف - تطبيق توصيل: بدأ بـ 3000 درهم، الآن 8000 درهم / شهر'},
+{emoji:'🌾',text:'فاطمة - خضر بيولوجية: بدأت بـ 5000 درهم، تبيع للمدارس'},
+{emoji:'☕',text:'عمر - مقهى عصري: استرجع رأس ماله في 8 أشهر'}
 ];
-function setLang(l,btn){
-lang=l;document.querySelectorAll('.big').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');
-let t=T[l];document.documentElement.dir=t.dir;
-document.getElementById('hero').textContent=t.hero;
-document.getElementById('sub').textContent=t.sub;
-document.getElementById('result').textContent=t.nav;
-document.getElementById('langNow').textContent=t.now;
-document.getElementById('langProof').textContent=t.proof;
-document.getElementById('result').style.background='#C8E6C9';
-DB.settings.lang=l;saveDB();
-toast(t.proof+' ✅');
-}
-function renderLogos(){
-let q=(document.getElementById('searchLogo').value||'').toLowerCase();
-let g=document.getElementById('logoGrid');g.innerHTML='';
-logos.filter(x=>x.n.toLowerCase().includes(q)||q==='').forEach(x=>{
-let b=document.createElement('button');b.className='logoBtn';b.textContent=x.e;b.title=x.n;
-if(DB.settings.logo===x.e)b.classList.add('active');
-b.onclick=()=>{
-document.getElementById('myLogo').textContent=x.e;
-document.getElementById('logoNow').textContent='اللوغو: '+x.e+' - تم تبديل اللوغو ✅';
-document.getElementById('logoResult').textContent='اللوغو الحالي: '+x.e+' - تم تبديل اللوغو ✅';
-DB.settings.logo=x.e;saveDB();
-document.querySelectorAll('.logoBtn').forEach(bb=>bb.classList.remove('active'));b.classList.add('active');
-toast('تم تبديل اللوغو لـ '+x.e+' ✅');
-};
-g.appendChild(b);
-});
-}
-function resetLogo(){
-document.getElementById('myLogo').textContent='🟢';
-document.getElementById('logoNow').textContent='اللوغو: 🟢 - اللوغو الأصلي';
-document.getElementById('logoResult').textContent='اللوغو الحالي: 🟢 - هو اللوغو الأصلي';
-DB.settings.logo='🟢';saveDB();renderLogos();toast('رجعنا اللوغو الأصلي 🟢 ✅');
-}
-function showTab(name,btn){
-['projects','invest','cats','add','wallet','contracts','database','support','banks','tips'].forEach(s=>document.getElementById('sec-'+s).classList.add('hidden'));
-document.getElementById('sec-'+name).classList.remove('hidden');
-document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');
-if(name==='database'){updateDBStats();showTable('all');}
-toast('فتحتي: '+name+' ✅');
-}
+let logos=[{e:'🟢',n:'أصلي'}, {e:'☕',n:'مقهى cafe'}, {e:'🍹',n:'عصير jus'}, {e:'🌾',n:'فلاحة'}, {e:'💻',n:'مبرمجين'}, {e:'🛍️',n:'تجارة'}, {e:'🎨',n:'حرف'}, {e:'🎓',n:'تعليم'}, {e:'💄',n:'تجميل'}, {e:'🏡',n:'عقار'}, {e:'♻️',n:'بيئة'}, {e:'⚽',n:'رياضة'}];
+function setLang(l,btn){document.querySelectorAll('.big').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');let t=T[l];document.documentElement.dir=t.dir;document.getElementById('heroTitle').textContent=t.hero;document.getElementById('heroSub').textContent=t.sub;DB.settings.lang=l;saveDB();toast('Language: '+l+' ✅');}
+function renderLogos(){let q=(document.getElementById('searchLogo').value||'').toLowerCase();let g=document.getElementById('logoGrid');if(!g)return;g.innerHTML='';logos.filter(x=>x.n.toLowerCase().includes(q)||q==='').forEach(x=>{let b=document.createElement('button');b.className='logoBtn'+(DB.settings.logo===x.e?' active':'');b.textContent=x.e;b.onclick=()=>{document.getElementById('myLogo').textContent=x.e;document.getElementById('logoResult').textContent='اللوغو الحالي: '+x.e;DB.settings.logo=x.e;saveDB();renderLogos();toast('تم تغيير اللوغو ✅');};g.appendChild(b);});}
+function resetLogo(){document.getElementById('myLogo').textContent='🟢';DB.settings.logo='🟢';saveDB();renderLogos();toast('اللوغو الأصلي 🟢');}
+function showTab(name,btn){['invest','add','wallet','contracts','database','support','banks','logo'].forEach(s=>document.getElementById('sec-'+s).classList.add('hidden'));document.getElementById('sec-'+name).classList.remove('hidden');document.querySelectorAll('.tab').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');document.getElementById('moreSection').scrollIntoView({behavior:'smooth'});if(name==='database'){updateDBStats();showTable('all');}}
 function renderCats(){
-let cb=document.getElementById('catButtons');cb.innerHTML='';
-let all=document.createElement('button');all.className='catBtn'+(cat==='all'?' active':'');all.textContent='الكل - '+DB.projects.length+' مشروع';all.onclick=()=>{cat='all';renderProjects();renderCats();toast('الكل ✅');};cb.appendChild(all);
-CATS.forEach(c=>{
-let b=document.createElement('button');b.className='catBtn'+(cat===c.id?' active':'');b.textContent=c.emoji+' '+c.name;b.onclick=()=>{cat=c.id;renderProjects();renderCats();showCatInfo(c);toast(c.name+' ✅');};cb.appendChild(b);
-});
+let row=document.getElementById('catRow');row.innerHTML='';
+let all=document.createElement('button');all.className='catBtn'+(cat==='all'?' active':'');all.textContent='الكل';all.onclick=()=>{cat='all';renderProjects();renderCats();};row.appendChild(all);
+CATS.forEach(c=>{let b=document.createElement('button');b.className='catBtn'+(cat===c.id?' active':'');b.textContent=c.emoji+' '+c.name;b.onclick=()=>{cat=c.id;renderProjects();renderCats();};row.appendChild(b);});
 let sel=document.getElementById('pCat');sel.innerHTML='';CATS.forEach(c=>{let o=document.createElement('option');o.textContent=c.emoji+' '+c.name;o.value=c.id;sel.appendChild(o);});
-let ac=document.getElementById('allCats');ac.innerHTML='';
-CATS.forEach(c=>{
-let d=document.createElement('div');d.className='proj';d.innerHTML='<div style="font-size:32px">'+c.emoji+'</div><b>'+c.name+'</b><br>'+DB.projects.filter(p=>p.cat===c.id).length+' مشاريع<br><button class="btn2" onclick="openCat(\''+c.id+'\')">شوف المشاريع ✅</button>';
-ac.appendChild(d);
-});
-document.getElementById('tipsBox').innerHTML=CATS.map(c=>'<div class="tip"><b>'+c.emoji+' '+c.name+':</b> '+c.tip+'</div><div class="story">'+c.story+'</div>').join('');
-document.getElementById('investorList').innerHTML=DB.investors.map(x=>'<div class="story">👤 '+x.name+' - '+x.amount+' درهم - '+x.date+'</div>').join('')||'مازال حتى مستثمر';
+let ac=document.getElementById('allCats');ac.innerHTML='';CATS.forEach(c=>{let d=document.createElement('div');d.className='proj';d.innerHTML='<div style="font-size:32px">'+c.emoji+'</div><b>'+c.name+'</b><br>'+DB.projects.filter(p=>p.cat===c.id).length+' مشاريع<br><button class="btn2" style="background:#0E7A5F;color:#fff" onclick="openCat(\''+c.id+'\')">عرض</button>';ac.appendChild(d);});
+document.getElementById('stories').innerHTML=STORIES.map(s=>'<div style="background:#E8F5E9;border-radius:12px;padding:12px;margin:8px 0">'+s.emoji+' '+s.text+'</div>').join('');
+document.getElementById('investorList').innerHTML=DB.investors.map(x=>'<div>👤 '+x.name+' - '+x.amount+' درهم</div>').join('');
+document.getElementById('statProj').textContent=DB.projects.length+22;
 }
-function openCat(id){cat=id;showTab('projects');renderProjects();renderCats();let c=CATS.find(x=>x.id===id);if(c)showCatInfo(c);}
-function showCatInfo(c){
-document.getElementById('catInfo').innerHTML='<div class="card" style="margin:14px 0"><h3>'+c.emoji+' '+c.name+'</h3><div class="tip"><b>نصيحة:</b> '+c.tip+'</div><div class="story"><b>قصة نجاح:</b> '+c.story+'</div><button class="btn2" onclick="toast(\'عجبك هاد المجال؟ زيد مشروعك فيه ✅\')">زيد مشروع فهاد المجال</button></div>';
-}
+function openCat(id){cat=id;renderProjects();renderCats();window.scrollTo({top:0,behavior:'smooth'});}
 function renderProjects(){
 let q=(document.getElementById('searchProj').value||'').toLowerCase();
 let list=document.getElementById('projList');list.innerHTML='';
 DB.projects.filter(p=>(cat==='all'||p.cat===cat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q))).forEach(p=>{
-let d=document.createElement('div');d.className='proj';d.innerHTML='<b>'+p.name+'</b><br><span class="badge">'+p.cat+' | '+p.owner+'</span><br>'+p.desc+'<br><b>'+p.amount+' درهم</b><br><button class="btn" onclick="invest('+Math.min(500,p.amount)+')">استثمر ✅</button> <button class="btn2" onclick="showTab(\'contracts\')">عقد ✅</button> <button onclick="deleteProject('+p.id+')">🗑️ مسح</button> <button onclick="toast(\'تفاصيل: '+p.name+' - '+p.amount+' درهم ✅\')">تفاصيل</button>';
+let d=document.createElement('div');d.className='proj';d.innerHTML='<div style="font-size:44px;text-align:center;background:#F6F7F5;border-radius:12px;padding:14px">'+(p.img||'💼')+'</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+' • '+p.owner+'</span><p style="margin:6px 0;color:#555;font-size:14px">'+p.desc+'</p><b>'+p.amount+' درهم</b><br><button class="btn" onclick="invest('+Math.min(500,p.amount)+')">استثمر</button> <button class="btn2" style="background:#eee;color:#111" onclick="showTab(\'contracts\')">عقد</button>';
 list.appendChild(d);
 });
 }
-function invest(a){
-let name=document.getElementById('invName').value||'مستثمر';
-let phone=document.getElementById('invPhone').value||'---';
-DB.investors.push({id:Date.now(),name:name,phone:phone,amount:a,date:new Date().toLocaleDateString()});
-DB.wallet.balance+=a;DB.wallet.profit+=a*0.05;DB.wallet.transactions.push({type:'استثمار',amount:a,date:new Date().toLocaleDateString()});
-saveDB();updateWallet();renderCats();
-document.getElementById('invResult').textContent='تم الاستثمار: '+a+' درهم ✅ تسجل فقاعدة البيانات';
-toast('استثمرتي '+a+' درهم ✅');
-}
-function addProject(){
-let owner=document.getElementById('ownerName').value||'صاحب مشروع';
-let phone=document.getElementById('ownerPhone').value||'---';
-let n=document.getElementById('pName').value,a=document.getElementById('pAmount').value,c=document.getElementById('pCat').value,d=document.getElementById('pDesc').value;
-if(!n||!a){document.getElementById('addResult').textContent='عمر الاسم والمبلغ ❌';toast('عمر الاسم والمبلغ ❌');return;}
-DB.projects.push({id:Date.now(),owner:owner,phone:phone,name:n,cat:c,amount:Number(a),desc:d||'مشروع جديد',date:new Date().toLocaleDateString()});
-saveDB();renderProjects();renderCats();
-document.getElementById('addResult').textContent='تم نشر مشروعك ✅ وتسجل فقاعدة البيانات';
-toast('تم نشر مشروعك ✅');showTab('projects');
-}
-function clearAdd(){['ownerName','ownerPhone','pName','pAmount','pDesc'].forEach(id=>document.getElementById(id).value='');toast('تم مسح الخانات ✅');}
+function invest(a){let name=document.getElementById('invName').value||'مستثمر';let phone=document.getElementById('invPhone').value||'---';DB.investors.push({id:Date.now(),name:name,phone:phone,amount:a,date:new Date().toLocaleDateString()});DB.wallet.balance+=a;DB.wallet.profit+=a*0.05;DB.wallet.transactions.push({type:'استثمار',amount:a,date:new Date().toLocaleDateString()});saveDB();updateWallet();renderCats();document.getElementById('invResult').textContent='تم الاستثمار: '+a+' درهم ✅';toast('تم الاستثمار: '+a+' درهم ✅');}
+function addProject(){let owner=document.getElementById('ownerName').value||'صاحب مشروع';let phone=document.getElementById('ownerPhone').value||'---';let n=document.getElementById('pName').value,a=document.getElementById('pAmount').value,c=document.getElementById('pCat').value,d=document.getElementById('pDesc').value;if(!n||!a){toast('أكمل الاسم والمبلغ');return;}DB.projects.push({id:Date.now(),owner:owner,phone:phone,name:n,cat:c,amount:Number(a),desc:d||'مشروع جديد',date:new Date().toLocaleDateString(),img:'💼'});saveDB();renderProjects();renderCats();document.getElementById('addResult').textContent='تم نشر مشروعك ✅';toast('تم نشر مشروعك ✅');}
 function updateWallet(){document.getElementById('balance').textContent=DB.wallet.balance;document.getElementById('profit').textContent=DB.wallet.profit.toFixed(0);}
-function showBalance(){toast('الرصيد ديالك: '+DB.wallet.balance+' درهم ✅');}
-function deposit(){let a=Number(document.getElementById('depAmount').value||0);if(a<=0){toast('كتب مبلغ صحيح ❌');return;}DB.wallet.balance+=a;DB.wallet.transactions.push({type:'إيداع',amount:a,date:new Date().toLocaleDateString()});saveDB();updateWallet();document.getElementById('walletResult').textContent='تم الإيداع: '+a+' درهم ✅';toast('تم الإيداع: '+a+' درهم ✅');}
-function withdraw(){if(DB.wallet.balance<=0){toast('الرصيد 0 ❌');return;}let amt=DB.wallet.balance;DB.wallet.transactions.push({type:'سحب',amount:amt,date:new Date().toLocaleDateString()});DB.wallet.balance=0;saveDB();updateWallet();document.getElementById('walletResult').textContent='تم طلب السحب: '+amt+' درهم ✅';toast('تم طلب السحب: '+amt+' درهم ✅');}
-function buyVIP(){toast('تم شراء VIP - 99 درهم ✅');document.getElementById('walletResult').textContent='تم شراء VIP - 99 درهم ✅';}
-function buyPRO(){toast('تم شراء PRO - 49 درهم ✅');document.getElementById('walletResult').textContent='تم شراء PRO - 49 درهم ✅';}
-function buyContractBtn(){makeContract();}
-function makeContract(){
-let proj=document.getElementById('contractProj').value||'مشروع';
-DB.contracts.push({id:Date.now(),project:proj,amount:200,stage:'30%',date:new Date().toLocaleDateString()});
-saveDB();
-let d=document.createElement('div');d.innerHTML='<div class="proj">عقد جديد ✅ - '+proj+' - 30% / 40% / 30% - 3 توقيعات - 200 درهم</div>';document.getElementById('contractList').appendChild(d);
-toast('تم دير عقد جديد ✅');
-}
-function showContracts(){toast('عندك '+DB.contracts.length+' عقد ✅');}
-function sendSupport(){
-let name=document.getElementById('supName').value||'زائر';
-let msg=document.getElementById('supMsg').value||'';
-if(!msg){toast('كتب رسالتك أولا ❌');return;}
-DB.messages.push({id:Date.now(),name:name,msg:msg,date:new Date().toLocaleDateString()});saveDB();
-document.getElementById('supResult').textContent='تم إرسال رسالتك للدعم ✅';toast('تم إرسال رسالتك للدعم ✅');
-}
-function saveBank(){let r=document.getElementById('bankRIB').value,h=document.getElementById('bankHolder').value,br=document.getElementById('bankBranch').value;if(r){DB.banks[0]={id:1,bank:'Attijariwafa',rib:r,holder:h||'Mchrou3i',branch:br||'القنيطرة'};saveDB();document.getElementById('bankInfo').textContent='البنك محدث - RIB: '+r+' - صاحب الحساب: '+(h||'Mchrou3i')+' - الفرع: '+(br||'القنيطرة');}document.getElementById('bankResult').textContent='تم حفظ البنك ✅';toast('تم حفظ البنك ✅');}
-function showBank(){toast('البنك: '+DB.banks[0].rib+' ✅');}
-function adminClick(){clicks++;if(clicks>=5){clicks=0;let p=prompt('Admin PIN:');if(p==='1234'){showTab('database');toast('مرحبا Admin ✅');}else toast('PIN غالط ❌');}else if(clicks>1){toast('كليكي '+(5-clicks)+' مرات أخرى باش تدخل Admin');}}
+function deposit(){let a=Number(document.getElementById('depAmount').value||0);if(a<=0){toast('أدخل مبلغ صحيح');return;}DB.wallet.balance+=a;DB.wallet.transactions.push({type:'إيداع',amount:a,date:new Date().toLocaleDateString()});saveDB();updateWallet();document.getElementById('walletResult').textContent='تم الإيداع: '+a+' درهم ✅';toast('تم الإيداع ✅');}
+function withdraw(){if(DB.wallet.balance<=0){toast('الرصيد 0');return;}let amt=DB.wallet.balance;DB.wallet.transactions.push({type:'سحب',amount:amt,date:new Date().toLocaleDateString()});DB.wallet.balance=0;saveDB();updateWallet();document.getElementById('walletResult').textContent='تم طلب السحب: '+amt+' درهم ✅';toast('تم طلب السحب ✅');}
+function buyVIP(){toast('VIP - 99 درهم ✅');}
+function buyPRO(){toast('PRO - 49 درهم ✅');}
+function makeContract(){let proj=document.getElementById('contractProj').value||'مشروع';DB.contracts.push({id:Date.now(),project:proj,amount:200,stage:'30%',date:new Date().toLocaleDateString()});saveDB();let d=document.createElement('div');d.innerHTML='<div style="background:#E8F5E9;padding:12px;border-radius:12px;margin:8px 0">عقد - '+proj+' - 200 درهم - 30% / 40% / 30%</div>';document.getElementById('contractList').appendChild(d);toast('تم إنشاء العقد ✅');}
+function sendSupport(){let name=document.getElementById('supName').value||'زائر';let msg=document.getElementById('supMsg').value||'';if(!msg){toast('اكتب رسالتك');return;}DB.messages.push({id:Date.now(),name:name,msg:msg,date:new Date().toLocaleDateString()});saveDB();document.getElementById('supResult').textContent='تم الإرسال ✅';toast('تم الإرسال ✅');}
+function saveBank(){let r=document.getElementById('bankRIB').value,h=document.getElementById('bankHolder').value,br=document.getElementById('bankBranch').value;if(r){DB.banks[0]={id:1,bank:'Attijariwafa',rib:r,holder:h||'Mchrou3i',branch:br||'القنيطرة'};saveDB();document.getElementById('bankInfo').textContent='Attijariwafa - '+r+' - '+(h||'Mchrou3i')+' - '+(br||'القنيطرة');}document.getElementById('bankResult').textContent='تم الحفظ ✅';toast('تم حفظ البنك ✅');}
+function adminClick(){clicks++;if(clicks>=5){clicks=0;let p=prompt('Admin PIN:');if(p==='1234'){showTab('database');toast('مرحبا Admin ✅');}else toast('PIN غير صحيح');}}
 function refreshAll(){renderLogos();renderCats();renderProjects();updateWallet();updateDBStats();}
-loadDB();refreshAll();updateWallet();
-if(DB.settings.logo)document.getElementById('myLogo').textContent=DB.settings.logo;
-if(DB.settings.logo)document.getElementById('logoNow').textContent='اللوغو: '+DB.settings.logo;
+loadDB();refreshAll();updateWallet();if(DB.settings.logo)document.getElementById('myLogo').textContent=DB.settings.logo;
 </script>
 </body>
 </html>
