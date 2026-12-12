@@ -5,101 +5,91 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mein Projekt - Mchrou3i</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#F5F0FA;color:#1A0F2E;padding-bottom:76px}
-.authWrap{min-height:100vh;background:linear-gradient(160deg,#7C3AED,#4C1D95 55%,#2E1065);display:flex;align-items:center;justify-content:center;padding:18px}
-.authCard{background:#fff;border-radius:26px;padding:28px 22px;width:100%;max-width:430px;text-align:center;box-shadow:0 20px 60px rgba(0,0,0,.35)}
-.logoBig{width:96px;height:96px;margin:0 auto 10px;border-radius:28px;background:linear-gradient(135deg,#7C3AED,#D946EF);display:flex;align-items:center;justify-content:center}
-.logoBig span{font-size:46px;font-weight:900;color:#fff}
-.logoSmall{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#7C3AED,#D946EF);display:flex;align-items:center;justify-content:center;cursor:pointer;flex-shrink:0}
-.logoSmall span{font-size:21px;font-weight:900;color:#fff}
-input,select,textarea{width:100%;padding:14px;border-radius:13px;border:1.5px solid #E5E5E5;font-size:15px;margin:6px 0;outline:none;background:#fff}
-input:focus,select:focus,textarea:focus{border-color:#7C3AED}
-.btn{width:100%;padding:15px;border-radius:13px;border:0;background:linear-gradient(135deg,#7C3AED,#D946EF);color:#fff;font-weight:800;font-size:16px;cursor:pointer;margin:6px 0}
-.btn2{width:100%;padding:15px;border-radius:13px;border:0;background:#7C3AED;color:#fff;font-weight:800;font-size:16px;cursor:pointer;margin:6px 0}
-.btnGhost{width:100%;padding:13px;border-radius:13px;border:2px solid #eee;background:#fff;font-weight:700;cursor:pointer;margin:6px 0}
-.btnSmall{padding:13px 18px;border-radius:12px;border:0;background:linear-gradient(135deg,#7C3AED,#D946EF);color:#fff;font-weight:700;cursor:pointer;font-size:15px;margin:4px}
-.btnGreen{padding:13px 18px;border-radius:12px;border:0;background:#7C3AED;color:#fff;font-weight:700;cursor:pointer;font-size:15px;margin:4px}
-.btnGray{padding:13px 18px;border-radius:12px;border:0;background:#EDE9FE;color:#2E1065;font-weight:700;cursor:pointer;font-size:15px;margin:4px}
-.btnRed{padding:13px 18px;border-radius:12px;border:0;background:#E53935;color:#fff;font-weight:700;cursor:pointer;font-size:15px;margin:4px}
-header{background:#fff;padding:11px 16px;display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:40;box-shadow:0 2px 12px rgba(0,0,0,.06)}
-.burger{width:44px;height:44px;border:0;background:#F5F0FA;border-radius:12px;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
-.burger span{display:block;width:22px;height:3px;background:#7C3AED;border-radius:99px}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui;background:#FFF8E7;color:#1A2E22;padding-bottom:80px}
+button{cursor:pointer}
+.authWrap{min-height:100vh;background:linear-gradient(160deg,#0B3D2E,#0E6B4D);display:flex;align-items:center;justify-content:center;padding:16px}
+.authCard{background:#fff;border-radius:24px;padding:26px 20px;width:100%;max-width:430px;text-align:center;box-shadow:0 20px 50px rgba(0,0,0,.3)}
+.logoBig{width:96px;height:96px;margin:0 auto 10px;border-radius:28px;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;position:relative}
+.logoBig span{font-size:48px;font-weight:900;color:#fff}
+.logoBig i{position:absolute;top:10px;left:12px;color:#FFE9A8;font-style:normal;font-size:18px}
+.logoSmall{width:46px;height:46px;border-radius:14px;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;cursor:pointer;position:relative;flex-shrink:0}
+.logoSmall span{font-size:20px;font-weight:900;color:#fff}
+.logoSmall i{position:absolute;top:3px;left:5px;color:#FFE9A8;font-style:normal;font-size:10px}
+input,select,textarea{width:100%;padding:14px;border-radius:12px;border:1.5px solid #ddd;font-size:15px;margin:6px 0;outline:none;background:#fff}
+input:focus,select:focus,textarea:focus{border-color:#0E6B4D}
+.btn{width:100%;padding:15px;border-radius:12px;border:0;background:linear-gradient(135deg,#0B3D2E,#0E6B4D);color:#fff;font-weight:800;font-size:16px;margin:6px 0}
+.btnGold{width:100%;padding:15px;border-radius:12px;border:0;background:linear-gradient(135deg,#C9A227,#E6C65A);color:#0B3D2E;font-weight:800;font-size:16px;margin:6px 0}
+.btnGhost{width:100%;padding:13px;border-radius:12px;border:2px solid #eee;background:#fff;font-weight:700;margin:6px 0}
+.btnSmall{padding:13px 18px;border-radius:12px;border:0;background:#0B3D2E;color:#fff;font-weight:700;font-size:15px;margin:4px}
+.btnGreen{padding:13px 18px;border-radius:12px;border:0;background:#0E6B4D;color:#fff;font-weight:700;font-size:15px;margin:4px}
+.btnGray{padding:13px 18px;border-radius:12px;border:0;background:#FFF1C6;color:#0B3D2E;font-weight:700;font-size:15px;margin:4px}
+.btnRed{padding:13px 18px;border-radius:12px;border:0;background:#E53935;color:#fff;font-weight:700;font-size:15px;margin:4px}
+header{background:#fff;padding:11px 14px;display:flex;justify-content:space-between;align-items:center;gap:10px;position:sticky;top:0;z-index:40;box-shadow:0 2px 10px rgba(0,0,0,.06);border-bottom:3px solid #C9A227}
+.burger{width:44px;height:44px;border:0;background:#FFF8E7;border-radius:12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px}
+.burger span{display:block;width:22px;height:3px;background:#0B3D2E;border-radius:99px}
 #overlay{display:none;position:fixed;inset:0;background:rgba(0,0,0,.45);z-index:50}
-#sideMenu{position:fixed;top:0;right:0;bottom:0;width:290px;max-width:85vw;background:#fff;z-index:60;transform:translateX(105%);transition:.3s;box-shadow:-10px 0 40px rgba(0,0,0,.2);overflow:auto;padding-bottom:20px}
+#sideMenu{position:fixed;top:0;right:0;bottom:0;width:290px;max-width:85vw;background:#fff;z-index:60;transform:translateX(105%);transition:.3s;overflow:auto;padding-bottom:20px}
 #sideMenu.open{transform:translateX(0)}
 #overlay.show{display:block}
-.sideHead{background:linear-gradient(135deg,#7C3AED,#D946EF);color:#fff;padding:22px 18px;position:relative}
-.sideHead h2{margin:8px 0 2px;font-size:24px}
-.sideHead p{margin:0;opacity:.9;font-size:13px}
-.sideItem{display:flex;align-items:center;gap:12px;padding:14px 18px;cursor:pointer;font-weight:700;border-bottom:1px solid #F3F0FF}
-.sideItem:hover{background:#F5F0FA}
-.sideItem i{width:38px;height:38px;border-radius:12px;background:#EDE9FE;display:flex;align-items:center;justify-content:center;font-size:18px;font-style:normal}
+.sideHead{background:linear-gradient(135deg,#0B3D2E,#0E6B4D);color:#fff;padding:22px 18px;position:relative;border-bottom:4px solid #C9A227}
+.sideItem{display:flex;align-items:center;gap:12px;padding:14px 18px;cursor:pointer;font-weight:700;border-bottom:1px solid #FFF1C6}
+.sideItem:hover{background:#FFF8E7}
+.sideItem i{width:38px;height:38px;border-radius:12px;background:#FFF1C6;display:flex;align-items:center;justify-content:center;font-size:18px;font-style:normal}
 .sideItem small{display:block;color:#888;font-weight:400;font-size:12px}
-.sideClose{position:absolute;top:14px;left:14px;border:0;background:rgba(255,255,255,.25);color:#fff;width:36px;height:36px;border-radius:50%;font-size:18px;cursor:pointer}
+.sideClose{position:absolute;top:14px;left:14px;border:0;background:rgba(255,255,255,.25);color:#fff;width:36px;height:36px;border-radius:50%;font-size:18px}
 .page{display:none}.page.active{display:block}
-.heroNew{background:linear-gradient(150deg,#7C3AED 0%,#6D28D9 45%,#2E1065 100%);color:#fff;padding:28px 18px 20px;border-radius:0 0 30px 30px;position:relative;overflow:hidden}
-.heroNew:after{content:'';position:absolute;width:220px;height:220px;background:rgba(217,70,239,.35);border-radius:50%;top:-80px;left:-60px}
-.heroNew:before{content:'';position:absolute;width:180px;height:180px;background:rgba(255,255,255,.1);border-radius:50%;bottom:-60px;right:-40px}
-.heroNew>*{position:relative;z-index:1}
-.heroBadge{display:inline-block;background:rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:1px}
-.heroNew h2{font-size:32px;margin:12px 0 6px;line-height:1.25}
-.heroNew p{opacity:.92;margin:0 0 14px;font-size:15px;line-height:1.6}
-.searchHome{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px 6px 6px 12px;box-shadow:0 10px 30px rgba(0,0,0,.2)}
-.searchHome input{border:0;margin:0;padding:12px 6px;font-size:15px}
-.searchHome button{border:0;background:#7C3AED;color:#fff;border-radius:10px;padding:12px 18px;font-weight:800;cursor:pointer;white-space:nowrap}
-.heroStats{display:flex;gap:10px;margin-top:16px}
-.stat{background:#fff;border-radius:16px;padding:13px;text-align:center;flex:1;min-width:90px;color:#1A0F2E;box-shadow:0 4px 14px rgba(0,0,0,.08)}
-.stat b{font-size:21px;display:block;color:#7C3AED}
+.heroNew{background:linear-gradient(150deg,#0B3D2E,#0E6B4D);color:#fff;padding:26px 18px 20px;border-radius:0 0 28px 28px;border-bottom:5px solid #C9A227}
+.heroNew h2{font-size:31px;margin:10px 0 6px}
+.heroNew p{opacity:.92;margin:0 0 14px}
+.searchHome{display:flex;gap:8px;background:#fff;border-radius:14px;padding:6px}
+.searchHome input{border:0;margin:0}
+.searchHome button{border:0;background:#0B3D2E;color:#fff;border-radius:10px;padding:12px 18px;font-weight:800;white-space:nowrap}
+.heroStats{display:flex;gap:10px;margin-top:14px}
+.stat{background:#fff;border-radius:14px;padding:12px;text-align:center;flex:1;color:#0B3D2E}
+.stat b{font-size:20px;display:block;color:#0E6B4D}
 .stat span{font-size:12px;color:#666}
-.trustRow{display:flex;gap:8px;margin:14px 14px 0;overflow-x:auto;padding-bottom:4px}
-.trustChip{background:#fff;border-radius:999px;padding:9px 14px;font-size:13px;font-weight:700;white-space:nowrap;box-shadow:0 2px 8px rgba(0,0,0,.05);border:1px solid #EDE9FE}
 .sectionHead{display:flex;justify-content:space-between;align-items:center;padding:18px 16px 0}
-.sectionHead h3{margin:0;font-size:19px}
-.sectionHead button{border:0;background:none;color:#7C3AED;font-weight:800;cursor:pointer;font-size:14px}
-.card{background:#fff;border-radius:18px;padding:16px;margin:14px;box-shadow:0 4px 16px rgba(124,58,237,.06)}
+.sectionHead h3{margin:0;font-size:18px}
+.sectionHead button{border:0;background:none;color:#0E6B4D;font-weight:800;font-size:14px}
+.card{background:#fff;border-radius:16px;padding:16px;margin:14px;box-shadow:0 3px 12px rgba(0,0,0,.05);border:1px solid #FFE9A8}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(165px,1fr));gap:12px}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.proj{border:1px solid #EDE9FE;border-radius:18px;padding:13px;background:#fff;cursor:pointer;position:relative}
-.catBtn{padding:11px 14px;border-radius:999px;border:2px solid #EDE9FE;background:#fff;cursor:pointer;font-weight:700;margin:3px;font-size:14px}
-.catBtn.active{background:#7C3AED;color:#fff;border-color:#7C3AED}
-.badge{background:#F5F0FA;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#7C3AED}
-.badgeG{background:#EDE9FE;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#7C3AED}
-.back{padding:10px 16px;border-radius:999px;border:0;background:#EDE9FE;font-weight:700;cursor:pointer;margin:14px 0 0 14px;color:#7C3AED}
-.topTitle{padding:18px 16px 0;font-size:24px;font-weight:900;margin:0}
+.proj{border:1px solid #FFE9A8;border-radius:16px;padding:13px;background:#fff;cursor:pointer}
+.catBtn{padding:10px 14px;border-radius:999px;border:2px solid #FFE9A8;background:#fff;cursor:pointer;font-weight:700;margin:3px;font-size:14px}
+.catBtn.active{background:#0B3D2E;color:#fff;border-color:#0B3D2E}
+.badge{background:#FFF1C6;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:700;color:#0B3D2E}
+.badgeLive{background:#E53935;padding:5px 10px;border-radius:999px;font-size:12px;font-weight:800;color:#fff}
+.back{padding:10px 16px;border-radius:999px;border:0;background:#FFF1C6;font-weight:700;margin:14px 0 0 14px;color:#0B3D2E}
+.topTitle{padding:18px 16px 0;font-size:23px;font-weight:900;margin:0}
 .topSub{padding:4px 16px 0;color:#666;font-size:14px}
-#toast{position:fixed;bottom:82px;left:50%;transform:translateX(-50%);background:#1A0F2E;color:#fff;padding:13px 22px;border-radius:999px;font-weight:700;z-index:9999;display:none;max-width:92%;text-align:center}
-.bottomNav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0 8px;border-top:1px solid #EDE9FE;z-index:30}
-.bottomNav button{border:0;background:none;font-size:12px;cursor:pointer;font-weight:700;padding:6px;position:relative;color:#666}
-.bottomNav button.active{color:#7C3AED}
+#toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:#0B3D2E;color:#fff;padding:13px 22px;border-radius:999px;font-weight:700;z-index:9999;display:none;max-width:92%;text-align:center}
+.bottomNav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;justify-content:space-around;padding:10px 0 8px;border-top:2px solid #C9A227;z-index:30}
+.bottomNav button{border:0;background:none;font-size:12px;font-weight:700;padding:6px;color:#666}
+.bottomNav button.active{color:#0E6B4D}
 .bottomNav button i{font-style:normal;font-size:20px;display:block}
-.dot{position:absolute;top:2px;right:8px;background:#D946EF;color:#fff;font-size:10px;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}
-.bigDetail{font-size:72px;text-align:center;background:#F5F0FA;border-radius:18px;padding:22px;margin:14px}
-.kpi{background:#EDE9FE;border-radius:14px;padding:14px;margin:10px 14px;font-weight:700;color:#2E1065}
-.chatBox{background:#F5F0FA;border-radius:14px;padding:12px;max-height:220px;overflow:auto;margin:10px 0}
-.msg{background:#fff;border-radius:12px;padding:10px;margin:6px 0;border:1px solid #EDE9FE}
+.dot{position:absolute;top:2px;right:8px;background:#C9A227;color:#fff;font-size:10px;width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center}
+.bigDetail{font-size:68px;text-align:center;background:#FFF8E7;border-radius:16px;padding:20px;margin:14px;border:1px solid #FFE9A8}
+.kpi{background:#FFF1C6;border-radius:12px;padding:12px;margin:10px 14px;font-weight:700}
+.chatBox{background:#FFF8E7;border-radius:12px;padding:12px;max-height:220px;overflow:auto;margin:10px 0;border:1px solid #FFE9A8}
+.msg{background:#fff;border-radius:10px;padding:10px;margin:6px 0;border:1px solid #FFE9A8}
 .langRow{display:flex;gap:5px;justify-content:center;margin:10px 0;flex-wrap:wrap}
-.langRow button{padding:9px 12px;border-radius:999px;border:2px solid #EDE9FE;background:#fff;cursor:pointer;font-weight:700;font-size:13px}
-.langRow button.active{background:#7C3AED;color:#fff;border-color:#7C3AED}
-.progress{height:10px;background:#EDE9FE;border-radius:999px;overflow:hidden}
-.progress div{height:100%;background:linear-gradient(90deg,#7C3AED,#D946EF)}
-.empty{padding:24px;text-align:center;color:#777;background:#F8F5FF;border-radius:14px;border:1px dashed #D8B4FE}
-.stepCard{background:#fff;border-radius:18px;padding:16px;text-align:center;border:1px solid #EDE9FE}
-.stepCard b{display:block;margin:6px 0}
-.stepCard small{color:#666}
-.ctaCard{background:linear-gradient(135deg,#7C3AED,#D946EF);color:#fff;border-radius:20px;padding:20px;margin:14px;text-align:center}
-.ctaCard h3{margin:0 0 6px;font-size:22px}
-.ctaCard p{margin:0 0 14px;opacity:.95}
-.iconBox{width:56px;height:56px;border-radius:16px;background:linear-gradient(135deg,#7C3AED,#D946EF);display:flex;align-items:center;justify-content:center;color:#fff;font-size:26px;font-weight:900;margin:0 auto 8px}
-.adminStat{background:linear-gradient(135deg,#7C3AED,#2E1065);color:#fff;border-radius:16px;padding:16px;text-align:center}
-.adminStat b{font-size:28px;display:block}
-.adminStat span{font-size:13px;opacity:.9}
-.ruleBox{background:#FFF7ED;border:1px solid #FDBA74;border-radius:14px;padding:13px;margin:8px 0}
-.ruleBox b{color:#9A3412}
-.warnBox{background:#FEF2F2;border:1px solid #FCA5A5;border-radius:14px;padding:13px;margin:8px 0}
-.warnBox b{color:#991B1B}
-.okBox{background:#F0FDF4;border:1px solid #86EFAC;border-radius:14px;padding:13px;margin:8px 0}
-table{width:100%;border-collapse:collapse;font-size:14px}
-table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
+.langRow button{padding:9px 12px;border-radius:999px;border:2px solid #eee;background:#fff;font-weight:700;font-size:13px}
+.langRow button.active{background:#0B3D2E;color:#fff;border-color:#0B3D2E}
+.progress{height:10px;background:#FFF1C6;border-radius:999px;overflow:hidden}
+.progress div{height:100%;background:linear-gradient(90deg,#0B3D2E,#C9A227)}
+.empty{padding:22px;text-align:center;color:#777;background:#FFF8E7;border-radius:12px;border:1px dashed #C9A227}
+.iconBox{width:54px;height:54px;border-radius:14px;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;color:#fff;font-size:24px;font-weight:900;margin:0 auto 8px}
+.ctaCard{background:linear-gradient(135deg,#0B3D2E,#0E6B4D);color:#fff;border-radius:18px;padding:20px;margin:14px;text-align:center;border:2px solid #C9A227}
+.adminStat{background:linear-gradient(135deg,#0B3D2E,#0E6B4D);color:#fff;border-radius:14px;padding:14px;text-align:center}
+.adminStat b{font-size:26px;display:block}
+.ruleBox{background:#FFF7ED;border:1px solid #FDBA74;border-radius:12px;padding:12px;margin:8px 0}
+.warnBox{background:#FEF2F2;border:1px solid #FCA5A5;border-radius:12px;padding:12px;margin:8px 0}
+.okBox{background:#F0FDF4;border:1px solid #86EFAC;border-radius:12px;padding:12px;margin:8px 0}
+.stepDot{width:34px;height:34px;border-radius:50%;background:#FFF1C6;display:flex;align-items:center;justify-content:center;font-weight:800;color:#0B3D2E}
+.stepDot.active{background:#0B3D2E;color:#fff}
+.stepDot.done{background:#C9A227;color:#fff}
+.liveBox{background:#111;border-radius:16px;padding:18px;color:#fff;text-align:center;margin:14px}
+.liveBox h3{margin:6px 0}
 </style>
 </head>
 <body>
@@ -109,14 +99,14 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <div id="sideMenu">
 <button class="sideClose" onclick="closeMenu()">✕</button>
 <div class="sideHead">
-<div class="logoSmall" style="background:#fff"><span style="color:#7C3AED">M</span></div>
-<h2>Mein Projekt</h2>
-<p>Mchrou3i • مشروعي • مجاني 100%</p>
-<p style="margin-top:8px;background:rgba(255,255,255,.2);display:inline-block;padding:6px 12px;border-radius:999px" id="sideUser">مستخدم</p>
+<div class="logoSmall" style="background:#fff"><span style="color:#0B3D2E">M</span><i>★</i></div>
+<h2>Mein Projekt</h2><p>Mchrou3i • مشروعي • مجاني 100%</p>
+<p id="sideUser" style="margin-top:8px;background:rgba(255,255,255,.2);display:inline-block;padding:6px 12px;border-radius:999px">مستخدم</p>
 </div>
 <div class="sideItem" onclick="goMenu('home')"><i>⌂</i><div>الرئيسية<small>الواجهة الرئيسية</small></div></div>
 <div class="sideItem" onclick="goMenu('projects')"><i>▦</i><div>كل المشاريع<small>شوف المشاريع</small></div></div>
-<div class="sideItem" onclick="goMenu('add')"><i>+</i><div>أضف مشروعك<small>نشر مجاني</small></div></div>
+<div class="sideItem" onclick="goMenu('add')"><i>+</i><div>أضف مشروعك<small>نشر مجاني - 3 خطوات</small></div></div>
+<div class="sideItem" onclick="goMenu('live')"><i>●</i><div>البث المباشر<small>قدم مشروعك مباشرة</small></div></div>
 <div class="sideItem" onclick="goMenu('wallet')"><i>◉</i><div>نشاطي<small>مشاريعي ومشاركاتي</small></div></div>
 <div class="sideItem" onclick="goMenu('contracts')"><i>≡</i><div>الاتفاقات<small>اتفاقات مجانية</small></div></div>
 <div class="sideItem" onclick="goMenu('favorites')"><i>♥</i><div>المفضلة<small>المشاريع لي عجبوك</small></div></div>
@@ -129,14 +119,14 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 
 <div id="authScreen" class="authWrap">
 <div class="authCard">
-<div class="logoBig"><span>M</span></div>
+<div class="logoBig"><span>M</span><i>★</i></div>
 <h1 style="margin:6px 0 2px;font-size:29px">Mein Projekt</h1>
-<div style="font-size:12px;color:#888;font-weight:700;letter-spacing:2px">MCHROU3I • مشروعي</div>
-<p style="color:#666;font-size:14px" id="authSub">سجل حسابك أولا، عاد دخل للتطبيق</p>
+<div style="font-size:12px;color:#888;font-weight:700">MCHROU3I • مشروعي • أخضر زمردي + ذهبي</div>
+<p id="authSub" style="color:#666;font-size:14px">سجل حسابك أولا، عاد دخل للتطبيق</p>
 <div id="loginBox">
 <input id="loginEmail" placeholder="الإيميل أو رقم الهاتف">
 <input id="loginPass" type="password" placeholder="كلمة السر">
-<button class="btn2" onclick="doLogin()">تسجيل الدخول</button>
+<button class="btn" onclick="doLogin()">تسجيل الدخول</button>
 <button class="btnGhost" onclick="showSignup()">ما عندكش حساب؟ إنشاء حساب جديد</button>
 <p id="loginMsg" style="color:#E53935;font-weight:700"></p>
 </div>
@@ -145,8 +135,8 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <input id="suEmail" placeholder="الإيميل أو رقم الهاتف">
 <input id="suPass" type="password" placeholder="كلمة السر - 4 حروف على الأقل">
 <select id="suType"><option value="مهتم">أنا مهتم - بغيت نشارك فمشاريع</option><option value="صاحب مشروع">أنا صاحب مشروع - بغيت ننشر مشروعي</option></select>
-<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;text-align:right;margin:8px 0"><input type="checkbox" id="agreeRules" style="width:18px;height:18px;margin:0"> <span>قريت ووافقت على <b style="color:#7C3AED;cursor:pointer" onclick="showRulesOnly()">المعايير القانونية</b> - ما غاديش نتجاوز الحدود</span></label>
-<button class="btn" onclick="doSignup()">إنشاء الحساب مجانا</button>
+<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;text-align:right;margin:8px 0"><input type="checkbox" id="agreeRules" style="width:18px;height:18px;margin:0"> <span>قريت ووافقت على المعايير القانونية</span></label>
+<button class="btnGold" onclick="doSignup()">إنشاء الحساب مجانا</button>
 <button class="btnGhost" onclick="showLogin()">عندك حساب؟ تسجيل الدخول</button>
 <p id="signupMsg" style="font-weight:700"></p>
 </div>
@@ -157,32 +147,29 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <button onclick="setAuthLang('de',this)">Deutsch</button>
 <button onclick="setAuthLang('es',this)">Español</button>
 </div>
-<div style="font-size:12px;color:#999">Mein Projekt - كولشي مجاني</div>
 </div>
 </div>
 
 <div id="appScreen" style="display:none">
 <header>
-<button class="burger" onclick="openMenu()" aria-label="القائمة"><span></span><span></span><span></span></button>
+<button class="burger" onclick="openMenu()"><span></span><span></span><span></span></button>
 <div style="display:flex;gap:11px;align-items:center;flex:1;justify-content:center">
-<div class="logoSmall" onclick="adminClick()"><span>M</span></div>
+<div class="logoSmall" onclick="adminClick()"><span>M</span><i>★</i></div>
 <div><b style="font-size:19px">Mein Projekt</b><div style="font-size:11px;color:#888">Mchrou3i • <span id="userNameTop">مستخدم</span></div></div>
 </div>
-<button style="border:0;background:#F5F0FA;border-radius:50%;width:42px;height:42px;cursor:pointer;font-size:18px;position:relative" onclick="showPage('notif')">●<span class="dot" id="notifDot" style="display:none">0</span></button>
+<button style="border:0;background:#FFF8E7;border-radius:50%;width:42px;height:42px;font-size:18px;position:relative" onclick="showPage('notif')">●<span class="dot" id="notifDot" style="display:none">0</span></button>
 </header>
 
 <div id="page-home" class="page active">
 <div class="heroNew">
-<span class="heroBadge">MEIN PROJEKT • MCHROU3I • مجاني 100%</span>
+<span style="background:rgba(255,255,255,.2);padding:6px 12px;border-radius:999px;font-size:12px;font-weight:700">MEIN PROJEKT • لون جديد: زمردي + ذهبي</span>
 <h2 id="heroTitle">من فكرة<br>لمشروع</h2>
-<p id="heroSub">هنا كيتلاقاو أصحاب المشاريع مع الناس المهتمين. كولشي مجاني، تواصل مباشر، ومتابعة واضحة.</p>
-<div class="searchHome">
-<input id="homeSearch" placeholder="قلب على مشروع: فلاحة، برمجة، مقهى..." oninput="homeSearchGo()">
-<button onclick="homeSearchGo()">بحث</button>
-</div>
+<p>هنا كيتلاقاو أصحاب المشاريع مع الناس المهتمين. كولشي مجاني، تواصل مباشر، ومتابعة واضحة.</p>
+<div class="searchHome"><input id="homeSearch" placeholder="قلب على مشروع..."><button onclick="homeSearchGo()">بحث</button></div>
 <div style="display:flex;gap:8px;margin-top:14px;flex-wrap:wrap">
 <button class="btnSmall" onclick="showPage('projects')">شوف المشاريع</button>
-<button class="btnSmall" style="background:#fff;color:#7C3AED" onclick="showPage('add')">+ أضف مشروعك</button>
+<button class="btnSmall" style="background:#fff;color:#0B3D2E" onclick="showPage('add')">+ أضف مشروعك</button>
+<button class="btnSmall" style="background:#C9A227;color:#0B3D2E" onclick="showPage('live')">● بث مباشر</button>
 </div>
 <div class="heroStats">
 <div class="stat"><b id="statProj">0</b><span>مشروع</span></div>
@@ -190,123 +177,120 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <div class="stat"><b id="statContracts">0</b><span>اتفاق</span></div>
 </div>
 </div>
-
-<div class="trustRow">
-<span class="trustChip">اتفاق واضح</span>
-<span class="trustChip">متابعة على مراحل</span>
-<span class="trustChip">دردشة مباشرة</span>
-<span class="trustChip">كولشي مجاني</span>
-<span class="trustChip">مشاريع مغربية</span>
-</div>
-
 <div class="sectionHead"><h3>المجالات</h3><button onclick="showPage('projects')">شوف الكل</button></div>
 <div class="card" style="margin-top:10px"><div id="homeCats" class="grid"></div></div>
-
 <div class="sectionHead"><h3>المشاريع</h3><button onclick="showPage('projects')">شوف الكل</button></div>
 <div class="card" style="margin-top:10px"><div id="homeProjects" class="grid"></div><div id="homeEmpty"></div><button class="btnGreen" onclick="showPage('projects')">شوف كل المشاريع</button></div>
-
-<div class="sectionHead"><h3>كيفاش خدام؟</h3></div>
-<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;padding:10px 14px">
-<div class="stepCard"><div class="iconBox">1</div><b>سجل / انشر</b><small>حساب مجاني، انشر مشروعك</small></div>
-<div class="stepCard"><div class="iconBox">2</div><b>اتفاق</b><small>اتفاق واضح مجاني، مراحل محمية</small></div>
-<div class="stepCard"><div class="iconBox">3</div><b>تواصل وتابع</b><small>هضر مع صاحب المشروع وتابع التقدم</small></div>
+<div class="card" style="background:#0B3D2E;color:#fff"><h3 style="margin:0 0 6px">● البث المباشر</h3><p style="margin:0 0 12px;opacity:.9">قدم مشروعك مباشرة وجاوب على أسئلة المهتمين</p><button style="background:#C9A227;color:#0B3D2E;border:0;padding:13px 22px;border-radius:12px;font-weight:800" onclick="showPage('live')">دخل للبث المباشر</button></div>
+<div class="ctaCard"><h3 style="margin:0 0 6px">عندك فكرة مشروع؟</h3><p style="margin:0 0 12px">نشرها دابا مجانا ف 3 خطوات</p><button style="background:#C9A227;color:#0B3D2E;border:0;padding:14px 26px;border-radius:12px;font-weight:800;font-size:16px" onclick="showPage('add')">أضف مشروعك مجانا</button></div>
 </div>
 
-<div class="ctaCard">
-<h3>عندك فكرة مشروع؟</h3>
-<p>ما تخليهاش غير فكرة - نشرها دابا مجانا وقلب على ناس مهتمين</p>
-<button style="background:#fff;color:#7C3AED;border:0;padding:14px 26px;border-radius:12px;font-weight:800;cursor:pointer;font-size:16px" onclick="showPage('add')">أضف مشروعك مجانا</button>
+<!-- بلاصة نشر المشروع - مطورة 3 خطوات -->
+<div id="page-add" class="page">
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+<h2 class="topTitle">أضف مشروعك - مجانا</h2>
+<p class="topSub">3 خطوات ساهلة: معلومات - تفاصيل - مراجعة ونشر</p>
+<div class="card">
+<div style="display:flex;gap:10px;align-items:center;justify-content:center;margin-bottom:6px">
+<div class="stepDot active" id="dot1">1</div><span>──</span><div class="stepDot" id="dot2">2</div><span>──</span><div class="stepDot" id="dot3">3</div>
+</div>
+<p style="text-align:center;font-weight:700" id="stepLabel">الخطوة 1: معلومات أساسية</p>
+<p id="myLimitInfo" style="background:#FFF8E7;padding:10px;border-radius:10px;text-align:center"></p>
+
+<div id="step1">
+<input id="ownerName" placeholder="اسمك">
+<input id="pName" placeholder="اسم المشروع - مثلا: مقهى عصري">
+<select id="pCat"></select>
+<button class="btn" onclick="goStep2()">التالي - تفاصيل المشروع →</button>
 </div>
 
-<div class="card"><h3 style="margin:0 0 8px">أسئلة كتتعاود</h3>
-<div style="padding:10px 0;border-bottom:1px solid #EDE9FE"><b>واش التطبيق مجاني؟</b><br><small style="color:#666">إيه، كولشي مجاني - التسجيل، النشر، الاتفاق، الدردشة</small></div>
-<div style="padding:10px 0;border-bottom:1px solid #EDE9FE"><b>كيفاش نتابع المشروع؟</b><br><small style="color:#666">مراحل واضحة: البداية - المنتصف - النهاية</small></div>
-<div style="padding:10px 0"><b>واش نقدر نهضر مع صاحب المشروع؟</b><br><small style="color:#666">إيه، كل مشروع عندو دردشة خاصة ديالو</small></div>
-</div>
+<div id="step2" style="display:none">
+<textarea id="pDesc" placeholder="وصف المشروع - الهدف - شنو بغيتي توصل ليه... (حد أقصى 500 حرف)" maxlength="500" oninput="updateChars()"></textarea>
+<p style="text-align:left;font-size:13px;color:#888" id="charCount">0 / 500 حرف</p>
+<input id="pGoal" placeholder="الهدف ديال المشروع - مثلا: نفتح محل صغير">
+<input id="pNeed" placeholder="شنو محتاج؟ - مثلا: شريك، نصيحة، متابعة">
+<input id="pCity" placeholder="المدينة - مثلا: الدار البيضاء">
+<div style="display:flex;gap:8px"><button class="btnGray" style="flex:1" onclick="goStep(1)">← رجوع</button><button class="btn" style="flex:2" onclick="goStep3()">التالي - مراجعة →</button></div>
 </div>
 
-<!-- صفحة القوانين -->
+<div id="step3" style="display:none">
+<div style="background:#FFF8E7;border:1px solid #C9A227;border-radius:14px;padding:14px">
+<p style="font-size:12px;color:#888;margin:0">هاكيفاش غادي يبان مشروعك:</p>
+<h3 id="previewName" style="margin:6px 0">اسم المشروع</h3>
+<span class="badge" id="previewCat">المجال</span>
+<p id="previewDesc" style="color:#555"></p>
+<p style="font-size:13px;color:#666" id="previewExtra"></p>
+</div>
+<label style="display:flex;gap:8px;align-items:flex-start;font-size:13px;margin:10px 0"><input type="checkbox" id="agreePublish" style="width:18px;height:18px;margin:0"> <span>كنأكد بلي المعلومات صحيحة ووافقت على المعايير القانونية - 3 مشاريع فقط لكل حساب</span></label>
+<div style="display:flex;gap:8px"><button class="btnGray" style="flex:1" onclick="goStep(2)">← رجوع</button><button class="btnGold" style="flex:2" onclick="publishProject()">نشر المشروع مجانا ✅</button></div>
+<p id="addResult"></p>
+</div>
+</div>
+<div class="card"><h3 style="margin:0 0 8px">مشاريعي</h3><div id="myProjects"></div></div>
+</div>
+
+<!-- بلاصة البث المباشر -->
+<div id="page-live" class="page">
+<button class="back" onclick="showPage('home')">← الرئيسية</button>
+<h2 class="topTitle">● البث المباشر</h2>
+<p class="topSub">قدم مشروعك مباشرة وجاوب على أسئلة المهتمين</p>
+<div class="liveBox"><div class="badgeLive">● LIVE</div><h3 id="liveTitle">مازال حتى بث دابا</h3><p id="liveInfo" style="opacity:.8">كون أول واحد يبدا بث مباشر</p><p>المشاهدين: <b id="liveViewers">0</b></p><button style="background:#C9A227;color:#0B3D2E;border:0;padding:13px 24px;border-radius:12px;font-weight:800" onclick="startLive()">ابدأ بث مباشر</button> <button style="background:#fff;color:#111;border:0;padding:13px 20px;border-radius:12px;font-weight:700" onclick="endLive()">إنهاء البث</button></div>
+<div class="card"><h3 style="margin:0 0 10px">دير بث جديد</h3><input id="liveName" placeholder="عنوان البث - مثلا: كنقدم مشروع المقهى ديالي"><select id="liveCat"></select><textarea id="liveDesc" placeholder="على شنو غادي تهضر فالبث؟"></textarea><button class="btnGreen" onclick="createLive()">إنشاء بث مباشر</button><p id="liveResult"></p></div>
+<div class="card"><h3 style="margin:0 0 10px">البثوث</h3><div id="liveList"></div><div id="liveEmpty"></div></div>
+<div class="card"><h3 style="margin:0 0 10px">دردشة البث</h3><div class="chatBox" id="liveChat"></div><input id="liveChatInput" placeholder="كتب سؤالك..."><button class="btnGreen" onclick="sendLiveChat()">إرسال</button></div>
+</div>
+
 <div id="page-rules" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">المعايير القانونية</h2>
-<p class="topSub">هاد المعايير ضرورية - لي تجاوزها كيتم حظر الحساب ديالو</p>
+<p class="topSub">لي تجاوزها كيتم حظر الحساب ديالو</p>
 <div class="card">
-<h3 style="margin:0 0 10px">الحدود لي ما خصكش تتجاوزها</h3>
-<div class="ruleBox"><b>1 - عدد المشاريع: حد أقصى 3 مشاريع لكل حساب</b><br><small>إلا فتي 3، النظام غادي يمنعك تنشر مشروع رابع حتى تحذف واحد قديم.</small></div>
-<div class="ruleBox"><b>2 - عدد الحسابات: حساب واحد لكل شخص</b><br><small>ممنوع تدير 2 حسابات بنفس الإيميل أو بنفس رقم الهاتف.</small></div>
-<div class="ruleBox"><b>3 - الرسائل: حد أقصى 20 رسالة فالساعة</b><br><small>باش نحميو المستخدمين من السبام والإزعاج.</small></div>
-<div class="ruleBox"><b>4 - الاتفاقات: حد أقصى 10 اتفاقات نشطة</b><br><small>كمل اتفاق قديم عاد بدا واحد جديد.</small></div>
-<div class="ruleBox"><b>5 - الوصف: حد أقصى 500 حرف</b><br><small>وصف المشروع خاصو يكون واضح ومختصر، بلا روابط خارجية.</small></div>
-<div class="ruleBox"><b>6 - الاسم: ممنوع انتحال شخصية</b><br><small>استعمل اسمك، ممنوع تدير اسم شركة أخرى أو شخص آخر.</small></div>
-<div class="warnBox"><b>ممنوع منعا كليا:</b><br>
-- السب والشتم والتهديد<br>
-- الكذب على الناس بمعلومات غير صحيحة<br>
-- نشر محتوى عنصري أو عنيف أو إباحي<br>
-- طلب معلومات خاصة: كلمة السر، رقم البطاقة، رمز التأكيد<br>
-- نشر مشاريع وهمية أو مكررة بنفس الوصف<br>
-- الإشهار لمواقع أخرى داخل الدردشة</div>
-<div class="okBox"><b>مسموح:</b><br>
-- نشر مشروعك بمعلومات صحيحة<br>
-- التواصل باحترام مع المهتمين<br>
-- متابعة مشروعك على مراحل: البداية - المنتصف - النهاية<br>
-- التبليغ على أي حساب مخالف من صفحة الدعم</div>
-<p style="font-size:13px;color:#666">بالتسجيل ديالك كتوافق على هاد المعايير. المدير عندو الحق يحذف أي مشروع أو يحظر أي حساب تجاوز الحدود.</p>
+<div class="ruleBox"><b>1 - عدد المشاريع: حد أقصى 3 مشاريع لكل حساب</b></div>
+<div class="ruleBox"><b>2 - عدد الحسابات: حساب واحد لكل شخص</b></div>
+<div class="ruleBox"><b>3 - الرسائل: حد أقصى 20 رسالة فالساعة</b></div>
+<div class="ruleBox"><b>4 - الاتفاقات: حد أقصى 10 اتفاقات نشطة</b></div>
+<div class="ruleBox"><b>5 - الوصف: حد أقصى 500 حرف - ممنوع الروابط</b></div>
+<div class="ruleBox"><b>6 - الاسم: ممنوع انتحال شخصية</b></div>
+<div class="warnBox"><b>ممنوع:</b> السب، الكذب، محتوى عنصري أو عنيف، طلب معلومات خاصة، مشاريع مكررة</div>
+<div class="okBox"><b>مسموح:</b> نشر مشروعك بمعلومات صحيحة، التواصل باحترام، المتابعة على مراحل</div>
 </div>
 </div>
 
 <div id="page-projects" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
-<h2 class="topTitle">كل المشاريع</h2><p class="topSub">هنا غادي يبانو غير المشاريع لي غادي ينشروها الناس</p>
-<div class="card">
-<input id="searchProj" placeholder="ابحث في المشاريع..." oninput="renderProjects()">
-<div style="display:flex;gap:6px;margin:10px 0;flex-wrap:wrap">
-<button class="catBtn" onclick="setSort('new')">الأجدد</button>
-<button class="catBtn" onclick="setSort('rated')">الأعلى تقييما</button>
-</div>
-<div id="catRow" style="display:flex;gap:6px;flex-wrap:wrap"></div>
-<div id="projList" class="grid" style="margin-top:12px"></div>
-<div id="projEmpty"></div>
-</div>
+<h2 class="topTitle">كل المشاريع</h2>
+<div class="card"><input id="searchProj" placeholder="ابحث في المشاريع..." oninput="renderProjects()"><div id="catRow" style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px"></div><div id="projList" class="grid" style="margin-top:12px"></div><div id="projEmpty"></div></div>
 </div>
 
 <div id="page-category" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle" id="catTitle">المجال</h2><p class="topSub" id="catSub"></p>
 <div class="card"><div id="catProjects" class="grid"></div><div id="catEmpty"></div><button class="btnGreen" onclick="showPage('add')">أضف مشروع فهاد المجال</button></div>
-<div class="card"><h3 style="margin:0 0 8px">إحصائيات المجال</h3><div id="catStats"></div></div>
 </div>
 
 <div id="page-project" class="page">
 <button class="back" onclick="showPage('projects')">← المشاريع</button>
-<div class="bigDetail" id="projEmoji">M</div>
-<div style="padding:0 16px"><h2 id="projName" style="margin:0">اسم المشروع</h2><span class="badge" id="projCat">المجال</span> <span class="badgeG" id="projRating">5 / 5</span><p id="projDesc" style="color:#555"></p></div>
+<div class="bigDetail">M ★</div>
+<div style="padding:0 16px"><h2 id="projName" style="margin:0">اسم المشروع</h2><span class="badge" id="projCat">المجال</span> <span class="badge" id="projRating">5 / 5</span><p id="projDesc" style="color:#555"></p><p id="projExtra" style="color:#666;font-size:14px"></p></div>
 <div class="kpi" id="projOwner">صاحب المشروع: -</div>
 <div style="margin:0 14px"><div style="display:flex;justify-content:space-between;font-size:13px;font-weight:700"><span>تقدم المشروع</span><span id="projProgressTxt">0%</span></div><div class="progress"><div id="projProgressBar" style="width:0%"></div></div></div>
-<div class="card"><h3 style="margin:0 0 10px">بغيت نشارك فهاد المشروع</h3><button class="btnSmall" onclick="investCurrent()">أنا مهتم</button><button class="btnSmall" style="background:#2E1065" onclick="document.getElementById('chatInput').focus()">هضر مع صاحب المشروع</button><br><button class="btnGray" onclick="toggleFav()">أضف للمفضلة</button><button class="btnGray" onclick="rateProject()">قيّم المشروع</button><button class="btnRed" onclick="reportProject()">تبليغ على هاد المشروع</button><p id="projInvestMsg"></p></div>
-<div class="card"><h3 style="margin:0 0 10px">دردشة المشروع</h3><div class="chatBox" id="projChat"></div><input id="chatInput" placeholder="كتب رسالتك لصاحب المشروع..."><button class="btnGreen" onclick="sendChat()">إرسال</button><small style="color:#888">الحد: 20 رسالة فالساعة - ممنوع السب والروابط</small></div>
-<div class="card"><h3 style="margin:0 0 10px">الاتفاق - مجاني</h3><p>البداية - المنتصف - النهاية - متابعة واضحة</p><button class="btnGreen" onclick="makeContractCurrent()">دير اتفاق مجاني</button><div id="projContractList"></div></div>
-</div>
-
-<div id="page-add" class="page">
-<button class="back" onclick="showPage('home')">← الرئيسية</button>
-<h2 class="topTitle">أضف مشروعك - مجانا</h2>
-<div class="card"><p id="myLimitInfo" style="background:#F5F0FA;padding:10px;border-radius:10px"></p><input id="ownerName" placeholder="اسمك"><input id="pName" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" placeholder="وصف المشروع - الهدف - شنو بغيتي توصل ليه... (حد أقصى 500 حرف)" maxlength="500"></textarea><button class="btnGreen" onclick="addProject()">نشر المشروع مجانا</button><p id="addResult"></p></div>
-<div class="card"><h3 style="margin:0 0 8px">مشاريعي</h3><div id="myProjects"></div></div>
+<div class="card"><h3 style="margin:0 0 10px">بغيت نشارك فهاد المشروع</h3><button class="btnSmall" onclick="investCurrent()">أنا مهتم</button><button class="btnSmall" style="background:#0E6B4D" onclick="focusChat()">هضر مع صاحب المشروع</button><br><button class="btnGray" onclick="toggleFav()">أضف للمفضلة</button><button class="btnGray" onclick="rateProject()">قيّم المشروع</button><button class="btnRed" onclick="reportProject()">تبليغ</button><p id="projInvestMsg"></p></div>
+<div class="card"><h3 style="margin:0 0 10px">دردشة المشروع</h3><div class="chatBox" id="projChat"></div><input id="chatInput" placeholder="كتب رسالتك..."><button class="btnGreen" onclick="sendChat()">إرسال</button></div>
+<div class="card"><h3 style="margin:0 0 10px">الاتفاق - مجاني</h3><button class="btnGreen" onclick="makeContractCurrent()">دير اتفاق مجاني</button><div id="projContractList"></div></div>
 </div>
 
 <div id="page-wallet" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">نشاطي</h2>
-<div class="card" style="background:linear-gradient(135deg,#7C3AED,#2E1065);color:#fff"><div style="font-size:13px;opacity:.9">Mein Projekt - كولشي مجاني</div><h2 style="margin:6px 0">حسابك نشيط</h2><p style="margin:0">مشاريعك: <b id="myProjCount">0</b> / 3 | مشاركاتك: <b id="myPartCount">0</b> | اتفاقاتك: <b id="myContractCount">0</b> / 10</p></div>
-<div class="card"><h3 style="margin:0 0 10px">كولشي مجاني</h3><p>التسجيل مجاني - النشر مجاني - الاتفاق مجاني - الدردشة مجانية - جميع المميزات مجانية</p><button class="btnGreen" onclick="toast('جميع المميزات مفعلة ليك مجانا ✅')">جميع المميزات مفعلة</button></div>
+<div class="card" style="background:linear-gradient(135deg,#0B3D2E,#0E6B4D);color:#fff"><h2 style="margin:6px 0">حسابك نشيط</h2><p style="margin:0">مشاريعك: <b id="myProjCount">0</b> / 3 | مشاركاتك: <b id="myPartCount">0</b> | اتفاقاتك: <b id="myContractCount">0</b> / 10</p></div>
+<div class="card"><h3 style="margin:0 0 10px">كولشي مجاني</h3><p>التسجيل مجاني - النشر مجاني - الاتفاق مجاني - الدردشة مجانية - البث مجاني</p><button class="btnGreen" onclick="toast('جميع المميزات مفعلة ليك مجانا ✅')">جميع المميزات مفعلة</button></div>
 <div class="card"><h3 style="margin:0 0 10px">نشاطك</h3><div id="walletHistory"></div></div>
 </div>
 
 <div id="page-contracts" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">الاتفاقات - مجانية</h2>
-<div class="card"><h3 style="margin:0 0 8px">اتفاق جديد - مجاني</h3><input id="contractProj" placeholder="اسم المشروع"><button class="btnGreen" onclick="makeContract()">دير اتفاق مجاني</button><div id="contractList"></div></div>
-<div class="card"><h3 style="margin:0 0 8px">مراحل المتابعة</h3><div>المرحلة 1: البداية</div><div>المرحلة 2: المنتصف</div><div>المرحلة 3: النهاية</div></div>
+<div class="card"><input id="contractProj" placeholder="اسم المشروع"><button class="btnGreen" onclick="makeContract()">دير اتفاق مجاني</button><div id="contractList"></div></div>
 </div>
 
 <div id="page-favorites" class="page">
@@ -325,16 +309,13 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">الدعم</h2>
 <div class="card"><input id="supName" placeholder="الاسم"><input id="supMsg" placeholder="رسالتك..."><button class="btnGreen" onclick="sendSupport()">إرسال مجانا</button><p id="supResult"></p></div>
-<div class="card"><h3 style="margin:0 0 10px">تواصل سريع</h3><button class="btnGreen" onclick="toast('واتساب: 0612345678 ✅')">واتساب</button><button class="btnGray" onclick="toast('support@meinprojekt.ma ✅')">الإيميل</button></div>
 <div class="card"><h3 style="margin:0 0 10px">رسائلك</h3><div id="supportList"></div></div>
 </div>
 
-<!-- لوحة المدير -->
 <div id="page-admin" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">لوحة المدير</h2>
-<p class="topSub">غير المدير كيشوف هاد الصفحة - كليكي على اللوغو 5 مرات + PIN 1234</p>
-<div class="card" style="background:linear-gradient(135deg,#7C3AED,#2E1065);color:#fff"><h3 style="margin:0">مرحبا المدير</h3><p style="margin:6px 0 0;opacity:.9">هنا كتشوف شحال من واحد داخل، وشحال من مشروع محطوط، وشحال من مخالف</p></div>
+<p class="topSub">كليكي على اللوغو M خمسة مرات + PIN 1234</p>
 <div style="padding:0 14px"><div class="grid2">
 <div class="adminStat"><b id="adminTotalUsers">0</b><span>مجموع المسجلين</span></div>
 <div class="adminStat"><b id="adminTodayLogins">0</b><span>دخلو اليوم</span></div>
@@ -343,24 +324,19 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <div class="adminStat"><b id="adminTotalInterested">0</b><span>مجموع المهتمين</span></div>
 <div class="adminStat"><b id="adminTotalContracts">0</b><span>مجموع الاتفاقات</span></div>
 <div class="adminStat"><b id="adminTotalMsgs">0</b><span>مجموع الرسائل</span></div>
-<div class="adminStat" style="background:linear-gradient(135deg,#E53935,#991B1B)"><b id="adminReports">0</b><span>تبليغات / مخالفين</span></div>
+<div class="adminStat" style="background:#E53935"><b id="adminReports">0</b><span>تبليغات</span></div>
 </div></div>
-<div class="card"><h3 style="margin:0 0 10px">المستخدمين المسجلين</h3><div id="adminUsersList"></div></div>
+<div class="card"><h3 style="margin:0 0 10px">المستخدمين</h3><div id="adminUsersList"></div></div>
 <div class="card"><h3 style="margin:0 0 10px">المشاريع المحطوطة</h3><div id="adminProjectsList"></div></div>
+<div class="card"><h3 style="margin:0 0 10px">البثوث</h3><div id="adminLiveList"></div></div>
 <div class="card"><h3 style="margin:0 0 10px">التبليغات</h3><div id="adminReportsList"></div><button class="btnRed" onclick="clearReports()">مسح التبليغات</button></div>
-<div class="card"><h3 style="margin:0 0 10px">قاعدة البيانات</h3><p><b id="dbStats"></b></p><button class="btnGreen" onclick="showTable('projects')">المشاريع</button><button class="btnGreen" onclick="showTable('investors')">المهتمين</button><button class="btnGreen" onclick="showTable('contracts')">الاتفاقات</button><button class="btnGreen" onclick="showTable('all')">الكل</button><div id="dbTable" style="margin-top:12px"></div><button class="btnGreen" onclick="exportDB()">تحميل نسخة</button><button class="btnGreen" onclick="document.getElementById('importFile').click()">استرجاع</button><input type="file" id="importFile" accept=".json" style="display:none" onchange="importDB(event)"><button style="background:#E53935;color:#fff;padding:12px 16px;border-radius:12px;border:0;font-weight:700;cursor:pointer" onclick="resetDB()">مسح الكل - بداية جديدة</button><p id="dbResult"></p></div>
-</div>
-
-<div id="page-database" class="page">
-<button class="back" onclick="showPage('home')">← الرئيسية</button>
-<h2 class="topTitle">قاعدة البيانات</h2>
-<div class="card"><p>هاد الصفحة خاصة بالمدير فقط</p><button class="btnGreen" onclick="showPage('admin')">مشي للوحة المدير</button></div>
+<div class="card"><h3 style="margin:0 0 10px">قاعدة البيانات</h3><p><b id="dbStats"></b></p><button class="btnGreen" onclick="showTable('projects')">المشاريع</button><button class="btnGreen" onclick="showTable('all')">الكل</button><div id="dbTable" style="margin-top:12px"></div><button class="btnGreen" onclick="exportDB()">تحميل نسخة</button><button class="btnRed" onclick="resetDB()">مسح الكل - بداية جديدة</button></div>
 </div>
 
 <div id="page-profile" class="page">
 <button class="back" onclick="showPage('home')">← الرئيسية</button>
 <h2 class="topTitle">حسابي</h2>
-<div class="card"><div style="text-align:center"><div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#7C3AED,#D946EF);display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;font-weight:900;margin:0 auto" id="profileAvatar">M</div><h3 id="profileName">مستخدم</h3><p id="profileEmail" style="color:#888"></p><span class="badgeG" id="profileType">مهتم</span><p id="profileLimits" style="font-size:13px;color:#666"></p></div><button class="btnGreen" onclick="showPage('wallet')">نشاطي</button><button class="btnGreen" onclick="showPage('favorites')">مفضلتي</button><button class="btnGreen" onclick="showPage('contracts')">اتفاقاتي</button><button class="btnGreen" onclick="showPage('rules')">القوانين</button><button class="btnGray" onclick="logout()">تسجيل الخروج</button></div>
+<div class="card" style="text-align:center"><div style="width:80px;height:80px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;color:#fff;font-size:32px;font-weight:900;margin:0 auto" id="profileAvatar">M</div><h3 id="profileName">مستخدم</h3><p id="profileEmail" style="color:#888"></p><span class="badge" id="profileType">مهتم</span><p style="font-size:13px;color:#666">اللون الحالي: زمردي + ذهبي ★</p><p id="profileLimits" style="font-size:13px;color:#666"></p><button class="btnGreen" onclick="showPage('wallet')">نشاطي</button><button class="btnGreen" onclick="showPage('live')">البث المباشر</button><button class="btnGreen" onclick="showPage('rules')">القوانين</button><button class="btnGray" onclick="logout()">تسجيل الخروج</button></div>
 <div class="card"><h3 style="margin:0 0 8px">اللغة</h3><div class="langRow"><button class="active" onclick="setAppLang('ar',this)">العربية</button><button onclick="setAppLang('fr',this)">Français</button><button onclick="setAppLang('en',this)">English</button><button onclick="setAppLang('de',this)">Deutsch</button><button onclick="setAppLang('es',this)">Español</button></div></div>
 </div>
 
@@ -368,164 +344,83 @@ table td,table th{padding:9px;border-bottom:1px solid #EDE9FE;text-align:right}
 <button class="active" id="nav-home" onclick="showPage('home')"><i>⌂</i>الرئيسية</button>
 <button id="nav-projects" onclick="showPage('projects')"><i>▦</i>المشاريع</button>
 <button id="nav-add" onclick="showPage('add')"><i>+</i>أضف مشروع</button>
-<button id="nav-wallet" onclick="showPage('wallet')"><i>◉</i>نشاطي</button>
+<button id="nav-live" onclick="showPage('live')"><i>●</i>بث مباشر</button>
 <button id="nav-profile" onclick="showPage('profile')"><i>○</i>حسابي</button>
 </div>
 </div>
 
 <script>
-function toast(m){let t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(()=>t.style.display='none',2600);}
+function toast(m){try{var t=document.getElementById('toast');t.textContent=m;t.style.display='block';setTimeout(function(){t.style.display='none'},2500);}catch(e){alert(m);}}
 function openMenu(){document.getElementById('sideMenu').classList.add('open');document.getElementById('overlay').classList.add('show');}
 function closeMenu(){document.getElementById('sideMenu').classList.remove('open');document.getElementById('overlay').classList.remove('show');}
 function goMenu(p){closeMenu();showPage(p);}
-function showRulesOnly(){document.getElementById('authScreen').style.display='none';document.getElementById('appScreen').style.display='block';showPage('rules');}
 function showSignup(){document.getElementById('loginBox').style.display='none';document.getElementById('signupBox').style.display='block';}
 function showLogin(){document.getElementById('signupBox').style.display='none';document.getElementById('loginBox').style.display='block';}
-const USERS_KEY='meinprojekt_users_mauve_v3', SESSION_KEY='meinprojekt_session_mauve_v3', STATS_KEY='meinprojekt_stats_v3';
-function getUsers(){try{return JSON.parse(localStorage.getItem(USERS_KEY)||'[]');}catch(e){return [];}}
-function saveUsers(u){localStorage.setItem(USERS_KEY,JSON.stringify(u));}
-function getStats(){try{return JSON.parse(localStorage.getItem(STATS_KEY)||'{"visits":0,"today":0,"todayDate":"","logins":0}');}catch(e){return {visits:0,today:0,todayDate:'',logins:0};}
-function saveStats(s){localStorage.setItem(STATS_KEY,JSON.stringify(s));}
-function bumpVisit(){let s=getStats();let today=new Date().toDateString();if(s.todayDate!==today){s.todayDate=today;s.today=0;}s.visits++;s.today++;saveStats(s);}
-function doSignup(){let name=document.getElementById('suName').value.trim(),email=document.getElementById('suEmail').value.trim(),pass=document.getElementById('suPass').value,type=document.getElementById('suType').value,msg=document.getElementById('signupMsg');if(!document.getElementById('agreeRules').checked){msg.style.color='#E53935';msg.textContent='خاصك توافق على المعايير القانونية عاد تكمل';return;}if(!name||!email||!pass){msg.style.color='#E53935';msg.textContent='عمر كل الخانات';return;}if(pass.length<4){msg.style.color='#E53935';msg.textContent='كلمة السر قصيرة';return;}let users=getUsers();if(users.find(u=>u.email===email)){msg.style.color='#E53935';msg.textContent='هاد الحساب كاين من قبل - حساب واحد لكل شخص';return;}users.push({name:name,email:email,pass:pass,type:type,date:new Date().toLocaleDateString(),blocked:false});saveUsers(users);msg.style.color='#7C3AED';msg.textContent='تم إنشاء الحساب مجانا ✅ دابا دخل';toast('تم إنشاء الحساب مجانا ✅');setTimeout(()=>{document.getElementById('loginEmail').value=email;showLogin();},800);}
-function doLogin(){let email=document.getElementById('loginEmail').value.trim(),pass=document.getElementById('loginPass').value,msg=document.getElementById('loginMsg');if(!email||!pass){msg.textContent='عمر الإيميل وكلمة السر';return;}let u=getUsers().find(x=>x.email===email&&x.pass===pass);if(!u){msg.textContent='الإيميل أو كلمة السر غالطة - دير إنشاء حساب';toast('دير إنشاء حساب أولا');return;}if(u.blocked){msg.textContent='هاد الحساب محظور - تواصل مع الدعم';return;}let s=getStats();s.logins++;saveStats(s);localStorage.setItem(SESSION_KEY,JSON.stringify(u));enterApp(u);}
-function enterApp(u){document.getElementById('authScreen').style.display='none';document.getElementById('appScreen').style.display='block';document.getElementById('userNameTop').textContent=u.name;document.getElementById('sideUser').textContent=u.name+' • '+(u.type||'مهتم');document.getElementById('ownerName').value=u.name;document.getElementById('profileName').textContent=u.name;document.getElementById('profileEmail').textContent=u.email;document.getElementById('profileType').textContent=u.type||'مهتم';document.getElementById('profileAvatar').textContent=u.name.charAt(0).toUpperCase();bumpVisit();updateProfileLimits();toast('مرحبا بيك '+u.name+' في Mein Projekt ✅');showPage('home');}
-function logout(){localStorage.removeItem(SESSION_KEY);closeMenu();document.getElementById('appScreen').style.display='none';document.getElementById('authScreen').style.display='flex';toast('تم تسجيل الخروج');}
-function setAuthLang(l,btn){document.querySelectorAll('.langRow button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');let t={ar:'سجل حسابك أولا، عاد دخل للتطبيق',fr:'Créez un compte, puis connectez-vous',en:'Create an account, then log in',de:'Konto erstellen, dann anmelden',es:'Crea una cuenta, luego inicia sesión'};document.getElementById('authSub').textContent=t[l];toast('Language: '+l+' ✅');}
-function setAppLang(l,btn){document.querySelectorAll('.langRow button').forEach(b=>b.classList.remove('active'));if(btn)btn.classList.add('active');let h={ar:'من فكرة لمشروع',fr:"D’une idée à un projet",en:'From idea to project',de:'Von der Idee zum Projekt',es:'De una idea a un proyecto'};document.getElementById('heroTitle').innerHTML=h[l];document.documentElement.dir=(l==='ar'?'rtl':'ltr');toast('تم تغيير اللغة ✅');}
-function showPage(name){
-document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
-let el=document.getElementById('page-'+name);if(el)el.classList.add('active');
-document.querySelectorAll('.bottomNav button').forEach(b=>b.classList.remove('active'));
-let nav=document.getElementById('nav-'+name);if(nav)nav.classList.add('active');
-window.scrollTo({top:0,behavior:'smooth'});
-if(name==='wallet')renderWallet();
-if(name==='support')renderSupport();
-if(name==='favorites')renderFavs();
-if(name==='notif')renderNotif();
-if(name==='contracts')renderContracts();
-if(name==='admin')renderAdmin();
-if(name==='database'){updateDBStats();showTable('all');}
-if(name==='add')renderMyProjects();
-}
-function homeSearchGo(){let v=document.getElementById('homeSearch').value;document.getElementById('searchProj').value=v;showPage('projects');renderProjects();}
-const DB_KEY='meinprojekt_db_MAUVE_ADMIN_v1';
-function emptyDB(){return{projects:[],investors:[],contracts:[],transactions:[],messages:[],notifs:[],chats:{},reports:[] };}
-let DB;
-function loadDB(){try{let s=localStorage.getItem(DB_KEY);if(s){DB=JSON.parse(s);}if(!s||!DB.projects)DB=emptyDB();if(!DB.reports)DB.reports=[];}catch(e){DB=emptyDB();}}
-function saveDB(){localStorage.setItem(DB_KEY,JSON.stringify(DB));updateDBStats();}
-function updateDBStats(){let el=document.getElementById('dbStats');if(el)el.textContent='مشاريع: '+DB.projects.length+' | مهتمين: '+DB.investors.length+' | اتفاقات: '+DB.contracts.length+' | رسائل: '+DB.messages.length;let sp=document.getElementById('statProj');if(sp)sp.textContent=DB.projects.length;let si=document.getElementById('statInv');if(si)si.textContent=DB.investors.length;let sc=document.getElementById('statContracts');if(sc)sc.textContent=DB.contracts.length;}
-function exportDB(){let b=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});let a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='MeinProjekt-DB-MAUVE.json';a.click();toast('تم تحميل النسخة ✅');}
-function importDB(e){let f=e.target.files[0];if(!f)return;let r=new FileReader();r.onload=()=>{try{DB=JSON.parse(r.result);saveDB();refreshAll();toast('تم الاسترجاع ✅');}catch(err){toast('الملف غير صالح');}};r.readAsText(f);}
-function resetDB(){if(!confirm('مسح الكل والبداية من الزيرو؟'))return;localStorage.removeItem(DB_KEY);DB=emptyDB();saveDB();refreshAll();toast('تم المسح - نسخة نضيفة ✅');}
-function showTable(w){let h='';if(w==='projects'||w==='all')h+='<h4>المشاريع ('+DB.projects.length+')</h4>'+(DB.projects.length?DB.projects.map(p=>'<div style="padding:8px;border-bottom:1px solid #EDE9FE">'+p.name+' <button onclick="deleteProject('+p.id+')">حذف</button></div>').join(''):'<div class="empty">مازال حتى مشروع</div>');if(w==='investors'||w==='all')h+='<h4>المهتمين ('+DB.investors.length+')</h4>'+(DB.investors.length?DB.investors.map(x=>'<div>'+x.name+' - مهتم</div>').join(''):'<div class="empty">مازال حتى مهتم</div>');if(w==='all')h+='<h4>الاتفاقات ('+DB.contracts.length+')</h4>'+(DB.contracts.length?DB.contracts.map(x=>'<div>'+x.project+'</div>').join(''):'<div class="empty">مازال حتى اتفاق</div>');document.getElementById('dbTable').innerHTML=h;}
-function deleteProject(id){DB.projects=DB.projects.filter(p=>p.id!==id);saveDB();refreshAll();renderAdmin();toast('تم المسح ✅');}
-let cat='all',sort='new',currentProj=null,clicks=0;
-const CATS=[
-{id:'مبرمجين',name:'برمجة',letter:'B'},
-{id:'فلاحة',name:'فلاحة',letter:'F'},
-{id:'اختراعات',name:'اختراعات',letter:'E'},
-{id:'حرف',name:'حرف',letter:'H'},
-{id:'نساء',name:'نساء',letter:'N'},
-{id:'مقهى',name:'مقاهي',letter:'C'},
-{id:'تجارة',name:'تجارة',letter:'T'},
-{id:'تعليم',name:'تعليم',letter:'T'},
-{id:'صحة',name:'جمال',letter:'J'},
-{id:'عقار',name:'عقار',letter:'A'},
-{id:'بيئة',name:'بيئة',letter:'B'},
-{id:'رياضة',name:'رياضة',letter:'R'},
-{id:'سياحة',name:'سياحة',letter:'S'},
-{id:'خدمات',name:'خدمات',letter:'K'}
-];
-function setSort(s){sort=s;renderProjects();toast('تم الترتيب ✅');}
-function renderCats(){
-let row=document.getElementById('catRow');row.innerHTML='';
-let all=document.createElement('button');all.className='catBtn'+(cat==='all'?' active':'');all.textContent='الكل';all.onclick=()=>{cat='all';renderProjects();renderCats();};row.appendChild(all);
-CATS.forEach(c=>{let b=document.createElement('button');b.className='catBtn'+(cat===c.id?' active':'');b.textContent=c.name;b.onclick=()=>openCategory(c.id);row.appendChild(b);});
-let sel=document.getElementById('pCat');sel.innerHTML='';CATS.forEach(c=>{let o=document.createElement('option');o.textContent=c.name;o.value=c.id;sel.appendChild(o);});
-let home=document.getElementById('homeCats');home.innerHTML='';CATS.forEach(c=>{let d=document.createElement('div');d.className='proj';d.onclick=()=>openCategory(c.id);d.innerHTML='<div class="iconBox">'+c.letter+'</div><b>'+c.name+'</b><br>'+DB.projects.filter(p=>p.cat===c.id).length+' مشروع<br><button class="btnGreen">دخل للمجال</button>';home.appendChild(d);});
-}
-function openCategory(id){
-let c=CATS.find(x=>x.id===id);if(!c)return;
-document.getElementById('catTitle').textContent=c.name;
-document.getElementById('catSub').textContent='صفحة '+c.name+' بوحدها - غير المشاريع ديال '+c.name;
-let list=DB.projects.filter(p=>p.cat===id);
-document.getElementById('catStats').innerHTML='عدد المشاريع: <b>'+list.length+'</b>';
-let el=document.getElementById('catProjects');el.innerHTML='';
-list.forEach(p=>{let d=document.createElement('div');d.className='proj';d.onclick=()=>openProject(p.id);d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+' • '+p.owner+'</span><p style="margin:6px 0;color:#555;font-size:14px">'+p.desc+'</p>تقييم: '+p.rating+' / 5<br><button class="btnSmall">شوف المشروع</button>';el.appendChild(d);});
-document.getElementById('catEmpty').innerHTML=list.length?'':'<div class="empty">مازال حتى مشروع فهاد المجال<br>كون أول واحد - أضف مشروعك</div>';
-showPage('category');
-}
-function renderProjects(){
-let q=(document.getElementById('searchProj').value||'').toLowerCase();
-let filtered=DB.projects.filter(p=>(cat==='all'||p.cat===cat)&&(p.name.toLowerCase().includes(q)||p.desc.toLowerCase().includes(q)));
-if(sort==='rated')filtered.sort((a,b)=>b.rating-a.rating);
-let list=document.getElementById('projList');list.innerHTML='';
-filtered.forEach(p=>{let d=document.createElement('div');d.className='proj';d.onclick=()=>openProject(p.id);d.innerHTML='<div style="position:absolute;top:10px;left:10px;font-size:20px" onclick="event.stopPropagation();toggleFavId('+p.id+')">'+(p.fav?'♥':'♡')+'</div><div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+' • '+p.owner+'</span><p style="margin:6px 0;color:#555;font-size:14px">'+p.desc+'</p>تقييم: '+p.rating+' / 5<br><div class="progress" style="margin:8px 0"><div style="width:'+p.progress+'%"></div></div><small>'+p.progress+'% تقدم</small><br><button class="btnSmall">شوف المشروع</button>';list.appendChild(d);});
-document.getElementById('projEmpty').innerHTML=filtered.length?'':'<div class="empty">مازال حتى مشروع<br>هنا غادي يبانو المشاريع ملي ينشروها الناس</div>';
-let home=document.getElementById('homeProjects');home.innerHTML='';DB.projects.slice(0,4).forEach(p=>{let d=document.createElement('div');d.className='proj';d.onclick=()=>openProject(p.id);d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+'</span><br>تقييم: '+p.rating+' / 5';home.appendChild(d);});
-document.getElementById('homeEmpty').innerHTML=DB.projects.length?'':'<div class="empty">مازال حتى مشروع - كون أول واحد<br><button class="btnGreen" onclick="showPage(\'add\')">أضف أول مشروع</button></div>';
-}
-function openProject(id){
-let p=DB.projects.find(x=>x.id===id);if(!p)return;currentProj=p;
-document.getElementById('projEmoji').textContent='M';
-document.getElementById('projName').textContent=p.name;
-document.getElementById('projCat').textContent=p.cat+' • '+p.owner;
-document.getElementById('projDesc').textContent=p.desc;
-document.getElementById('projRating').textContent=p.rating+' / 5';
-document.getElementById('projOwner').textContent='صاحب المشروع: '+p.owner;
-document.getElementById('projProgressTxt').textContent=p.progress+'%';
-document.getElementById('projProgressBar').style.width=p.progress+'%';
-document.getElementById('projInvestMsg').textContent='';
-document.getElementById('projContractList').innerHTML='';
-renderChat();
-showPage('project');
-}
-function toggleFavId(id){let p=DB.projects.find(x=>x.id===id);if(!p)return;p.fav=!p.fav;saveDB();renderProjects();toast(p.fav?'تمت الإضافة للمفضلة':'تمت الإزالة من المفضلة');}
-function toggleFav(){if(!currentProj)return;toggleFavId(currentProj.id);}
-function rateProject(){if(!currentProj)return;let r=prompt('قيّم من 1 حتى 5:','5');if(r){currentProj.rating=Number(r);saveDB();renderProjects();document.getElementById('projRating').textContent=currentProj.rating+' / 5';toast('شكرا على تقييمك');}}
-function reportProject(){if(!currentProj)return;let reason=prompt('علاش بغيتي تبلغ على هاد المشروع؟','محتوى مخالف');if(!reason)return;DB.reports.push({id:Date.now(),project:currentProj.name,owner:currentProj.owner,reason:reason,by:document.getElementById('userNameTop').textContent,date:new Date().toLocaleDateString()});saveDB();toast('تم إرسال التبليغ للمدير - شكرا ✅');}
-function renderFavs(){let list=DB.projects.filter(p=>p.fav);let el=document.getElementById('favList');el.innerHTML='';list.forEach(p=>{let d=document.createElement('div');d.className='proj';d.onclick=()=>openProject(p.id);d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b>';el.appendChild(d);});document.getElementById('favEmpty').innerHTML=list.length?'':'<div class="empty">مازال حتى مشروع فالمفضلة</div>';}
-function renderChat(){if(!currentProj)return;let msgs=DB.chats[currentProj.id]||[];document.getElementById('projChat').innerHTML=msgs.length?msgs.map(m=>'<div class="msg"><b>'+m.from+':</b> '+m.text+'</div>').join(''):'<div class="empty">مازال حتى رسالة - كون أول واحد يهضر مع صاحب المشروع</div>';}
-function sendChat(){if(!currentProj)return;let inp=document.getElementById('chatInput');let txt=inp.value.trim();if(!txt)return;if(txt.includes('http')||txt.includes('www.')){toast('ممنوع تحط روابط فالدردشة');return;}if(txt.length>300){toast('الرسالة طويلة - حد أقصى 300 حرف');return;}if(!DB.chats[currentProj.id])DB.chats[currentProj.id]=[];DB.chats[currentProj.id].push({from:document.getElementById('userNameTop').textContent||'أنت',text:txt});saveDB();inp.value='';renderChat();toast('تم إرسال رسالتك ✅');}
-function investCurrent(){if(!currentProj)return;invest(currentProj.name);document.getElementById('projInvestMsg').textContent='شكرا على اهتمامك ب '+currentProj.name+' ✅';}
-function makeContractCurrent(){if(!currentProj)return;if(DB.contracts.length>=10){toast('وصلتي للحد: 10 اتفاقات - كمل واحد قديم عاد زيد');return;}document.getElementById('projContractList').innerHTML='<div style="background:#EDE9FE;padding:12px;border-radius:12px;margin:8px 0">اتفاق مجاني - '+currentProj.name+' - البداية / المنتصف / النهاية</div>';DB.contracts.push({id:Date.now(),project:currentProj.name,stage:'البداية',date:new Date().toLocaleDateString()});saveDB();renderContracts();toast('تم إنشاء الاتفاق مجانا ✅');}
-function makeContract(){let proj=document.getElementById('contractProj').value||'مشروع';if(DB.contracts.length>=10){toast('وصلتي للحد: 10 اتفاقات');return;}DB.contracts.push({id:Date.now(),project:proj,stage:'البداية',date:new Date().toLocaleDateString()});saveDB();renderContracts();toast('تم إنشاء الاتفاق مجانا ✅');}
-function renderContracts(){document.getElementById('contractList').innerHTML=DB.contracts.length?DB.contracts.map(c=>'<div style="background:#EDE9FE;padding:12px;border-radius:12px;margin:8px 0">'+c.project+' - '+c.stage+' - '+c.date+' <button class="btnGray" onclick="delContract('+c.id+')">حذف</button></div>').join(''):'<div class="empty">مازال حتى اتفاق</div>';}
-function delContract(id){DB.contracts=DB.contracts.filter(c=>c.id!==id);saveDB();renderContracts();toast('تم حذف الاتفاق');}
-function invest(projName){DB.investors.push({id:Date.now(),name:document.getElementById('userNameTop').textContent||'مهتم',date:new Date().toLocaleDateString()});DB.transactions.push({type:'اهتمام - '+(projName||''),date:new Date().toLocaleDateString()});DB.notifs.unshift({id:Date.now(),text:'أنت مهتم ب '+(projName||'مشروع'),date:new Date().toLocaleDateString()});saveDB();renderNotif();toast('تم تسجيل اهتمامك ✅');}
-function addProject(){let owner=document.getElementById('ownerName').value||'صاحب مشروع';let n=document.getElementById('pName').value,c=document.getElementById('pCat').value,d=document.getElementById('pDesc').value;if(!n){toast('أكمل اسم المشروع');return;}let mine=DB.projects.filter(p=>p.owner===owner);if(mine.length>=3){toast('وصلتي للحد: 3 مشاريع فقط لكل حساب - حذف واحد عاد زيد');return;}if(DB.projects.find(p=>p.name.toLowerCase()===n.toLowerCase())){toast('هاد الاسم كاين من قبل - بدل الاسم');return;}let newId=Date.now();DB.projects.push({id:newId,owner:owner,name:n,cat:c,desc:d||'مشروع',img:'M',rating:5,fav:false,progress:0,date:new Date().toLocaleDateString()});saveDB();renderProjects();renderCats();renderMyProjects();updateProfileLimits();document.getElementById('addResult').textContent='تم نشر مشروعك مجانا ✅';toast('تم نشر مشروعك مجانا ✅');setTimeout(()=>openProject(newId),600);}
-function renderMyProjects(){let me=document.getElementById('userNameTop').textContent;let mine=DB.projects.filter(p=>p.owner===me);document.getElementById('myLimitInfo').textContent='عندك '+mine.length+' / 3 مشاريع - الحد الأقصى 3 لكل حساب';document.getElementById('myProjects').innerHTML=mine.length?mine.map(p=>'<div style="padding:10px;border-bottom:1px solid #EDE9FE">'+p.name+' <button class="btnGreen" onclick="openProject('+p.id+')">شوف</button> <button class="btnRed" onclick="deleteProject('+p.id+')">حذف</button></div>').join(''):'<div class="empty">مازال ما نشرتي حتى مشروع</div>';}
-function updateProfileLimits(){let me=document.getElementById('userNameTop').textContent;let mine=DB.projects.filter(p=>p.owner===me).length;let el=document.getElementById('profileLimits');if(el)el.textContent='مشاريعك: '+mine+' / 3 | اتفاقاتك: '+DB.contracts.length+' / 10';}
-function renderWallet(){let me=document.getElementById('userNameTop').textContent;let mine=DB.projects.filter(p=>p.owner===me).length;document.getElementById('myProjCount').textContent=mine;document.getElementById('myPartCount').textContent=DB.investors.length;document.getElementById('myContractCount').textContent=DB.contracts.length;document.getElementById('walletHistory').innerHTML=DB.transactions.length?DB.transactions.map(t=>'<div style="padding:10px;border-bottom:1px solid #EDE9FE">'+t.type+' - '+t.date+'</div>').join(''):'<div class="empty">مازال حتى نشاط</div>';}
-function sendSupport(){let name=document.getElementById('supName').value||'زائر';let msg=document.getElementById('supMsg').value||'';if(!msg){toast('اكتب رسالتك');return;}DB.messages.push({id:Date.now(),name:name,msg:msg,date:new Date().toLocaleDateString()});saveDB();renderSupport();document.getElementById('supResult').textContent='تم الإرسال ✅';toast('تم الإرسال ✅');}
-function renderSupport(){document.getElementById('supportList').innerHTML=DB.messages.length?DB.messages.map(m=>'<div style="background:#F5F0FA;padding:12px;border-radius:12px;margin:8px 0"><b>'+m.name+'</b><br>'+m.msg+'<br><small>'+m.date+'</small></div>').join(''):'<div class="empty">مازال حتى رسالة</div>';}
-function renderNotif(){document.getElementById('notifList').innerHTML=DB.notifs.length?DB.notifs.map(n=>'<div style="background:#F5F0FA;padding:12px;border-radius:12px;margin:8px 0">'+n.text+'<br><small>'+n.date+'</small></div>').join(''):'';document.getElementById('notifEmpty').innerHTML=DB.notifs.length?'':'<div class="empty">مازال حتى إشعار</div>';let dot=document.getElementById('notifDot');dot.textContent=DB.notifs.length;dot.style.display=DB.notifs.length?'flex':'none';}
-function clearNotif(){DB.notifs=[];saveDB();renderNotif();toast('تم مسح الإشعارات');}
-function adminClick(){clicks++;if(clicks>=5){clicks=0;let p=prompt('Admin PIN:');if(p==='1234'){showPage('admin');toast('مرحبا المدير ✅');}else toast('PIN غير صحيح');}}
-function renderAdmin(){
-let users=getUsers();let s=getStats();
-document.getElementById('adminTotalUsers').textContent=users.length;
-document.getElementById('adminTodayLogins').textContent=s.today||0;
-document.getElementById('adminTotalVisits').textContent=s.visits||0;
-document.getElementById('adminTotalProjects').textContent=DB.projects.length;
-document.getElementById('adminTotalInterested').textContent=DB.investors.length;
-document.getElementById('adminTotalContracts').textContent=DB.contracts.length;
-let totalMsgs=DB.messages.length;Object.values(DB.chats||{}).forEach(a=>totalMsgs+=a.length);
-document.getElementById('adminTotalMsgs').textContent=totalMsgs;
-document.getElementById('adminReports').textContent=DB.reports.length;
-document.getElementById('adminUsersList').innerHTML=users.length?'<table><tr><th>الاسم</th><th>النوع</th><th>التاريخ</th><th>إجراء</th></tr>'+users.map((u,i)=>'<tr><td>'+u.name+'<br><small>'+u.email+'</small></td><td>'+u.type+'</td><td>'+u.date+'</td><td>'+(u.blocked?'<button class="btnGreen" onclick="unblockUser('+i+')">فك الحظر</button>':'<button class="btnRed" onclick="blockUser('+i+')">حظر</button>')+'</td></tr>').join('')+'</table>':'<div class="empty">مازال حتى مسجل</div>';
-document.getElementById('adminProjectsList').innerHTML=DB.projects.length?DB.projects.map(p=>'<div style="padding:10px;border-bottom:1px solid #EDE9FE"><b>'+p.name+'</b> - '+p.owner+' - '+p.cat+' - '+p.date+' <button class="btnRed" onclick="deleteProject('+p.id+')">حذف</button> <button class="btnGreen" onclick="openProject('+p.id+')">شوف</button></div>').join(''):'<div class="empty">مازال حتى مشروع محطوط</div>';
-document.getElementById('adminReportsList').innerHTML=DB.reports.length?DB.reports.map(r=>'<div style="background:#FEF2F2;padding:12px;border-radius:12px;margin:8px 0"><b>'+r.project+'</b> - صاحب المشروع: '+r.owner+'<br>السبب: '+r.reason+'<br><small>من: '+r.by+' - '+r.date+'</small></div>').join(''):'<div class="empty">مازال حتى تبليغ</div>';
-updateDBStats();
-}
-function blockUser(i){let u=getUsers();u[i].blocked=true;saveUsers(u);renderAdmin();toast('تم حظر المستخدم');}
-function unblockUser(i){let u=getUsers();u[i].blocked=false;saveUsers(u);renderAdmin();toast('تم فك الحظر');}
+function focusChat(){var el=document.getElementById('chatInput');if(el){el.scrollIntoView({behavior:'smooth'});el.focus();}}
+function setAuthLang(l,btn){document.querySelectorAll('.langRow button').forEach(function(b){b.classList.remove('active')});if(btn)btn.classList.add('active');var t={ar:'سجل حسابك أولا، عاد دخل للتطبيق',fr:'Créez un compte, puis connectez-vous',en:'Create an account, then log in',de:'Konto erstellen, dann anmelden',es:'Crea una cuenta, luego inicia sesión'};document.getElementById('authSub').textContent=t[l]||t.ar;toast('تم تغيير اللغة ✅');}
+function setAppLang(l,btn){document.querySelectorAll('.langRow button').forEach(function(b){b.classList.remove('active')});if(btn)btn.classList.add('active');var h={ar:'من فكرة لمشروع',fr:"D’une idée à un projet",en:'From idea to project',de:'Von der Idee zum Projekt',es:'De una idea a un proyecto'};document.getElementById('heroTitle').innerHTML=h[l]||h.ar;document.documentElement.dir=(l==='ar'?'rtl':'ltr');toast('تم تغيير اللغة ✅');}
+var USERS_KEY='mp_users_v5',SESSION_KEY='mp_session_v5',STATS_KEY='mp_stats_v5',DB_KEY='mp_db_v5';
+function safeGet(k,def){try{var v=localStorage.getItem(k);return v?JSON.parse(v):def;}catch(e){return def;}}
+function safeSet(k,v){try{localStorage.setItem(k,JSON.stringify(v));}catch(e){}}
+function getUsers(){return safeGet(USERS_KEY,[]);}
+function getStats(){return safeGet(STATS_KEY,{visits:0,today:0,todayDate:'',logins:0});}
+function bumpVisit(){var s=getStats();var today=new Date().toDateString();if(s.todayDate!==today){s.todayDate=today;s.today=0;}s.visits++;s.today++;safeSet(STATS_KEY,s);}
+function doSignup(){var name=document.getElementById('suName').value.trim(),email=document.getElementById('suEmail').value.trim(),pass=document.getElementById('suPass').value,type=document.getElementById('suType').value,msg=document.getElementById('signupMsg');if(!document.getElementById('agreeRules').checked){msg.style.color='#E53935';msg.textContent='خاصك توافق على المعايير القانونية';return;}if(!name||!email||!pass){msg.style.color='#E53935';msg.textContent='عمر كل الخانات';return;}if(pass.length<4){msg.style.color='#E53935';msg.textContent='كلمة السر قصيرة';return;}var users=getUsers();if(users.find(function(u){return u.email===email})){msg.style.color='#E53935';msg.textContent='هاد الحساب كاين من قبل';return;}users.push({name:name,email:email,pass:pass,type:type,date:new Date().toLocaleDateString(),blocked:false});safeSet(USERS_KEY,users);msg.style.color='#0E6B4D';msg.textContent='تم إنشاء الحساب ✅ دابا دخل';toast('تم إنشاء الحساب ✅');document.getElementById('loginEmail').value=email;setTimeout(showLogin,700);}
+function doLogin(){var email=document.getElementById('loginEmail').value.trim(),pass=document.getElementById('loginPass').value,msg=document.getElementById('loginMsg');if(!email||!pass){msg.textContent='عمر الإيميل وكلمة السر';return;}var u=getUsers().find(function(x){return x.email===email&&x.pass===pass});if(!u){msg.textContent='الإيميل أو كلمة السر غالطة - دير إنشاء حساب';toast('دير إنشاء حساب أولا');return;}if(u.blocked){msg.textContent='هاد الحساب محظور';return;}var s=getStats();s.logins++;safeSet(STATS_KEY,s);safeSet(SESSION_KEY,u);enterApp(u);}
+function enterApp(u){document.getElementById('authScreen').style.display='none';document.getElementById('appScreen').style.display='block';document.getElementById('userNameTop').textContent=u.name;document.getElementById('sideUser').textContent=u.name+' • '+(u.type||'مهتم');document.getElementById('ownerName').value=u.name;document.getElementById('profileName').textContent=u.name;document.getElementById('profileEmail').textContent=u.email;document.getElementById('profileType').textContent=u.type||'مهتم';document.getElementById('profileAvatar').textContent=u.name.charAt(0).toUpperCase();bumpVisit();updateProfileLimits();toast('مرحبا بيك '+u.name+' ✅');showPage('home');}
+function logout(){try{localStorage.removeItem(SESSION_KEY);}catch(e){}closeMenu();document.getElementById('appScreen').style.display='none';document.getElementById('authScreen').style.display='flex';toast('تم تسجيل الخروج');}
+function showPage(name){document.querySelectorAll('.page').forEach(function(p){p.classList.remove('active')});var el=document.getElementById('page-'+name);if(el)el.classList.add('active');document.querySelectorAll('.bottomNav button').forEach(function(b){b.classList.remove('active')});var nav=document.getElementById('nav-'+name);if(nav)nav.classList.add('active');window.scrollTo({top:0,behavior:'smooth'});if(name==='wallet')renderWallet();if(name==='support')renderSupport();if(name==='favorites')renderFavs();if(name==='notif')renderNotif();if(name==='contracts')renderContracts();if(name==='admin')renderAdmin();if(name==='add')renderMyProjects();if(name==='live')renderLive();}
+function homeSearchGo(){var v=document.getElementById('homeSearch').value;document.getElementById('searchProj').value=v;showPage('projects');renderProjects();}
+function emptyDB(){return{projects:[],investors:[],contracts:[],transactions:[],messages:[],notifs:[],chats:{},reports:[],lives:[],liveChats:[]};}
+var DB=safeGet(DB_KEY,null)||emptyDB();if(!DB.reports)DB.reports=[];if(!DB.lives)DB.lives=[];if(!DB.liveChats)DB.liveChats=[];
+function saveDB(){safeSet(DB_KEY,DB);updateDBStats();}
+function updateDBStats(){var el=document.getElementById('dbStats');if(el)el.textContent='مشاريع: '+DB.projects.length+' | مهتمين: '+DB.investors.length+' | اتفاقات: '+DB.contracts.length+' | بثوث: '+DB.lives.length;var sp=document.getElementById('statProj');if(sp)sp.textContent=DB.projects.length;var si=document.getElementById('statInv');if(si)si.textContent=DB.investors.length;var sc=document.getElementById('statContracts');if(sc)sc.textContent=DB.contracts.length;}
+function exportDB(){var b=new Blob([JSON.stringify(DB,null,2)],{type:'application/json'});var a=document.createElement('a');a.href=URL.createObjectURL(b);a.download='MeinProjekt-DB.json';a.click();toast('تم تحميل النسخة ✅');}
+function resetDB(){if(!confirm('مسح الكل والبداية من الزيرو؟'))return;DB=emptyDB();saveDB();refreshAll();toast('تم المسح ✅');}
+function showTable(w){var h='';if(w==='projects'||w==='all')h+='<h4>المشاريع ('+DB.projects.length+')</h4>'+(DB.projects.length?DB.projects.map(function(p){return '<div>'+p.name+' <button onclick="deleteProject('+p.id+')">حذف</button></div>'}).join(''):'<div class="empty">مازال حتى مشروع</div>');if(w==='all')h+='<h4>البثوث ('+DB.lives.length+')</h4>'+(DB.lives.length?DB.lives.map(function(x){return '<div>'+x.title+'</div>'}).join(''):'<div class="empty">مازال حتى بث</div>');document.getElementById('dbTable').innerHTML=h;}
+function deleteProject(id){DB.projects=DB.projects.filter(function(p){return p.id!==id});saveDB();refreshAll();renderAdmin();toast('تم المسح ✅');}
+var cat='all',currentProj=null,clicks=0,currentStep=1;
+var CATS=[{id:'برمجة',name:'برمجة',letter:'B'},{id:'فلاحة',name:'فلاحة',letter:'F'},{id:'اختراعات',name:'اختراعات',letter:'E'},{id:'حرف',name:'حرف',letter:'H'},{id:'نساء',name:'نساء',letter:'N'},{id:'مقاهي',name:'مقاهي',letter:'C'},{id:'تجارة',name:'تجارة',letter:'T'},{id:'تعليم',name:'تعليم',letter:'T'},{id:'جمال',name:'جمال',letter:'J'},{id:'عقار',name:'عقار',letter:'A'},{id:'بيئة',name:'بيئة',letter:'B'},{id:'رياضة',name:'رياضة',letter:'R'},{id:'سياحة',name:'سياحة',letter:'S'},{id:'خدمات',name:'خدمات',letter:'K'}];
+function updateChars(){var v=document.getElementById('pDesc').value;document.getElementById('charCount').textContent=v.length+' / 500 حرف';}
+function goStep(n){currentStep=n;document.getElementById('step1').style.display=n===1?'block':'none';document.getElementById('step2').style.display=n===2?'block':'none';document.getElementById('step3').style.display=n===3?'block':'none';document.getElementById('dot1').className='stepDot'+(n===1?' active':(n>1?' done':''));document.getElementById('dot2').className='stepDot'+(n===2?' active':(n>2?' done':''));document.getElementById('dot3').className='stepDot'+(n===3?' active':'');var labels={1:'الخطوة 1: معلومات أساسية',2:'الخطوة 2: تفاصيل المشروع',3:'الخطوة 3: مراجعة ونشر'};document.getElementById('stepLabel').textContent=labels[n];}
+function goStep2(){var n=document.getElementById('pName').value.trim();if(!n){toast('أكمل اسم المشروع');return;}goStep(2);}
+function goStep3(){var d=document.getElementById('pDesc').value.trim();if(!d){toast('أكمل وصف المشروع');return;}if(d.indexOf('http')>-1){toast('ممنوع تحط روابط');return;}document.getElementById('previewName').textContent=document.getElementById('pName').value;document.getElementById('previewCat').textContent=document.getElementById('pCat').value+' • '+document.getElementById('ownerName').value;document.getElementById('previewDesc').textContent=d;document.getElementById('previewExtra').textContent='الهدف: '+(document.getElementById('pGoal').value||'-')+' | محتاج: '+(document.getElementById('pNeed').value||'-')+' | المدينة: '+(document.getElementById('pCity').value||'-');goStep(3);}
+function publishProject(){if(!document.getElementById('agreePublish').checked){toast('خاصك توافق على المعايير عاد تنشر');return;}var owner=document.getElementById('ownerName').value||'صاحب مشروع';var n=document.getElementById('pName').value;var c=document.getElementById('pCat').value;var d=document.getElementById('pDesc').value;var mine=DB.projects.filter(function(p){return p.owner===owner});if(mine.length>=3){toast('وصلتي للحد: 3 مشاريع فقط');return;}if(DB.projects.find(function(p){return p.name.toLowerCase()===n.toLowerCase()})){toast('هاد الاسم كاين من قبل');return;}var newId=Date.now();DB.projects.push({id:newId,owner:owner,name:n,cat:c,desc:d,goal:document.getElementById('pGoal').value,need:document.getElementById('pNeed').value,city:document.getElementById('pCity').value,rating:5,fav:false,progress:0,date:new Date().toLocaleDateString()});saveDB();renderProjects();renderCats();renderMyProjects();updateProfileLimits();document.getElementById('addResult').textContent='تم نشر مشروعك ✅';toast('تم نشر مشروعك ✅');document.getElementById('pName').value='';document.getElementById('pDesc').value='';document.getElementById('pGoal').value='';document.getElementById('pNeed').value='';document.getElementById('pCity').value='';updateChars();goStep(1);setTimeout(function(){openProject(newId)},600);}
+function createLive(){var t=document.getElementById('liveName').value.trim();if(!t){toast('أكمل عنوان البث');return;}var live={id:Date.now(),title:t,cat:document.getElementById('liveCat').value,desc:document.getElementById('liveDesc').value,owner:document.getElementById('userNameTop').textContent||'صاحب مشروع',viewers:0,status:'مباشر',date:new Date().toLocaleDateString()};DB.lives.unshift(live);saveDB();renderLive();document.getElementById('liveResult').textContent='تم إنشاء البث ✅';toast('تم إنشاء البث ✅');document.getElementById('liveTitle').textContent=t;document.getElementById('liveInfo').textContent=live.owner+' • '+live.cat;document.getElementById('liveViewers').textContent='1';}
+function startLive(){var t=document.getElementById('liveName').value||'بث مباشر';document.getElementById('liveTitle').textContent=t;document.getElementById('liveInfo').textContent='البث خدام دابا - جاوب على أسئلة المهتمين';document.getElementById('liveViewers').textContent=Number(document.getElementById('liveViewers').textContent||0)+1;toast('البث بدا ✅');}
+function endLive(){document.getElementById('liveTitle').textContent='البث سالا';document.getElementById('liveInfo').textContent='شكرا على المتابعة';toast('تم إنهاء البث');}
+function joinLive(id){var l=DB.lives.find(function(x){return x.id===id});if(!l)return;l.viewers++;saveDB();renderLive();document.getElementById('liveTitle').textContent=l.title;document.getElementById('liveInfo').textContent=l.owner+' • '+l.cat;document.getElementById('liveViewers').textContent=l.viewers;toast('دخلتي للبث ✅');}
+function sendLiveChat(){var inp=document.getElementById('liveChatInput');var txt=inp.value.trim();if(!txt)return;DB.liveChats.push({from:document.getElementById('userNameTop').textContent||'أنت',text:txt});saveDB();inp.value='';renderLiveChat();toast('تم إرسال رسالتك ✅');}
+function renderLiveChat(){document.getElementById('liveChat').innerHTML=DB.liveChats.length?DB.liveChats.map(function(m){return '<div class="msg"><b>'+m.from+':</b> '+m.text+'</div>'}).join(''):'<div class="empty">مازال حتى رسالة فالبث</div>';}
+function renderLive(){document.getElementById('liveList').innerHTML=DB.lives.length?DB.lives.map(function(l){return '<div style="padding:12px;border-bottom:1px solid #FFE9A8"><span class="badgeLive">● مباشر</span> <b>'+l.title+'</b><br><small>'+l.owner+' • '+l.cat+' • مشاهدين: '+l.viewers+'</small><br><button class="btnGreen" onclick="joinLive('+l.id+')">دخل للبث</button></div>'}).join(''):'<div class="empty">مازال حتى بث</div>';renderLiveChat();}
+function renderCats(){var row=document.getElementById('catRow');row.innerHTML='';var all=document.createElement('button');all.className='catBtn'+(cat==='all'?' active':'');all.textContent='الكل';all.onclick=function(){cat='all';renderProjects();renderCats();};row.appendChild(all);CATS.forEach(function(c){var b=document.createElement('button');b.className='catBtn'+(cat===c.id?' active':'');b.textContent=c.name;b.onclick=function(){openCategory(c.id)};row.appendChild(b);});var sel=document.getElementById('pCat');sel.innerHTML='';CATS.forEach(function(c){var o=document.createElement('option');o.textContent=c.name;o.value=c.id;sel.appendChild(o);});var sel2=document.getElementById('liveCat');if(sel2){sel2.innerHTML='';CATS.forEach(function(c){var o=document.createElement('option');o.textContent=c.name;o.value=c.id;sel2.appendChild(o);});}var home=document.getElementById('homeCats');home.innerHTML='';CATS.forEach(function(c){var d=document.createElement('div');d.className='proj';d.onclick=function(){openCategory(c.id)};d.innerHTML='<div class="iconBox">'+c.letter+'</div><b>'+c.name+'</b><br>'+DB.projects.filter(function(p){return p.cat===c.id}).length+' مشروع<br><button class="btnGreen">دخل للمجال</button>';home.appendChild(d);});}
+function openCategory(id){var c=CATS.find(function(x){return x.id===id});if(!c)return;document.getElementById('catTitle').textContent=c.name;document.getElementById('catSub').textContent='صفحة '+c.name+' بوحدها';var list=DB.projects.filter(function(p){return p.cat===id});var el=document.getElementById('catProjects');el.innerHTML='';list.forEach(function(p){var d=document.createElement('div');d.className='proj';d.onclick=function(){openProject(p.id)};d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+' • '+p.owner+'</span><p>'+p.desc+'</p><button class="btnSmall">شوف المشروع</button>';el.appendChild(d);});document.getElementById('catEmpty').innerHTML=list.length?'':'<div class="empty">مازال حتى مشروع فهاد المجال</div>';showPage('category');}
+function renderProjects(){var q=(document.getElementById('searchProj').value||'').toLowerCase();var filtered=DB.projects.filter(function(p){return (cat==='all'||p.cat===cat)&&(p.name.toLowerCase().indexOf(q)>-1||p.desc.toLowerCase().indexOf(q)>-1)});var list=document.getElementById('projList');list.innerHTML='';filtered.forEach(function(p){var d=document.createElement('div');d.className='proj';d.onclick=function(){openProject(p.id)};d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+' • '+p.owner+'</span><p style="color:#555">'+p.desc+'</p>تقييم: '+p.rating+' / 5<br><div class="progress" style="margin:8px 0"><div style="width:'+p.progress+'%"></div></div><button class="btnSmall">شوف المشروع</button>';list.appendChild(d);});document.getElementById('projEmpty').innerHTML=filtered.length?'':'<div class="empty">مازال حتى مشروع</div>';var home=document.getElementById('homeProjects');home.innerHTML='';DB.projects.slice(0,4).forEach(function(p){var d=document.createElement('div');d.className='proj';d.onclick=function(){openProject(p.id)};d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b><br><span class="badge">'+p.cat+'</span>';home.appendChild(d);});document.getElementById('homeEmpty').innerHTML=DB.projects.length?'':'<div class="empty">مازال حتى مشروع - كون أول واحد</div>';}
+function openProject(id){var p=DB.projects.find(function(x){return x.id===id});if(!p)return;currentProj=p;document.getElementById('projName').textContent=p.name;document.getElementById('projCat').textContent=p.cat+' • '+p.owner;document.getElementById('projDesc').textContent=p.desc;document.getElementById('projExtra').textContent='الهدف: '+(p.goal||'-')+' | محتاج: '+(p.need||'-')+' | المدينة: '+(p.city||'-');document.getElementById('projRating').textContent=p.rating+' / 5';document.getElementById('projOwner').textContent='صاحب المشروع: '+p.owner;document.getElementById('projProgressTxt').textContent=p.progress+'%';document.getElementById('projProgressBar').style.width=p.progress+'%';document.getElementById('projInvestMsg').textContent='';document.getElementById('projContractList').innerHTML='';renderChat();showPage('project');}
+function toggleFav(){if(!currentProj)return;currentProj.fav=!currentProj.fav;saveDB();renderProjects();toast(currentProj.fav?'تمت الإضافة للمفضلة':'تمت الإزالة');}
+function rateProject(){if(!currentProj)return;var r=prompt('قيّم من 1 حتى 5:','5');if(r){currentProj.rating=Number(r);saveDB();renderProjects();document.getElementById('projRating').textContent=currentProj.rating+' / 5';toast('شكرا على تقييمك');}}
+function reportProject(){if(!currentProj)return;var reason=prompt('علاش بغيتي تبلغ؟','محتوى مخالف');if(!reason)return;DB.reports.push({id:Date.now(),project:currentProj.name,owner:currentProj.owner,reason:reason,by:document.getElementById('userNameTop').textContent,date:new Date().toLocaleDateString()});saveDB();toast('تم إرسال التبليغ للمدير ✅');}
+function renderFavs(){var list=DB.projects.filter(function(p){return p.fav});var el=document.getElementById('favList');el.innerHTML='';list.forEach(function(p){var d=document.createElement('div');d.className='proj';d.onclick=function(){openProject(p.id)};d.innerHTML='<div class="iconBox">M</div><b>'+p.name+'</b>';el.appendChild(d);});document.getElementById('favEmpty').innerHTML=list.length?'':'<div class="empty">مازال حتى مشروع فالمفضلة</div>';}
+function renderChat(){if(!currentProj)return;var msgs=DB.chats[currentProj.id]||[];document.getElementById('projChat').innerHTML=msgs.length?msgs.map(function(m){return '<div class="msg"><b>'+m.from+':</b> '+m.text+'</div>'}).join(''):'<div class="empty">مازال حتى رسالة</div>';}
+function sendChat(){if(!currentProj)return;var inp=document.getElementById('chatInput');var txt=inp.value.trim();if(!txt)return;if(txt.indexOf('http')>-1){toast('ممنوع تحط روابط');return;}if(!DB.chats[currentProj.id])DB.chats[currentProj.id]=[];DB.chats[currentProj.id].push({from:document.getElementById('userNameTop').textContent||'أنت',text:txt});saveDB();inp.value='';renderChat();toast('تم إرسال رسالتك ✅');}
+function investCurrent(){if(!currentProj)return;DB.investors.push({id:Date.now(),name:document.getElementById('userNameTop').textContent||'مهتم',date:new Date().toLocaleDateString()});DB.transactions.push({type:'اهتمام - '+currentProj.name,date:new Date().toLocaleDateString()});DB.notifs.unshift({id:Date.now(),text:'أنت مهتم ب '+currentProj.name,date:new Date().toLocaleDateString()});saveDB();renderNotif();document.getElementById('projInvestMsg').textContent='شكرا على اهتمامك ✅';toast('تم تسجيل اهتمامك ✅');}
+function makeContractCurrent(){if(!currentProj)return;if(DB.contracts.length>=10){toast('وصلتي للحد: 10 اتفاقات');return;}DB.contracts.push({id:Date.now(),project:currentProj.name,stage:'البداية',date:new Date().toLocaleDateString()});saveDB();renderContracts();document.getElementById('projContractList').innerHTML='<div style="background:#FFF1C6;padding:12px;border-radius:12px">اتفاق مجاني - '+currentProj.name+'</div>';toast('تم إنشاء الاتفاق ✅');}
+function makeContract(){var proj=document.getElementById('contractProj').value||'مشروع';if(DB.contracts.length>=10){toast('وصلتي للحد: 10 اتفاقات');return;}DB.contracts.push({id:Date.now(),project:proj,stage:'البداية',date:new Date().toLocaleDateString()});saveDB();renderContracts();toast('تم إنشاء الاتفاق ✅');}
+function renderContracts(){document.getElementById('contractList').innerHTML=DB.contracts.length?DB.contracts.map(function(c){return '<div style="background:#FFF1C6;padding:12px;border-radius:12px;margin:8px 0">'+c.project+' - '+c.stage+' - '+c.date+'</div>'}).join(''):'<div class="empty">مازال حتى اتفاق</div>';}
+function renderMyProjects(){var me=document.getElementById('userNameTop').textContent;var mine=DB.projects.filter(function(p){return p.owner===me});document.getElementById('myLimitInfo').textContent='عندك '+mine.length+' / 3 مشاريع - الحد الأقصى 3';document.getElementById('myProjects').innerHTML=mine.length?mine.map(function(p){return '<div style="padding:10px;border-bottom:1px solid #eee">'+p.name+' - تقدم: '+p.progress+'% <button class="btnGreen" onclick="openProject('+p.id+')">شوف</button> <button class="btnRed" onclick="deleteProject('+p.id+')">حذف</button></div>'}).join(''):'<div class="empty">مازال ما نشرتي حتى مشروع</div>';}
+function updateProfileLimits(){var me=document.getElementById('userNameTop').textContent;var mine=DB.projects.filter(function(p){return p.owner===me}).length;var el=document.getElementById('profileLimits');if(el)el.textContent='مشاريعك: '+mine+' / 3 | اتفاقاتك: '+DB.contracts.length+' / 10';}
+function renderWallet(){var me=document.getElementById('userNameTop').textContent;document.getElementById('myProjCount').textContent=DB.projects.filter(function(p){return p.owner===me}).length;document.getElementById('myPartCount').textContent=DB.investors.length;document.getElementById('myContractCount').textContent=DB.contracts.length;document.getElementById('walletHistory').innerHTML=DB.transactions.length?DB.transactions.map(function(t){return '<div>'+t.type+' - '+t.date+'</div>'}).join(''):'<div class="empty">مازال حتى نشاط</div>';}
+function sendSupport(){var name=document.getElementById('supName').value||'زائر';var msg=document.getElementById('supMsg').value||'';if(!msg){toast('اكتب رسالتك');return;}DB.messages.push({id:Date.now(),name:name,msg:msg,date:new Date().toLocaleDateString()});saveDB();renderSupport();document.getElementById('supResult').textContent='تم الإرسال ✅';toast('تم الإرسال ✅');}
+function renderSupport(){document.getElementById('supportList').innerHTML=DB.messages.length?DB.messages.map(function(m){return '<div style="background:#FFF8E7;padding:12px;border-radius:12px;margin:8px 0"><b>'+m.name+'</b><br>'+m.msg+'</div>'}).join(''):'<div class="empty">مازال حتى رسالة</div>';}
+function renderNotif(){document.getElementById('notifList').innerHTML=DB.notifs.length?DB.notifs.map(function(n){return '<div style="background:#FFF8E7;padding:12px;border-radius:12px;margin:8px 0">'+n.text+'</div>'}).join(''):'';document.getElementById('notifEmpty').innerHTML=DB.notifs.length?'':'<div class="empty">مازال حتى إشعار</div>';var dot=document.getElementById('notifDot');dot.textContent=DB.notifs.length;dot.style.display=DB.notifs.length?'flex':'none';}
+function clearNotif(){DB.notifs=[];saveDB();renderNotif();toast('تم المسح');}
+function adminClick(){clicks++;if(clicks>=5){clicks=0;var p=prompt('Admin PIN:');if(p==='1234'){showPage('admin');toast('مرحبا المدير ✅');}else toast('PIN غير صحيح');}}
+function renderAdmin(){var users=getUsers();var s=getStats();document.getElementById('adminTotalUsers').textContent=users.length;document.getElementById('adminTodayLogins').textContent=s.today||0;document.getElementById('adminTotalVisits').textContent=s.visits||0;document.getElementById('adminTotalProjects').textContent=DB.projects.length;document.getElementById('adminTotalInterested').textContent=DB.investors.length;document.getElementById('adminTotalContracts').textContent=DB.contracts.length;var totalMsgs=DB.messages.length+DB.liveChats.length;Object.keys(DB.chats||{}).forEach(function(k){totalMsgs+=DB.chats[k].length});document.getElementById('adminTotalMsgs').textContent=totalMsgs;document.getElementById('adminReports').textContent=DB.reports.length;document.getElementById('adminUsersList').innerHTML=users.length?users.map(function(u,i){return '<div style="padding:10px;border-bottom:1px solid #eee"><b>'+u.name+'</b> - '+u.email+' - '+u.type+' <button class="btnRed" onclick="blockUser('+i+')">حظر</button></div>'}).join(''):'<div class="empty">مازال حتى مسجل</div>';document.getElementById('adminProjectsList').innerHTML=DB.projects.length?DB.projects.map(function(p){return '<div style="padding:10px;border-bottom:1px solid #eee"><b>'+p.name+'</b> - '+p.owner+' <button class="btnRed" onclick="deleteProject('+p.id+')">حذف</button> <button class="btnGreen" onclick="openProject('+p.id+')">شوف</button></div>'}).join(''):'<div class="empty">مازال حتى مشروع محطوط</div>';document.getElementById('adminLiveList').innerHTML=DB.lives.length?DB.lives.map(function(l){return '<div>'+l.title+' - '+l.owner+'</div>'}).join(''):'<div class="empty">مازال حتى بث</div>';document.getElementById('adminReportsList').innerHTML=DB.reports.length?DB.reports.map(function(r){return '<div style="background:#FEF2F2;padding:12px;border-radius:12px;margin:8px 0"><b>'+r.project+'</b><br>'+r.reason+'</div>'}).join(''):'<div class="empty">مازال حتى تبليغ</div>';updateDBStats();}
+function blockUser(i){var u=getUsers();u[i].blocked=true;safeSet(USERS_KEY,u);renderAdmin();toast('تم حظر المستخدم');}
 function clearReports(){DB.reports=[];saveDB();renderAdmin();toast('تم مسح التبليغات');}
-function refreshAll(){renderCats();renderProjects();updateDBStats();renderNotif();}
-loadDB();refreshAll();renderNotif();
-let sess=null;try{sess=JSON.parse(localStorage.getItem(SESSION_KEY)||'null');}catch(e){}
-if(sess){enterApp(sess);}
+function refreshAll(){renderCats();renderProjects();updateDBStats();renderNotif();renderLive();}
+refreshAll();renderNotif();renderLive();
+var sess=safeGet(SESSION_KEY,null);if(sess){enterApp(sess);}
 </script>
 </body>
 </html>
