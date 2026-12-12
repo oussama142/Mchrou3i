@@ -73,6 +73,7 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 .story-nav{display:flex;gap:6px;padding:10px;position:relative;z-index:2}.story-nav button{background:#fff;border:0;padding:9px;border-radius:15px;font-weight:800;cursor:pointer;font-size:11px;flex:1}
 .video-box video{width:100%;border-radius:10px;background:#000;max-height:190px}
 .error-box{background:#FFE4E4;color:#B42318;padding:8px;border-radius:8px;font-size:11px;margin:6px 0;display:none}
+.success-box{background:#D1FAE5;color:#065F46;padding:8px;border-radius:8px;font-size:11px;margin:6px 0;display:none}
 .bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid #E4E6EB;z-index:30;padding:6px 4px 10px;max-width:480px;margin:auto}
 .bottom-nav button{flex:1;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:10px;font-weight:700;color:#65676B}
 .bottom-nav button.active{color:#111}.bottom-nav button .ic{font-size:19px}
@@ -115,7 +116,7 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 </style>
 </head>
 <body>
-<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1>Mchrou3i</h1><p data-i18n="auth_sub">مجتمع المشاريع • مجاني</p><div id="authError" class="error-box"></div><div class="tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')" data-i18n="login">دخول</button><button id="tabReg" onclick="switchAuth('register')" data-i18n="register">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" data-i18n-ph="email" placeholder="البريد"><input id="loginPass" type="password" data-i18n-ph="password" placeholder="كلمة السر"><button class="btn" onclick="doLogin()" data-i18n="login_to">دخول لـ Mchrou3i</button><button class="btn out" onclick="forgotPass()" data-i18n="forgot">نسيت كلمة السر؟</button></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" data-i18n-ph="firstname" placeholder="الاسم"><input id="regLast" data-i18n-ph="lastname" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" data-i18n-ph="email" placeholder="البريد"><input id="regPhone" data-i18n-ph="phone" placeholder="رقم الهاتف"><input id="regCity" data-i18n-ph="city" placeholder="المدينة"><input id="regPass" type="password" data-i18n-ph="password" placeholder="كلمة السر"><input id="regPass2" type="password" data-i18n-ph="password2" placeholder="عاود كلمة السر"><button class="btn green" onclick="doRegister()" data-i18n="create_account">إنشاء حساب في Mchrou3i</button></div></div></div>
+<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1>Mchrou3i</h1><p data-i18n="auth_sub">مجتمع المشاريع • مجاني</p><div id="authError" class="error-box"></div><div id="authSuccess" class="success-box"></div><div class="tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')" data-i18n="login">دخول</button><button id="tabReg" onclick="switchAuth('register')" data-i18n="register">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" data-i18n-ph="email" placeholder="البريد - مثال: ferda@gmail.com" autocomplete="email"><input id="loginPass" type="password" data-i18n-ph="password" placeholder="كلمة السر" autocomplete="current-password"><button class="btn" id="loginBtn" onclick="doLogin()" data-i18n="login_to">دخول لـ Mchrou3i</button><button class="btn out" onclick="forgotPass()" data-i18n="forgot">نسيت كلمة السر؟</button><button class="btn green" style="margin-top:6px" onclick="quickLogin()">⚡ دخول سريع للتجربة - بلا حساب</button><p class="small" style="margin-top:6px" id="debugInfo"></p></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" data-i18n-ph="firstname" placeholder="الاسم"><input id="regLast" data-i18n-ph="lastname" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" data-i18n-ph="email" placeholder="البريد - مثال: ferda@gmail.com"><input id="regPhone" data-i18n-ph="phone" placeholder="رقم الهاتف"><input id="regCity" data-i18n-ph="city" placeholder="المدينة"><input id="regPass" type="password" data-i18n-ph="password" placeholder="كلمة السر - 6 حروف على الأقل"><input id="regPass2" type="password" data-i18n-ph="password2" placeholder="عاود كلمة السر"><button class="btn green" id="regBtn" onclick="doRegister()" data-i18n="create_account">إنشاء حساب في Mchrou3i</button><p class="small" style="margin-top:6px">ملي تسجل، غادي يدخلك نيشان للرئيسية. وملي تخرج، عاود دخل بنفس البريد وكلمة السر.</p></div></div></div>
 
 <div id="appScreen" style="display:none">
 <header><div class="logo" id="logoBtn" title="لوحة مطور: 5 clicks"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><div class="brand-top"><b>Mchrou3i <i>↑</i></b><span>MEIN PROJEKT</span></div><input class="search" id="searchP" oninput="renderFeed()" data-i18n-ph="search" placeholder="قلب في Mchrou3i..."><button class="avatar-btn" id="topAvBtn" onclick="showSection('account')">●</button></header>
@@ -154,7 +155,6 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <div id="sec-contracts" style="display:none"><div class="card"><h2 data-i18n="contracts">اتفاقات Mchrou3i</h2><input id="ctTitle" data-i18n-ph="title" placeholder="عنوان"><textarea id="ctDesc" maxlength="2000" data-i18n-ph="desc" placeholder="تفاصيل"></textarea><button class="btn" onclick="addContract()" data-i18n="create_contract">إنشاء اتفاق</button></div><div id="contractList"></div></div>
 <div id="sec-favs" style="display:none"><div class="card"><h2 data-i18n="favs">المفضلة</h2><div id="favList"></div></div></div>
 
-<!-- ===== PROFILE + متابعين ===== -->
 <div id="sec-account" style="display:none">
 <div class="card" style="padding:0;overflow:hidden">
 <div class="profile-top">
@@ -174,7 +174,6 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <div><b id="statStories">0</b><span data-i18n="stories">سطوريات</span></div>
 </div>
 <button class="btn" style="margin-top:10px" onclick="editProfile()" data-i18n="edit_profile">✏️ الملف الشخصي</button>
-<!-- زر لوحة مطور -->
 <button class="btn gold" style="margin-top:6px" onclick="openDeveloper()">🛠️ <span data-i18n="developer">لوحة مطور</span> - PIN 1234</button>
 </div>
 </div>
@@ -218,7 +217,6 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 </div>
 </div>
 
-<!-- ===== لوحة مطور ===== -->
 <div id="sec-developer" style="display:none">
 <div class="dev-card"><h3 data-i18n="developer">🛠️ لوحة مطور Mchrou3i</h3><p class="small">PIN: 1234 • <span id="developerStats"></span></p><br><button class="btn gold" onclick="showSection('account')" data-i18n="back_account">رجوع لحسابي</button></div>
 <div class="card"><h3 data-i18n="all_users">كل الحسابات</h3><div id="developerUsers"></div></div>
@@ -256,6 +254,8 @@ es:{auth_sub:"Comunidad • Gratis",login:"Iniciar sesión",register:"Crear cuen
 const CAT_T={ar:["مبرمجون","فلاحة","تكنولوجيا واختراعات","حرفيون","نساء","أكل ومقاهي","تجارة","تعليم","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"],fr:["Programmeurs","Agriculture","Technologie et inventions","Artisans","Femmes","Nourriture et cafés","Commerce","Éducation","Santé et beauté","Immobilier","Environnement","Sport","Tourisme","Services"],en:["Programmers","Farming","Tech & Inventions","Craftsmen","Women","Food & Cafes","Trade","Education","Health & Beauty","Real Estate","Environment","Sport","Tourism","Services"],de:["Programmierer","Landwirtschaft","Technologie & Erfindungen","Handwerker","Frauen","Essen & Cafés","Handel","Bildung","Gesundheit & Schönheit","Immobilien","Umwelt","Sport","Tourismus","Dienstleistungen"],es:["Programadores","Agricultura","Tecnología e inventos","Artesanos","Mujeres","Comida y cafés","Comercio","Educación","Salud y belleza","Inmobiliaria","Medio ambiente","Deporte","Turismo","Servicios"]};
 function tr(k){return (T[CUR_LANG]&&T[CUR_LANG][k])||T.ar[k]||k;}
 function catName(idx){return CAT_T[CUR_LANG][idx]||CAT_T.ar[idx];}
+function cleanEmail(e){return String(e||"").trim().toLowerCase();}
+function cleanPass(p){return String(p||"").trim();}
 let currentUser=null;try{currentUser=JSON.parse(localStorage.getItem("mch_session")||"null");}catch(e){currentUser=null;}
 let projects=JSON.parse(localStorage.getItem("mch_projects")||"[]");let inventions=JSON.parse(localStorage.getItem("mch_inventions")||"[]");let contracts=JSON.parse(localStorage.getItem("mch_contracts")||"[]");let reels=JSON.parse(localStorage.getItem("mch_reels")||"[]");let favs=JSON.parse(localStorage.getItem("mch_favs")||"[]");let likes=JSON.parse(localStorage.getItem("mch_likes")||"[]");let comments=JSON.parse(localStorage.getItem("mch_comments")||"{}");
 let myMedia=JSON.parse(localStorage.getItem("mch_my_media")||"[]");
@@ -285,16 +285,67 @@ function applyLang(){
   renderCats(); renderFeed(); renderInventions(); renderContracts(); renderReels(); renderProfile(); renderFollowCounts();
 }
 function setLang(l){ CUR_LANG=l; localStorage.setItem("mch_lang",l); applyLang(); }
-function showError(msg){let e=document.getElementById("authError");e.style.display="block";e.textContent=msg;setTimeout(()=>e.style.display="none",4000);}
+function showError(msg){let e=document.getElementById("authError");e.style.display="block";e.textContent=msg;document.getElementById("authSuccess").style.display="none";setTimeout(()=>e.style.display="none",5000);}
+function showSuccess(msg){let e=document.getElementById("authSuccess");e.style.display="block";e.textContent=msg;document.getElementById("authError").style.display="none";}
 function switchAuth(t){document.getElementById("tabLogin").classList.toggle("active",t==="login");document.getElementById("tabReg").classList.toggle("active",t==="register");document.getElementById("loginForm").style.display=t==="login"?"block":"none";document.getElementById("regForm").style.display=t==="register"?"block":"none";}
-function getUsers(){try{return JSON.parse(localStorage.getItem("mch_users")||"[]");}catch(e){return [];}}
-function saveUsers(u){localStorage.setItem("mch_users",JSON.stringify(u));}
+function getUsers(){try{let u=JSON.parse(localStorage.getItem("mch_users")||"[]");return Array.isArray(u)?u:[];}catch(e){return [];}}
+function saveUsers(u){localStorage.setItem("mch_users",JSON.stringify(u));localStorage.setItem("mch_users_backup",JSON.stringify(u));}
+function updateDebug(){let el=document.getElementById("debugInfo");if(el){let n=getUsers().length;el.textContent=n===0?"ماكاين حتى حساب مسجل دابا - دير حساب جديد أولا":"كاين "+n+" حساب مسجل - دخل بالبريد ديالك";}}
 document.getElementById("regFirst")?.addEventListener("input",syncFullName);document.getElementById("regLast")?.addEventListener("input",syncFullName);
 function syncFullName(){let f=document.getElementById("regFirst").value.trim();let l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();}
-function doRegister(){let first=document.getElementById("regFirst").value.trim();let last=document.getElementById("regLast").value.trim();let n=(first+" "+last).trim()||document.getElementById("regName").value.trim();let e=document.getElementById("regEmail").value.trim().toLowerCase();let phone=document.getElementById("regPhone").value.trim();let c=document.getElementById("regCity").value.trim();let p=document.getElementById("regPass").value;let p2=document.getElementById("regPass2").value;if(!n||!e||!p){showError("عمر الاسم والبريد وكلمة السر");return;}if(!e.includes("@")){showError("البريد خاصو يكون فيه @");return;}if(p.length<6){showError("كلمة السر 6 حروف");return;}if(p!==p2){showError("كلمة السر ماشي بحال بحال");return;}let users=getUsers();if(users.find(u=>u.email===e)){showError("هاد البريد مسجل من قبل");switchAuth('login');return;}users.push({first,last,name:n,email:e,phone,city:c,pass:p,bio:"",avatar:""});saveUsers(users);currentUser={first,last,name:n,email:e,phone,city:c,bio:"",avatar:""};localStorage.setItem("mch_session",JSON.stringify(currentUser));enterApp();alert("مرحبا بيك في Mchrou3i "+n+" ✅");}
-function doLogin(){let e=document.getElementById("loginEmail").value.trim().toLowerCase();let p=document.getElementById("loginPass").value;if(!e||!p){showError("كتب البريد وكلمة السر");return;}let users=getUsers();if(users.length===0){showError("ماكاين حتى حساب، دير حساب جديد");switchAuth('register');return;}let u=users.find(x=>x.email===e);if(!u){showError("هاد البريد مامسجلش");switchAuth('register');return;}if(u.pass!==p){showError("كلمة السر غالطة");return;}currentUser={first:u.first||"",last:u.last||"",name:u.name,email:u.email,phone:u.phone||"",city:u.city||"",bio:u.bio||"",avatar:u.avatar||""};localStorage.setItem("mch_session",JSON.stringify(currentUser));enterApp();alert("مرحبا بيك في Mchrou3i "+u.name+" ✅");}
-function forgotPass(){let e=document.getElementById("loginEmail").value.trim().toLowerCase();if(!e){showError("كتب البريد أولا");return;}let u=getUsers().find(x=>x.email===e);if(!u){showError("هاد البريد مامسجلش");return;}alert("كلمة السر ديالك هي: "+u.pass);}
-function doLogout(){localStorage.removeItem("mch_session");currentUser=null;document.getElementById("appScreen").style.display="none";document.getElementById("authScreen").style.display="flex";}
+
+// ===== FIX دخول =====
+function doRegister(){
+  let first=document.getElementById("regFirst").value.trim();
+  let last=document.getElementById("regLast").value.trim();
+  let n=(first+" "+last).trim()||document.getElementById("regName").value.trim();
+  let e=cleanEmail(document.getElementById("regEmail").value);
+  let phone=document.getElementById("regPhone").value.trim();
+  let c=document.getElementById("regCity").value.trim();
+  let p=cleanPass(document.getElementById("regPass").value);
+  let p2=cleanPass(document.getElementById("regPass2").value);
+  if(!n){showError("❌ كتب الاسم والنسب");return;}
+  if(!e||!e.includes("@")){showError("❌ البريد خاصو يكون فيه @ - مثال: ferda@gmail.com");return;}
+  if(p.length<6){showError("❌ كلمة السر خاصها 6 حروف على الأقل");return;}
+  if(p!==p2){showError("❌ كلمة السر ماشي بحال بحال - عاود كتبها");return;}
+  let users=getUsers();
+  if(users.find(u=>cleanEmail(u.email)===e)){showError("⚠️ هاد البريد مسجل من قبل - دخل بيه نيشان");switchAuth('login');document.getElementById("loginEmail").value=e;return;}
+  let newUser={first,last,name:n,email:e,phone,city:c,pass:p,bio:"",avatar:"",created:Date.now()};
+  users.push(newUser); saveUsers(users);
+  currentUser={first,last,name:n,email:e,phone,city:c,bio:"",avatar:""};
+  try{localStorage.setItem("mch_session",JSON.stringify(currentUser));}catch(err){showError("المتصفح مانع التخزين - فعل Cookies");return;}
+  showSuccess("✅ تم إنشاء حسابك - مرحبا بيك "+n);
+  setTimeout(()=>{enterApp();},500);
+}
+function doLogin(){
+  let btn=document.getElementById("loginBtn"); if(btn){btn.textContent="... كندخل"; btn.disabled=true; setTimeout(()=>{btn.textContent=tr("login_to"); btn.disabled=false;},1500);}
+  let e=cleanEmail(document.getElementById("loginEmail").value);
+  let p=cleanPass(document.getElementById("loginPass").value);
+  if(!e||!p){showError("❌ كتب البريد وكلمة السر بجوج");updateDebug();return;}
+  let users=getUsers();
+  if(users.length===0){showError("❌ ماكاين حتى حساب - دير حساب جديد أولا");switchAuth('register');updateDebug();return;}
+  let u=users.find(x=>cleanEmail(x.email)===e);
+  if(!u){showError("❌ هاد البريد مامسجلش: "+e+" - دير حساب جديد بهاد البريد");switchAuth('register');document.getElementById("regEmail").value=e;updateDebug();return;}
+  if(cleanPass(u.pass)!==p){showError("❌ كلمة السر غالطة لهاد البريد - برك على نسيت كلمة السر باش تشوفها");return;}
+  currentUser={first:u.first||"",last:u.last||"",name:u.name,email:u.email,phone:u.phone||"",city:u.city||"",bio:u.bio||"",avatar:u.avatar||""};
+  localStorage.setItem("mch_session",JSON.stringify(currentUser));
+  showSuccess("✅ مرحبا بيك "+u.name+" - كندخلك...");
+  setTimeout(()=>{enterApp();},400);
+}
+function quickLogin(){
+  currentUser={first:"ضيف",last:"Mchrou3i",name:"ضيف Mchrou3i",email:"guest@mchrou3i.com",phone:"",city:"Kenitra",bio:"حساب تجريبي",avatar:""};
+  localStorage.setItem("mch_session",JSON.stringify(currentUser));
+  enterApp();
+}
+function forgotPass(){
+  let e=cleanEmail(document.getElementById("loginEmail").value);
+  if(!e){showError("كتب البريد أولا فالخانة الفوق");return;}
+  let u=getUsers().find(x=>cleanEmail(x.email)===e);
+  if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");return;}
+  showSuccess("🔑 كلمة السر ديالك هي: "+u.pass+" - كتبها ودخل");
+  document.getElementById("loginPass").value=u.pass;
+}
+function doLogout(){localStorage.removeItem("mch_session");currentUser=null;document.getElementById("appScreen").style.display="none";document.getElementById("authScreen").style.display="flex";updateDebug();}
 function enterApp(){document.getElementById("authScreen").style.display="none";document.getElementById("appScreen").style.display="block";document.getElementById("heroName").textContent=currentUser?currentUser.name:"صديقي";syncUserUI();applyLang();loadData();}
 function syncUserUI(){if(!currentUser)return;document.getElementById("topAv").textContent=currentUser.name[0];document.getElementById("topAvBtn").textContent=currentUser.name[0];if(currentUser.avatar){document.getElementById("topAvBtn").innerHTML='<img src="'+currentUser.avatar+'">';}}
 function showSection(id){["home","reels","groups","market","projects","inventions","categories","contracts","favs","support","account","developer"].forEach(s=>{let e=document.getElementById("sec-"+s);if(e)e.style.display=s===id?"block":"none";});document.querySelectorAll(".bottom-nav button").forEach(b=>b.classList.toggle("active",b.getAttribute("data-nav")===id));window.scrollTo(0,0);if(id==="account")renderProfile();if(id==="developer")loadDeveloper();if(id==="reels")renderReels();if(id==="groups")renderGroups();if(id==="market")renderMarket();}
@@ -443,7 +494,11 @@ function deleteUser(email){ if(!confirm("حذف هاد الحساب؟"))return; 
 function deleteContract(id){ contracts=contracts.filter(c=>c.id!=id); localStorage.setItem("mch_contracts",JSON.stringify(contracts)); loadData(); loadDeveloper(); }
 async function deleteProj(id){if(!confirm("حذف؟"))return;projects=projects.filter(p=>p.id!=id);localStorage.setItem("mch_projects",JSON.stringify(projects));loadData();loadDeveloper();}
 applyLang();
+updateDebug();
 if(currentUser){enterApp();}else{document.getElementById("authScreen").style.display="flex";document.getElementById("appScreen").style.display="none";}
+// Enter كيدخل نيشان
+document.getElementById("loginPass")?.addEventListener("keydown",e=>{if(e.key==="Enter")doLogin();});
+document.getElementById("loginEmail")?.addEventListener("keydown",e=>{if(e.key==="Enter")doLogin();});
 </script>
 </body>
 </html>
