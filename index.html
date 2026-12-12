@@ -6,499 +6,564 @@
 <title>Mchrou3i | MEIN PROJEKT</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}
-body{background:#F0F2F5;color:#111;font-size:13px;overflow-x:hidden}
-header{height:52px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px;position:sticky;top:0;z-index:30;box-shadow:0 1px 4px #0001}
-.logo{width:36px;height:36px;min-width:36px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #C9A227;cursor:pointer}
-.logo b{font-size:14px;line-height:1}.logo b i{color:#C9A227;font-style:normal}.logo small{font-size:4px;color:#C9A227}
-.brand-top{line-height:1}.brand-top b{font-size:14px;color:#0B3D2E}.brand-top b i{color:#C9A227;font-style:normal}.brand-top span{font-size:8px;color:#65676B;display:block;letter-spacing:1px}
-.search{flex:1;background:#F0F2F5;border:0;border-radius:20px;padding:9px 12px;font-size:12px;min-width:0;outline:none}
-.avatar-btn{width:32px;height:32px;min-width:32px;border-radius:50%;background:#0B3D2E;color:#fff;border:0;font-weight:900;font-size:13px;cursor:pointer;overflow:hidden}
-.avatar-btn img{width:100%;height:100%;object-fit:cover}
-.lang-bar{background:#fff;padding:8px 10px;display:flex;align-items:center;gap:8px;border-bottom:1px solid #E4E6EB;position:sticky;top:52px;z-index:29}
-.lang-bar .lbl{font-size:11px;color:#111;font-weight:900;white-space:nowrap}
-.lang-select{flex:1;display:flex;background:#F0F2F5;border-radius:20px;padding:3px;gap:2px}
-.lang-select button{flex:1;border:0;background:transparent;padding:8px 2px;border-radius:15px;font-size:11px;font-weight:800;cursor:pointer;color:#65676B}
-.lang-select button.active{background:#111;color:#fff;box-shadow:0 2px 6px #0003}
-.layout{max-width:480px;margin:auto;padding:8px;padding-bottom:70px}
-.menu-pro{background:#fff;border-radius:14px;padding:8px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:8px;box-shadow:0 1px 3px #0001}
-.menu-pro button{border:0;background:transparent;border-radius:10px;padding:8px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
-.menu-pro button.active{background:#EFF6FF}
-.menu-pro .ic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px}
-.menu-pro small{font-size:10px;font-weight:700;line-height:1}
-.hero{border-radius:14px;overflow:hidden;position:relative;margin-bottom:8px;color:#fff}
-.hero img{width:100%;height:115px;object-fit:cover;display:block}
-.hero .txt{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000D);display:flex;flex-direction:column;justify-content:flex-end;padding:12px}
-.hero h2{font-size:15px}.hero p{font-size:11px;opacity:.9}
-.hero button{background:#fff;color:#111;border:0;padding:8px 14px;border-radius:20px;font-weight:800;margin-top:7px;width:fit-content;font-size:11px;cursor:pointer}
-.filter-row{display:flex;gap:5px;overflow-x:auto;padding-bottom:7px}
-.filter-row button{white-space:nowrap;border:1px solid #E4E6EB;background:#fff;padding:7px 12px;border-radius:20px;font-weight:700;font-size:11px;cursor:pointer}
-.filter-row button.active{background:#111;color:#fff}
-.stories{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
-.story{min-width:68px;height:104px;border-radius:12px;position:relative;overflow:hidden;cursor:pointer;flex-shrink:0}
-.story img{width:100%;height:100%;object-fit:cover}
-.story .bg{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000B);display:flex;flex-direction:column;justify-content:flex-end;padding:6px;color:#fff;font-weight:800;font-size:10px}
-.story .dot{position:absolute;top:5px;right:5px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:#1877F2;font-size:11px}
-.card{background:#fff;border-radius:12px;padding:10px;margin-bottom:8px;box-shadow:0 1px 3px #0001}
-.card h3{font-size:13px}.card h2{font-size:14px}
-.card img.post-img{width:100%;height:145px;object-fit:cover;border-radius:10px;margin:7px 0;display:block}
-.composer{display:flex;gap:7px;align-items:center}
-.avatar{width:30px;height:30px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;font-size:12px;overflow:hidden}
-.avatar img{width:100%;height:100%;object-fit:cover}
-.composer input{flex:1;background:#F0F2F5;border:0;border-radius:20px;padding:9px 11px;cursor:pointer;font-size:12px;min-width:0}
-.composer-btns{display:flex;gap:4px;margin-top:8px;border-top:1px solid #eee;padding-top:8px}
-.composer-btns button{flex:1;border:0;background:#F8F9FA;padding:8px 2px;border-radius:10px;cursor:pointer;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;gap:4px}
-.reels-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
-.reel{min-width:96px;height:148px;border-radius:12px;overflow:hidden;position:relative;flex-shrink:0;background:#000;cursor:pointer}
-.reel video{width:100%;height:100%;object-fit:cover}
-.reel .rt{position:absolute;bottom:0;left:0;right:0;padding:7px;background:linear-gradient(180deg,transparent,#000C);color:#fff;font-size:10px}
-.post-head{display:flex;gap:6px;align-items:center}
-.post-head b{font-size:12px}.post-head span{font-size:10px;color:#65676B;display:block}
-.post-text{line-height:1.5;font-size:12px;margin:6px 0}
-.post-actions{display:flex;border-top:1px solid #eee;padding-top:5px}
-.post-actions button{flex:1;border:0;background:none;padding:7px;border-radius:8px;cursor:pointer;font-weight:700;color:#65676B;font-size:11px}
-.post-actions button.liked{color:#1877F2}
-input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius:10px;margin:5px 0;font-size:12px}
-.btn{background:#111;color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;width:100%;cursor:pointer;font-size:12px}
-.btn.green{background:#0B3D2E}.btn.gold{background:#C9A227}.btn.out{background:#E4E6EB;color:#000}
-.btn.small{width:auto;padding:6px 12px;font-size:11px}
+body{background:#F0F2F5;color:#111;font-size:13px}
+button{cursor:pointer}
+input,textarea,select{width:100%;padding:11px;border:1px solid #ddd;border-radius:10px;margin:5px 0;font-size:13px;background:#fff}
+.btn{background:#111;color:#fff;border:0;padding:12px;border-radius:10px;font-weight:800;width:100%;font-size:13px}
+.btn.green{background:#0B3D2E}.btn.gold{background:#C9A227;color:#fff}.btn.out{background:#E4E6EB;color:#111}
 .small{font-size:11px;color:#65676B;line-height:1.5}
-.pill{background:#E4E6EB;padding:3px 7px;border-radius:15px;font-size:10px}
+.card{background:#fff;border-radius:14px;padding:12px;margin-bottom:8px;box-shadow:0 1px 3px #0001}
+.pill{background:#E4E6EB;padding:4px 8px;border-radius:15px;font-size:11px}
+.top{height:52px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px;position:sticky;top:0;z-index:10;box-shadow:0 1px 4px #0001}
+.logo{width:36px;height:36px;min-width:36px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #C9A227}
+.logo b{font-size:14px;line-height:1}.logo b i{color:#C9A227;font-style:normal}.logo small{font-size:4px;color:#C9A227}
+.search{flex:1;background:#F0F2F5;border:0;border-radius:20px;padding:9px 12px;font-size:12px;outline:none}
+.lang{background:#fff;padding:8px;display:flex;gap:4px;overflow-x:auto}
+.lang button{white-space:nowrap;border:0;background:#F0F2F5;padding:8px 12px;border-radius:20px;font-weight:800;font-size:11px}
+.lang button.on{background:#111;color:#fff}
+.wrap{max-width:480px;margin:auto;padding:8px;padding-bottom:80px}
+.menu{display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:#fff;border-radius:14px;padding:8px;margin-bottom:8px}
+.menu button{border:0;background:transparent;padding:8px 2px;border-radius:10px;font-size:11px;font-weight:700}
+.menu button.on{background:#EFF6FF}
+.hero{border-radius:14px;overflow:hidden;position:relative;color:#fff;margin-bottom:8px}
+.hero img{width:100%;height:120px;object-fit:cover;display:block}
+.hero div{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000C);display:flex;flex-direction:column;justify-content:flex-end;padding:12px}
+.hero button{background:#fff;color:#111;border:0;padding:8px 14px;border-radius:20px;font-weight:800;width:fit-content;margin-top:6px}
+.avatar{width:32px;height:32px;min-width:32px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;overflow:hidden}
+.avatar img{width:100%;height:100%;object-fit:cover}
+.post-img{width:100%;height:150px;object-fit:cover;border-radius:10px;margin:7px 0;display:block}
+.post-actions{display:flex;border-top:1px solid #eee;margin-top:6px;padding-top:6px}
+.post-actions button{flex:1;border:0;background:none;padding:8px;font-weight:700;color:#65676B;font-size:12px}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid #E4E6EB;z-index:20;padding:6px 4px 10px;max-width:480px;margin:auto}
+.bottom button{flex:1;border:0;background:none;font-size:11px;font-weight:700;color:#65676B;display:flex;flex-direction:column;align-items:center;gap:2px}
+.bottom button.on{color:#111}
+.plus{width:36px;height:36px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:22px;margin-top:-20px;border:3px solid #F0F2F5}
+.auth{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:12px;background:#0B3D2E}
+.authbox{background:#fff;width:100%;max-width:340px;border-radius:16px;padding:16px;text-align:center}
+.authbox img{width:100%;height:90px;object-fit:cover;border-radius:10px;margin-bottom:8px}
+.alogo{width:58px;height:58px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 6px;border:3px solid #C9A227}
+.alogo b{font-size:20px}.alogo b i{color:#C9A227;font-style:normal}.alogo small{font-size:6px;color:#C9A227}
+.tabs{display:flex;background:#F0F2F5;border-radius:10px;padding:3px;margin:10px 0}
+.tabs button{flex:1;border:0;padding:9px;border-radius:8px;font-weight:800;background:transparent}
+.tabs button.on{background:#111;color:#fff}
+.msg{padding:9px;border-radius:8px;font-size:12px;margin:6px 0;display:none}
+.msg.err{background:#FFE4E4;color:#B42318}.msg.ok{background:#D1FAE5;color:#065F46}
 .modal{position:fixed;inset:0;background:#0008;display:none;align-items:flex-end;justify-content:center;z-index:50}
-.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:480px;border-radius:16px 16px 0 0;padding:13px;max-height:90vh;overflow:auto}
-.comment{background:#F0F2F5;border-radius:12px;padding:6px 9px;margin:4px 0;font-size:11px}
-.story-viewer{position:fixed;inset:0;background:#000;display:none;z-index:100;flex-direction:column}
-.story-viewer.show{display:flex}.story-viewer img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.story-progress{display:flex;gap:3px;padding:10px;position:relative;z-index:2}.story-progress div{flex:1;height:3px;background:#fff4;border-radius:10px;overflow:hidden}.story-progress div i{display:block;height:100%;background:#fff;width:0%}
-.story-content{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:#fff;padding:14px;text-align:center;position:relative;z-index:2;background:linear-gradient(180deg,transparent,#000C)}
-.story-nav{display:flex;gap:6px;padding:10px;position:relative;z-index:2}.story-nav button{background:#fff;border:0;padding:9px;border-radius:15px;font-weight:800;cursor:pointer;font-size:11px;flex:1}
-.video-box video{width:100%;border-radius:10px;background:#000;max-height:190px}
-.error-box{background:#FFE4E4;color:#B42318;padding:8px;border-radius:8px;font-size:11px;margin:6px 0;display:none}
-.success-box{background:#D1FAE5;color:#065F46;padding:8px;border-radius:8px;font-size:11px;margin:6px 0;display:none}
-.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid #E4E6EB;z-index:30;padding:6px 4px 10px;max-width:480px;margin:auto}
-.bottom-nav button{flex:1;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:10px;font-weight:700;color:#65676B}
-.bottom-nav button.active{color:#111}.bottom-nav button .ic{font-size:19px}
-.bottom-nav .plus{width:36px;height:36px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;margin-top:-18px;border:3px solid #F0F2F5}
-.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:12px;background:linear-gradient(135deg,#0B3D2E,#111)}
-.auth-card{background:#fff;width:100%;max-width:340px;border-radius:16px;padding:16px;text-align:center}
-.auth-card img{width:100%;height:90px;object-fit:cover;border-radius:10px;margin-bottom:8px}
-.auth-logo{width:58px;height:58px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 6px;border:3px solid #C9A227}
-.auth-logo b{font-size:20px}.auth-logo b i{color:#C9A227;font-style:normal}.auth-logo small{font-size:6px;color:#C9A227}
-.tabs{display:flex;background:#F0F2F5;border-radius:10px;padding:3px;margin:9px 0}.tabs button{flex:1;border:0;padding:9px;border-radius:8px;font-weight:800;cursor:pointer;background:transparent;font-size:12px}.tabs button.active{background:#111;color:#fff}
-.profile-top{text-align:center;padding:14px 10px 10px}
-.profile-avatar{width:100px;height:100px;border-radius:50%;border:4px solid #fff;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;margin:auto;overflow:hidden;box-shadow:0 2px 10px #0003;cursor:pointer}
-.profile-avatar img{width:100%;height:100%;object-fit:cover}
-.profile-name{font-size:18px;margin-top:8px}
-.profile-bio{font-size:12px;color:#65676B;line-height:1.5;margin-top:4px}
-.profile-infos{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:8px}
-.profile-infos span{background:#F0F2F5;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:600}
-.follow-row{display:flex;justify-content:center;gap:18px;margin:12px 0 4px}
-.follow-row button{border:0;background:none;cursor:pointer;text-align:center}
-.follow-row b{display:block;font-size:17px;line-height:1}
-.follow-row span{font-size:11px;color:#65676B}
-.profile-stats{display:flex;background:#F8F9FA;border-radius:12px;padding:10px;margin-top:10px}
-.profile-stats div{flex:1;text-align:center}.profile-stats b{display:block;font-size:15px}.profile-stats span{font-size:10px;color:#65676B}
-.profile-tabs{display:flex;background:#F0F2F5;border-radius:20px;padding:3px;margin:10px 0}
-.profile-tabs button{flex:1;border:0;background:transparent;padding:8px 2px;border-radius:15px;font-size:11px;font-weight:800;cursor:pointer}
-.profile-tabs button.active{background:#111;color:#fff}
-.publish-box{background:#F8F9FA;border-radius:12px;padding:9px;margin-bottom:8px}
-.publish-box .row{display:flex;gap:5px;margin-top:7px}
-.publish-box .row button{flex:1;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:11px;cursor:pointer}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.two-col input{margin:4px 0}
-.label{font-size:11px;font-weight:800;margin-top:8px;display:block}
-.preview-box{display:none;margin-top:7px;border-radius:10px;overflow:hidden}
-.preview-box img,.preview-box video{width:100%;max-height:180px;object-fit:cover;display:block}
-.pick-btn{width:100%;border:1px dashed #bbb;background:#fff;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;font-size:12px;margin:5px 0}
-.user-row{display:flex;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid #eee}
-.user-row .avatar{width:36px;height:36px;font-size:14px}
-.dev-card{background:linear-gradient(135deg,#0B3D2E,#111);color:#fff;border-radius:14px;padding:12px}
-.dev-card h3{color:#fff}.dev-card p{color:#ddd}
+.modal.open{display:flex}.modal>div{background:#fff;width:100%;max-width:480px;border-radius:16px 16px 0 0;padding:14px;max-height:92vh;overflow:auto}
+.pavatar{width:100px;height:100px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;margin:auto;overflow:hidden;border:4px solid #fff;box-shadow:0 2px 10px #0003}
+.pavatar img{width:100%;height:100%;object-fit:cover}
+.preview{display:none;margin-top:6px;border-radius:10px;overflow:hidden}
+.preview img,.preview video{width:100%;max-height:180px;object-fit:cover;display:block}
 </style>
 </head>
 <body>
-<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1>Mchrou3i</h1><p data-i18n="auth_sub">مجتمع المشاريع • مجاني</p><div id="authError" class="error-box"></div><div id="authSuccess" class="success-box"></div><div class="tabs"><button id="tabLogin" class="active" onclick="switchAuth('login')" data-i18n="login">دخول</button><button id="tabReg" onclick="switchAuth('register')" data-i18n="register">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" data-i18n-ph="email" placeholder="البريد - مثال: ferda@gmail.com" autocomplete="email"><input id="loginPass" type="password" data-i18n-ph="password" placeholder="كلمة السر" autocomplete="current-password"><button class="btn" id="loginBtn" onclick="doLogin()" data-i18n="login_to">دخول لـ Mchrou3i</button><button class="btn out" onclick="forgotPass()" data-i18n="forgot">نسيت كلمة السر؟</button><button class="btn green" style="margin-top:6px" onclick="quickLogin()">⚡ دخول سريع للتجربة - بلا حساب</button><p class="small" style="margin-top:6px" id="debugInfo"></p></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" data-i18n-ph="firstname" placeholder="الاسم"><input id="regLast" data-i18n-ph="lastname" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" data-i18n-ph="email" placeholder="البريد - مثال: ferda@gmail.com"><input id="regPhone" data-i18n-ph="phone" placeholder="رقم الهاتف"><input id="regCity" data-i18n-ph="city" placeholder="المدينة"><input id="regPass" type="password" data-i18n-ph="password" placeholder="كلمة السر - 6 حروف على الأقل"><input id="regPass2" type="password" data-i18n-ph="password2" placeholder="عاود كلمة السر"><button class="btn green" id="regBtn" onclick="doRegister()" data-i18n="create_account">إنشاء حساب في Mchrou3i</button><p class="small" style="margin-top:6px">ملي تسجل، غادي يدخلك نيشان للرئيسية. وملي تخرج، عاود دخل بنفس البريد وكلمة السر.</p></div></div></div>
 
+<!-- ===== الدخول ===== -->
+<div id="authScreen" class="auth">
+<div class="authbox">
+<img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80">
+<div class="alogo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div>
+<h1>Mchrou3i</h1>
+<p class="small">مجتمع المشاريع • مجاني • v1000</p>
+<div id="msgErr" class="msg err"></div>
+<div id="msgOk" class="msg ok"></div>
+<div class="tabs"><button id="tabL" class="on" onclick="switchAuth('login')">دخول</button><button id="tabR" onclick="switchAuth('register')">حساب جديد</button></div>
+
+<div id="loginBox">
+<input id="loginEmail" type="email" placeholder="البريد - oussamajdaa555@gmail.com">
+<input id="loginPass" type="password" placeholder="كلمة السر">
+<button class="btn" onclick="doLogin()">دخول لـ Mchrou3i</button>
+<button class="btn out" style="margin-top:6px" onclick="forgotPass()">نسيت كلمة السر؟</button>
+<button class="btn green" style="margin-top:6px" onclick="quickLogin()">⚡ دخول سريع - بلا حساب</button>
+<p class="small" style="margin-top:8px">إلا كان البريد جديد، غادي يصايب ليك حساب نيشان ويدخلك.</p>
+</div>
+
+<div id="regBox" style="display:none">
+<input id="regFirst" placeholder="الاسم">
+<input id="regLast" placeholder="النسب">
+<input id="regEmail" type="email" placeholder="البريد">
+<input id="regPhone" placeholder="رقم الهاتف">
+<input id="regCity" placeholder="المدينة">
+<input id="regPass" type="password" placeholder="كلمة السر">
+<input id="regPass2" type="password" placeholder="عاود كلمة السر">
+<button class="btn green" onclick="doRegister()">إنشاء حساب</button>
+</div>
+</div>
+</div>
+
+<!-- ===== التطبيق ===== -->
 <div id="appScreen" style="display:none">
-<header><div class="logo" id="logoBtn" title="لوحة مطور: 5 clicks"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><div class="brand-top"><b>Mchrou3i <i>↑</i></b><span>MEIN PROJEKT</span></div><input class="search" id="searchP" oninput="renderFeed()" data-i18n-ph="search" placeholder="قلب في Mchrou3i..."><button class="avatar-btn" id="topAvBtn" onclick="showSection('account')">●</button></header>
-
-<div class="lang-bar"><span class="lbl" data-i18n="lang_label">اللغة 🌐</span><div class="lang-select"><button onclick="setLang('ar')" id="l-ar" class="active">العربية</button><button onclick="setLang('fr')" id="l-fr">Français</button><button onclick="setLang('en')" id="l-en">English</button><button onclick="setLang('de')" id="l-de">Deutsch</button><button onclick="setLang('es')" id="l-es">Español</button></div></div>
-
-<div class="layout">
-<div id="sec-home">
-<div class="menu-pro">
-<button onclick="showSection('home')"><span class="ic" style="background:#E7F3FF">⌂</span><small data-i18n="home">الرئيسية</small></button>
-<button onclick="showSection('reels')"><span class="ic" style="background:#FEF3C7">▶</span><small>Reels</small></button>
-<button onclick="showSection('projects')"><span class="ic" style="background:#E9F9EE">▦</span><small data-i18n="projects">مشاريع</small></button>
-<button onclick="showSection('groups')"><span class="ic" style="background:#F3E8FF">👥</span><small data-i18n="groups">مجموعات</small></button>
-<button onclick="showSection('favs')"><span class="ic" style="background:#FFE4E6">♥</span><small data-i18n="favs">المفضلة</small></button>
-<button onclick="showSection('categories')"><span class="ic" style="background:#FFF7ED">#</span><small data-i18n="categories">تصنيفات</small></button>
-<button onclick="showSection('inventions')"><span class="ic" style="background:#ECFEFF">💡</span><small data-i18n="inventions">اختراعات</small></button>
-<button onclick="showSection('market')"><span class="ic" style="background:#FEF9C3">▣</span><small data-i18n="market">سوق</small></button>
-<button onclick="showSection('contracts')"><span class="ic" style="background:#EEF2FF">◈</span><small data-i18n="contracts">اتفاقات</small></button>
-<button onclick="showSection('account')"><span class="ic" style="background:#F0FDF4">●</span><small data-i18n="account">حسابي</small></button>
-</div>
-<div class="hero"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"><div class="txt"><h2><span data-i18n="welcome">مرحبا بيك في Mchrou3i</span> ، <span id="heroName">صديقي</span></h2><p data-i18n="hero_sub">مجتمع المشاريع ديالنا.</p><button onclick="openComposer()" data-i18n="new_project">+ مشروع جديد</button></div></div>
-<div class="filter-row" id="filterRow"></div>
-<div class="stories" id="stories"></div>
-<div class="card"><div class="composer"><div class="avatar" id="topAv">ض</div><input readonly onclick="openComposer()" data-i18n-ph="what_project" placeholder="شنو مشروعك؟"></div><div class="composer-btns"><button onclick="openComposer()">📝 <span data-i18n="project">مشروع</span></button><button onclick="showSection('inventions')">💡 <span data-i18n="invention">اختراع</span></button><button onclick="showSection('reels')">🎥 Reel</button><button onclick="showSection('groups')">👥 <span data-i18n="group">مجموعة</span></button></div></div>
-<div class="card"><h3>🔥 Reels Mchrou3i</h3><div class="reels-row" id="reelsRow"></div><button class="btn out" onclick="showSection('reels')" data-i18n="all_reels">شوف كل Reels</button></div>
-<div class="card"><h3 data-i18n="stats">📊 إحصائيات Mchrou3i</h3><p class="small"><b id="cProjects">0</b> <span data-i18n="projects">مشاريع</span> • <b id="cInv">0</b> <span data-i18n="inventions">اختراعات</span> • <b id="cContracts">0</b> <span data-i18n="contracts">اتفاقات</span></p></div>
-<h3 style="margin:8px 2px;font-size:13px" data-i18n="latest">آخر المشاريع في Mchrou3i</h3><div id="feed"></div>
+<div class="top">
+<div class="logo" onclick="logoClick()"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div>
+<b>Mchrou3i</b>
+<input class="search" id="searchInput" placeholder="قلب..." oninput="renderFeed()">
+<button class="avatar" id="topAvatar" onclick="go('account')">●</button>
 </div>
 
-<div id="sec-reels" style="display:none"><div class="card"><h2>Reels Mchrou3i</h2><input id="reelTitle" data-i18n-ph="title" placeholder="عنوان"><button class="pick-btn" onclick="document.getElementById('reelFile').click()">🎥 <span data-i18n="pick_video">اختار فيديو من تيليفونك</span></button><input type="file" id="reelFile" accept="video/*" style="display:none" onchange="onReelFile(this)"><div class="preview-box" id="reelPreview"></div><textarea id="reelDesc" data-i18n-ph="desc" placeholder="وصف"></textarea><button class="btn" onclick="addReel()" data-i18n="publish_reel">نشر Reel</button></div><div id="reelsList"></div></div>
-<div id="sec-groups" style="display:none"><div class="card"><h2 data-i18n="groups">مجموعات Mchrou3i</h2></div><div id="groupsList"></div></div>
-<div id="sec-market" style="display:none"><div class="card"><h2 data-i18n="market">سوق Mchrou3i</h2></div><div id="marketList"></div></div>
-<div id="sec-projects" style="display:none"><div class="card"><h2 data-i18n="projects">مشاريع Mchrou3i</h2><select id="filterCat" onchange="renderFeed()"></select></div><div id="projectList"></div></div>
-<div id="sec-inventions" style="display:none"><div class="card"><h2 data-i18n="inventions">اختراعات Mchrou3i</h2></div><div id="invList"></div></div>
-<div id="sec-categories" style="display:none"><div class="card"><h2 data-i18n="categories">تصنيفات Mchrou3i - 14</h2></div><div id="catGrid"></div></div>
-<div id="sec-contracts" style="display:none"><div class="card"><h2 data-i18n="contracts">اتفاقات Mchrou3i</h2><input id="ctTitle" data-i18n-ph="title" placeholder="عنوان"><textarea id="ctDesc" maxlength="2000" data-i18n-ph="desc" placeholder="تفاصيل"></textarea><button class="btn" onclick="addContract()" data-i18n="create_contract">إنشاء اتفاق</button></div><div id="contractList"></div></div>
-<div id="sec-favs" style="display:none"><div class="card"><h2 data-i18n="favs">المفضلة</h2><div id="favList"></div></div></div>
+<div class="lang">
+<button id="lg-ar" class="on" onclick="setLang('ar')">العربية</button>
+<button id="lg-fr" onclick="setLang('fr')">Français</button>
+<button id="lg-en" onclick="setLang('en')">English</button>
+<button id="lg-de" onclick="setLang('de')">Deutsch</button>
+<button id="lg-es" onclick="setLang('es')">Español</button>
+</div>
 
-<div id="sec-account" style="display:none">
-<div class="card" style="padding:0;overflow:hidden">
-<div class="profile-top">
-<div class="profile-avatar" id="profileAvatar" onclick="document.getElementById('avatarFile').click()">ض</div><input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="onAvatarFile(this)">
-<h2 class="profile-name" id="profileFullName">—</h2>
-<p class="profile-bio" id="profileBioText">—</p>
-<div class="profile-infos" id="profileInfos"></div>
-<div class="follow-row">
-<button onclick="openFollowList('followers')"><b id="followersCount">0</b><span data-i18n="followers">متابعين</span></button>
-<button onclick="openFollowList('following')"><b id="followingCount">0</b><span data-i18n="following">متابعهم</span></button>
-<button onclick="openFollowList('discover')"><b id="discoverCount">0</b><span data-i18n="discover">اكتشف</span></button>
+<div class="wrap">
+
+<div id="page-home">
+<div class="menu">
+<button class="on" onclick="go('home')">⌂<br>الرئيسية</button>
+<button onclick="go('projects')">▦<br>مشاريع</button>
+<button onclick="go('inventions')">💡<br>اختراعات</button>
+<button onclick="go('groups')">👥<br>مجموعات</button>
+<button onclick="go('account')">●<br>حسابي</button>
 </div>
-<div class="profile-stats">
-<div><b id="statProjects">0</b><span data-i18n="projects">مشاريع</span></div>
-<div><b id="statPhotos">0</b><span data-i18n="photos">تصاور</span></div>
-<div><b id="statVideos">0</b><span data-i18n="videos">فيديوهات</span></div>
-<div><b id="statStories">0</b><span data-i18n="stories">سطوريات</span></div>
+<div class="hero"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"><div><h2>مرحبا بيك، <span id="heroName">صديقي</span></h2><p style="font-size:11px">مجتمع المشاريع ديالنا.</p><button onclick="openComposer()">+ مشروع جديد</button></div></div>
+<div class="card"><div style="display:flex;gap:8px;align-items:center"><div class="avatar" id="compAvatar">ض</div><input readonly placeholder="شنو مشروعك؟" onclick="openComposer()" style="margin:0"></div></div>
+<h3 style="margin:6px 2px">آخر المشاريع</h3>
+<div id="feed"></div>
 </div>
-<button class="btn" style="margin-top:10px" onclick="editProfile()" data-i18n="edit_profile">✏️ الملف الشخصي</button>
-<button class="btn gold" style="margin-top:6px" onclick="openDeveloper()">🛠️ <span data-i18n="developer">لوحة مطور</span> - PIN 1234</button>
+
+<div id="page-projects" style="display:none">
+<div class="card"><h2>مشاريع Mchrou3i</h2><p class="small"><span id="countP">0</span> مشروع</p></div>
+<div id="projectList"></div>
 </div>
+
+<div id="page-inventions" style="display:none">
+<div class="card"><h2>اختراعات</h2><input id="invTitle" placeholder="عنوان الاختراع"><textarea id="invDesc" placeholder="وصف الاختراع"></textarea><button class="btn" onclick="addInvention()">نشر اختراع</button></div>
+<div id="invList"></div>
+</div>
+
+<div id="page-groups" style="display:none">
+<div class="card"><h2>مجموعات</h2><p class="small">14 مجموعة</p></div>
+<div id="groupsList"></div>
+</div>
+
+<div id="page-account" style="display:none">
+<div class="card" style="text-align:center">
+<div class="pavatar" id="profileAvatar" onclick="document.getElementById('avatarFile').click()">ض</div>
+<input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="changeAvatar(this)">
+<h2 id="profileName" style="margin-top:8px">—</h2>
+<p class="small" id="profileBio">—</p>
+<p style="margin-top:8px"><span class="pill" id="profileEmail"></span> <span class="pill" id="profileCity"></span></p>
+<div style="display:flex;justify-content:center;gap:20px;margin:12px 0">
+<div><b id="followersN">0</b><br><span class="small">متابعين</span></div>
+<div><b id="followingN">0</b><br><span class="small">متابعهم</span></div>
+<div><b id="myProjectsN">0</b><br><span class="small">مشاريعي</span></div>
+</div>
+<button class="btn gold" onclick="openDev()">🛠️ لوحة مطور - PIN 1234</button>
+</div>
+
+<div class="card">
+<h3>نشر تصويرة / فيديو / سطوري</h3>
+<input id="pubTitle" placeholder="عنوان">
+<textarea id="pubDesc" placeholder="وصف"></textarea>
+<input type="file" id="pubFile" accept="image/*,video/*" style="display:none" onchange="previewPub(this)">
+<div class="preview" id="pubPreview"></div>
+<button class="btn out" onclick="document.getElementById('pubFile').click()">🖼️ اختار من تيليفونك</button>
+<button class="btn" style="margin-top:6px" onclick="publishMedia()">نشر</button>
 </div>
 
 <div class="card">
-<div class="publish-box">
-<input id="pubTitle" data-i18n-ph="title" placeholder="عنوان">
-<textarea id="pubDesc" data-i18n-ph="desc" placeholder="وصف"></textarea>
-<input type="file" id="pubPhotoFile" accept="image/*" style="display:none" onchange="onPubFile(this,'photo')">
-<input type="file" id="pubVideoFile" accept="video/*" style="display:none" onchange="onPubFile(this,'video')">
-<input type="file" id="pubStoryFile" accept="image/*,video/*" style="display:none" onchange="onPubFile(this,'story')">
-<div class="preview-box" id="pubPreview"></div>
-<div class="row">
-<button style="background:#111;color:#fff" onclick="document.getElementById('pubPhotoFile').click()">📸 <span data-i18n="photo">تصويرة</span></button>
-<button style="background:#0B3D2E;color:#fff" onclick="document.getElementById('pubVideoFile').click()">🎥 <span data-i18n="video">فيديو</span></button>
-<button style="background:#C9A227;color:#fff" onclick="document.getElementById('pubStoryFile').click()">✨ <span data-i18n="story">سطوري</span></button>
+<h3>الملف الشخصي</h3>
+<input id="uFirst" placeholder="الاسم">
+<input id="uLast" placeholder="النسب">
+<textarea id="uBio" placeholder="الوصف"></textarea>
+<input id="uEmail" placeholder="البريد">
+<input id="uPhone" placeholder="رقم الهاتف">
+<input id="uCity" placeholder="المدينة">
+<button class="btn" onclick="saveProfile()">حفظ</button>
+<button class="btn out" style="margin-top:6px" onclick="doLogout()">خروج</button>
 </div>
-<button class="btn" style="margin-top:7px" onclick="publishMedia()" data-i18n="publish">نشر</button>
+<div id="myList"></div>
+</div>
+
+<div id="page-dev" style="display:none">
+<div class="card" style="background:#0B3D2E;color:#fff"><h3>🛠️ لوحة مطور</h3><p style="color:#ddd;font-size:12px" id="devStats"></p><button class="btn gold" style="margin-top:8px" onclick="go('account')">رجوع لحسابي</button></div>
+<div class="card"><h3>كل الحسابات</h3><div id="devUsers"></div></div>
+<div class="card"><h3>كل المشاريع</h3><div id="devProjects"></div></div>
+</div>
+
+</div>
+
+<div class="bottom">
+<button class="on" onclick="go('home')">⌂<span>الرئيسية</span></button>
+<button onclick="go('projects')">▦<span>مشاريع</span></button>
+<button onclick="openComposer()"><span class="plus">+</span><span>نشر</span></button>
+<button onclick="go('inventions')">💡<span>اختراعات</span></button>
+<button onclick="go('account')">●<span>حسابي</span></button>
 </div>
 </div>
 
-<div class="profile-tabs">
-<button id="tab-p-projects" class="active" onclick="setProfileTab('projects')" data-i18n="projects">مشاريع</button>
-<button id="tab-p-photos" onclick="setProfileTab('photos')" data-i18n="photos">تصاور</button>
-<button id="tab-p-videos" onclick="setProfileTab('videos')" data-i18n="videos">فيديوهات</button>
-<button id="tab-p-stories" onclick="setProfileTab('stories')" data-i18n="stories">سطوريات</button>
-</div>
-<div id="profileContent"></div>
+<!-- نشر مشروع -->
+<div class="modal" id="composerModal"><div>
+<div style="display:flex;justify-content:space-between"><h2>مشروع جديد</h2><button onclick="closeComposer()" style="border:0;background:none;font-size:20px">✕</button></div>
+<input id="pTitle" placeholder="اسم المشروع">
+<select id="pCat"></select>
+<textarea id="pDesc" placeholder="وصف المشروع"></textarea>
+<input id="pCity" placeholder="المدينة">
+<input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="previewProject(this)">
+<div class="preview" id="pPreview"></div>
+<button class="btn out" onclick="document.getElementById('pFile').click()">🖼️ اختار تصويرة</button>
+<button class="btn" style="margin-top:6px" onclick="addProject()">نشر في Mchrou3i</button>
+</div></div>
 
-<div class="card">
-<span class="label" data-i18n="firstname">الاسم</span><input id="uFirst" data-i18n-ph="firstname" placeholder="الاسم">
-<span class="label" data-i18n="lastname">النسب</span><input id="uLast" data-i18n-ph="lastname" placeholder="النسب">
-<span class="label" data-i18n="bio">الوصف</span><textarea id="uBio" data-i18n-ph="bio" placeholder="الوصف"></textarea>
-<span class="label" data-i18n="email">البريد الإلكتروني</span><input id="uEmail" data-i18n-ph="email" placeholder="البريد">
-<span class="label" data-i18n="phone">رقم الهاتف</span><input id="uPhone" data-i18n-ph="phone" placeholder="رقم الهاتف">
-<span class="label" data-i18n="city">المكان</span><input id="uCity" data-i18n-ph="city" placeholder="المكان">
-<button class="pick-btn" onclick="document.getElementById('uAvatarFile').click()">🖼️ <span data-i18n="profile_photo">تصويرة البروفيل</span></button><input type="file" id="uAvatarFile" accept="image/*" style="display:none" onchange="onUAvatarFile(this)">
-<div class="preview-box" id="uPreview"></div>
-<button class="btn" onclick="saveProfile()" data-i18n="save">حفظ</button><br><br>
-<button class="btn out" onclick="doLogout()" data-i18n="logout">خروج</button>
-</div>
-</div>
-
-<div id="sec-developer" style="display:none">
-<div class="dev-card"><h3 data-i18n="developer">🛠️ لوحة مطور Mchrou3i</h3><p class="small">PIN: 1234 • <span id="developerStats"></span></p><br><button class="btn gold" onclick="showSection('account')" data-i18n="back_account">رجوع لحسابي</button></div>
-<div class="card"><h3 data-i18n="all_users">كل الحسابات</h3><div id="developerUsers"></div></div>
-<div class="card"><h3 data-i18n="all_projects">كل المشاريع</h3><div id="developerList"></div></div>
-<div class="card"><h3 data-i18n="all_contracts">كل الاتفاقات</h3><div id="developerContracts"></div></div>
-</div>
-</div>
-
-<div class="bottom-nav">
-<button onclick="showSection('home')" data-nav="home" class="active"><span class="ic">⌂</span><span data-i18n="home">الرئيسية</span></button>
-<button onclick="showSection('reels')" data-nav="reels"><span class="ic">▶</span><span>Reels</span></button>
-<button onclick="openComposer()"><span class="plus">+</span><span data-i18n="publish">نشر</span></button>
-<button onclick="showSection('projects')" data-nav="projects"><span class="ic">▦</span><span data-i18n="projects">مشاريع</span></button>
-<button onclick="showSection('account')" data-nav="account"><span class="ic">●</span><span data-i18n="account">حسابي</span></button>
-</div>
-</div>
-
-<div class="story-viewer" id="storyViewer"><img id="storyImg" src=""><div class="story-progress" id="storyProgress"></div><div style="display:flex;justify-content:space-between;padding:0 10px;color:#fff;position:relative;z-index:2"><b id="storyUser" style="font-size:12px">Mchrou3i</b><button onclick="closeStory()" style="background:none;border:0;color:#fff;font-size:18px">✕</button></div><div class="story-content"><h2 id="storyTitle">تصنيف</h2><p id="storyDesc">وصف</p><br><span class="pill" id="storyCount">0</span></div><div class="story-nav"><button onclick="prevStory()">‹ <span data-i18n="prev">السابق</span></button><button onclick="openCategoryFromStory()" data-i18n="see_projects">شوف المشاريع</button><button onclick="nextStory()"><span data-i18n="next">التالي</span> ›</button></div></div>
-
-<div class="modal" id="composerModal"><div><div style="display:flex;justify-content:space-between"><h2 data-i18n="create_project">إنشاء مشروع في Mchrou3i</h2><button onclick="closeComposer()" style="border:0;background:none;font-size:18px">✕</button></div><hr style="margin:8px 0"><input id="pTitle" data-i18n-ph="project_name" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="2000" data-i18n-ph="desc" placeholder="وصف"></textarea><input id="pCity" data-i18n-ph="city" placeholder="المدينة"><button class="pick-btn" onclick="document.getElementById('pFile').click()">🖼️ <span data-i18n="pick_photo">اختار تصويرة من تيليفونك</span></button><input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="onProjectFile(this)"><div class="preview-box" id="pPreview"></div><button class="btn" onclick="addProject()" data-i18n="publish_in">نشر في Mchrou3i</button></div></div>
-<div class="modal" id="postModal"><div><button onclick="closePost()" style="float:left;border:0;background:none;font-size:18px">✕</button><div id="postDetail"></div><br><h3 style="font-size:13px" data-i18n="comments">التعليقات</h3><div id="commentList"></div><div style="display:flex;gap:6px"><input id="commentInput" data-i18n-ph="comment_ph" placeholder="تعليق..."><button class="btn" style="width:70px" onclick="addComment()" data-i18n="send">إرسال</button></div></div></div>
-<div class="modal" id="pinModal"><div><h2 data-i18n="developer_pin">رمز لوحة مطور - 1234</h2><input id="pinInput" type="password" placeholder="1234"><button class="btn" onclick="checkPin()" data-i18n="login">دخول</button><button class="btn out" onclick="closePin()" data-i18n="cancel">إلغاء</button></div></div>
-<div class="modal" id="followModal"><div><div style="display:flex;justify-content:space-between;align-items:center"><h2 id="followModalTitle">متابعين</h2><button onclick="closeFollowModal()" style="border:0;background:none;font-size:18px">✕</button></div><div id="followList"></div></div></div>
-<div class="modal" id="editProfileModal"><div><h2 data-i18n="edit_profile">الملف الشخصي</h2><button class="pick-btn" onclick="document.getElementById('editAvatarFile').click()">🖼️ <span data-i18n="profile_photo">تصويرة البروفيل</span></button><input type="file" id="editAvatarFile" accept="image/*" style="display:none" onchange="onEditAvatarFile(this)"><button class="btn" onclick="saveProfilePhotos()" data-i18n="save">حفظ</button><button class="btn out" onclick="closeEditProfile()" data-i18n="cancel">إلغاء</button></div></div>
+<!-- PIN -->
+<div class="modal" id="pinModal"><div>
+<h2>لوحة مطور - PIN 1234</h2>
+<input id="pinInput" type="password" placeholder="1234">
+<button class="btn" onclick="checkPin()">دخول</button>
+<button class="btn out" style="margin-top:6px" onclick="closePin()">إلغاء</button>
+</div></div>
 
 <script>
-let CUR_LANG=localStorage.getItem("mch_lang")||"ar";
-const T={
-ar:{auth_sub:"مجتمع المشاريع • مجاني",login:"دخول",register:"حساب جديد",login_to:"دخول لـ Mchrou3i",forgot:"نسيت كلمة السر؟",create_account:"إنشاء حساب في Mchrou3i",email:"البريد",password:"كلمة السر",firstname:"الاسم",lastname:"النسب",phone:"رقم الهاتف",city:"المدينة",password2:"عاود كلمة السر",lang_label:"اللغة 🌐",search:"قلب في Mchrou3i...",home:"الرئيسية",projects:"مشاريع",groups:"مجموعات",favs:"المفضلة",categories:"تصنيفات",inventions:"اختراعات",market:"سوق",contracts:"اتفاقات",account:"حسابي",welcome:"مرحبا بيك في Mchrou3i",hero_sub:"مجتمع المشاريع ديالنا.",new_project:"+ مشروع جديد",what_project:"شنو مشروعك؟",project:"مشروع",invention:"اختراع",group:"مجموعة",all_reels:"شوف كل Reels",stats:"📊 إحصائيات Mchrou3i",latest:"آخر المشاريع في Mchrou3i",photos:"تصاور",videos:"فيديوهات",stories:"سطوريات",story:"سطوري",photo:"تصويرة",video:"فيديو",title:"عنوان",desc:"وصف",publish_reel:"نشر Reel",pick_video:"اختار فيديو من تيليفونك",create_contract:"إنشاء اتفاق",edit_profile:"✏️ الملف الشخصي",developer:"لوحة مطور",back_account:"رجوع لحسابي",all_users:"كل الحسابات",all_projects:"كل المشاريع",all_contracts:"كل الاتفاقات",publish:"نشر",prev:"السابق",next:"التالي",see_projects:"شوف المشاريع",create_project:"إنشاء مشروع في Mchrou3i",publish_in:"نشر في Mchrou3i",comments:"التعليقات",comment_ph:"تعليق...",send:"إرسال",cancel:"إلغاء",developer_pin:"رمز لوحة مطور - 1234",bio:"الوصف",profile_photo:"تصويرة البروفيل",save:"حفظ",logout:"خروج",followers:"متابعين",following:"متابعهم",discover:"اكتشف",follow:"متابعة",unfollow:"إلغاء المتابعة",no_followers:"لا يوجد متابعين بعد",no_following:"ماكتابع حتى واحد بعد",no_users:"لا توجد حسابات أخرى بعد",project_name:"اسم المشروع",pick_photo:"اختار تصويرة من تيليفونك",all:"الكل",cat_all:"كل التصنيفات",no_projects:"لا توجد مشاريع بعد - 0",be_first:"كون أول واحد ينشر!",first_project:"+ نشر أول مشروع",like:"إعجاب",liked:"أعجبني",comment:"تعليق",saved:"محفوظ",save_btn:"حفظ",view:"عرض",project_label:"مشروع",likes:"إعجاب",comments_count:"تعليق",no_comments:"لا توجد تعليقات بعد",no_fav:"لا توجد مفضلة بعد",market_empty:"السوق خاوي دابا",no_inv:"لا توجد اختراعات بعد - 0",no_contract:"لا توجد اتفاقات بعد - 0",enter_group:"دخل للمجموعة",group_label:"مجموعة:",delete:"حذف",no_photos:"لا توجد تصاور بعد",no_videos:"لا توجد فيديوهات بعد",no_stories:"لا توجد سطوريات بعد"},
-fr:{auth_sub:"Communauté • Gratuit",login:"Connexion",register:"Créer un compte",login_to:"Connexion à Mchrou3i",forgot:"Mot de passe oublié ?",create_account:"Créer un compte Mchrou3i",email:"Email",password:"Mot de passe",firstname:"Prénom",lastname:"Nom",phone:"Téléphone",city:"Ville",password2:"Répéter",lang_label:"Langue 🌐",search:"Rechercher...",home:"Accueil",projects:"Projets",groups:"Groupes",favs:"Favoris",categories:"Catégories",inventions:"Inventions",market:"Marché",contracts:"Accords",account:"Mon compte",welcome:"Bienvenue sur Mchrou3i",hero_sub:"Notre communauté de projets.",new_project:"+ Nouveau projet",what_project:"Quel est ton projet ?",project:"Projet",invention:"Invention",group:"Groupe",all_reels:"Voir tous les Reels",stats:"📊 Statistiques",latest:"Derniers projets",photos:"Photos",videos:"Vidéos",stories:"Stories",story:"Story",photo:"Photo",video:"Vidéo",title:"Titre",desc:"Description",publish_reel:"Publier un Reel",pick_video:"Choisir une vidéo",create_contract:"Créer un accord",edit_profile:"✏️ Profil",developer:"Panneau Développeur",back_account:"Retour à mon compte",all_users:"Tous les comptes",all_projects:"Tous les projets",all_contracts:"Tous les accords",publish:"Publier",prev:"Précédent",next:"Suivant",see_projects:"Voir les projets",create_project:"Créer un projet",publish_in:"Publier sur Mchrou3i",comments:"Commentaires",comment_ph:"Commentaire...",send:"Envoyer",cancel:"Annuler",developer_pin:"Code Panneau Développeur - 1234",bio:"Description",profile_photo:"Photo de profil",save:"Enregistrer",logout:"Déconnexion",followers:"Abonnés",following:"Abonnements",discover:"Découvrir",follow:"Suivre",unfollow:"Ne plus suivre",no_followers:"Aucun abonné",no_following:"Aucun abonnement",no_users:"Aucun autre compte",project_name:"Nom du projet",pick_photo:"Choisir une photo",all:"Tout",cat_all:"Toutes les catégories",no_projects:"Aucun projet - 0",be_first:"Sois le premier !",first_project:"+ Premier projet",like:"J'aime",liked:"J'aime",comment:"Commenter",saved:"Enregistré",save_btn:"Enregistrer",view:"Voir",project_label:"Projet",likes:"J'aime",comments_count:"commentaires",no_comments:"Aucun commentaire",no_fav:"Aucun favori",market_empty:"Le marché est vide",no_inv:"Aucune invention - 0",no_contract:"Aucun accord - 0",enter_group:"Entrer",group_label:"Groupe :",delete:"Supprimer",no_photos:"Aucune photo",no_videos:"Aucune vidéo",no_stories:"Aucune story"},
-en:{auth_sub:"Community • Free",login:"Login",register:"Create account",login_to:"Login to Mchrou3i",forgot:"Forgot password?",create_account:"Create Mchrou3i account",email:"Email",password:"Password",firstname:"First name",lastname:"Last name",phone:"Phone",city:"City",password2:"Repeat",lang_label:"Language 🌐",search:"Search...",home:"Home",projects:"Projects",groups:"Groups",favs:"Favorites",categories:"Categories",inventions:"Inventions",market:"Market",contracts:"Agreements",account:"My account",welcome:"Welcome to Mchrou3i",hero_sub:"Our projects community.",new_project:"+ New project",what_project:"What is your project?",project:"Project",invention:"Invention",group:"Group",all_reels:"See all Reels",stats:"📊 Stats",latest:"Latest projects",photos:"Photos",videos:"Videos",stories:"Stories",story:"Story",photo:"Photo",video:"Video",title:"Title",desc:"Description",publish_reel:"Publish Reel",pick_video:"Pick video from phone",create_contract:"Create agreement",edit_profile:"✏️ Profile",developer:"Developer Panel",back_account:"Back to my account",all_users:"All accounts",all_projects:"All projects",all_contracts:"All agreements",publish:"Publish",prev:"Previous",next:"Next",see_projects:"See projects",create_project:"Create project",publish_in:"Publish on Mchrou3i",comments:"Comments",comment_ph:"Comment...",send:"Send",cancel:"Cancel",developer_pin:"Developer Panel PIN - 1234",bio:"Description",profile_photo:"Profile photo",save:"Save",logout:"Logout",followers:"Followers",following:"Following",discover:"Discover",follow:"Follow",unfollow:"Unfollow",no_followers:"No followers yet",no_following:"Not following anyone",no_users:"No other accounts yet",project_name:"Project name",pick_photo:"Pick photo from phone",all:"All",cat_all:"All categories",no_projects:"No projects yet - 0",be_first:"Be the first!",first_project:"+ Publish first project",like:"Like",liked:"Liked",comment:"Comment",saved:"Saved",save_btn:"Save",view:"View",project_label:"Project",likes:"likes",comments_count:"comments",no_comments:"No comments yet",no_fav:"No favorites yet",market_empty:"Market is empty",no_inv:"No inventions yet - 0",no_contract:"No agreements yet - 0",enter_group:"Join",group_label:"Group:",delete:"Delete",no_photos:"No photos yet",no_videos:"No videos yet",no_stories:"No stories yet"},
-de:{auth_sub:"Community • Kostenlos",login:"Anmelden",register:"Konto erstellen",login_to:"Bei Mchrou3i anmelden",forgot:"Passwort vergessen?",create_account:"Mchrou3i Konto erstellen",email:"E-Mail",password:"Passwort",firstname:"Vorname",lastname:"Nachname",phone:"Telefon",city:"Stadt",password2:"Wiederholen",lang_label:"Sprache 🌐",search:"Suchen...",home:"Start",projects:"Projekte",groups:"Gruppen",favs:"Favoriten",categories:"Kategorien",inventions:"Erfindungen",market:"Markt",contracts:"Vereinbarungen",account:"Mein Konto",welcome:"Willkommen bei Mchrou3i",hero_sub:"Unsere Projekt-Community.",new_project:"+ Neues Projekt",what_project:"Was ist dein Projekt?",project:"Projekt",invention:"Erfindung",group:"Gruppe",all_reels:"Alle Reels",stats:"📊 Statistiken",latest:"Neueste Projekte",photos:"Fotos",videos:"Videos",stories:"Stories",story:"Story",photo:"Foto",video:"Video",title:"Titel",desc:"Beschreibung",publish_reel:"Reel veröffentlichen",pick_video:"Video vom Handy wählen",create_contract:"Vereinbarung erstellen",edit_profile:"✏️ Profil",developer:"Entwickler-Bereich",back_account:"Zurück zu meinem Konto",all_users:"Alle Konten",all_projects:"Alle Projekte",all_contracts:"Alle Vereinbarungen",publish:"Veröffentlichen",prev:"Zurück",next:"Weiter",see_projects:"Projekte ansehen",create_project:"Projekt erstellen",publish_in:"Auf Mchrou3i veröffentlichen",comments:"Kommentare",comment_ph:"Kommentar...",send:"Senden",cancel:"Abbrechen",developer_pin:"Entwickler-PIN - 1234",bio:"Beschreibung",profile_photo:"Profilfoto",save:"Speichern",logout:"Abmelden",followers:"Follower",following:"Gefolgt",discover:"Entdecken",follow:"Folgen",unfollow:"Entfolgen",no_followers:"Noch keine Follower",no_following:"Niemandem gefolgt",no_users:"Keine anderen Konten",project_name:"Projektname",pick_photo:"Foto vom Handy wählen",all:"Alle",cat_all:"Alle Kategorien",no_projects:"Noch keine Projekte - 0",be_first:"Sei der Erste!",first_project:"+ Erstes Projekt",like:"Gefällt mir",liked:"Gefällt mir",comment:"Kommentieren",saved:"Gespeichert",save_btn:"Speichern",view:"Ansehen",project_label:"Projekt",likes:"Gefällt mir",comments_count:"Kommentare",no_comments:"Noch keine Kommentare",no_fav:"Keine Favoriten",market_empty:"Markt ist leer",no_inv:"Keine Erfindungen - 0",no_contract:"Keine Vereinbarungen - 0",enter_group:"Beitreten",group_label:"Gruppe:",delete:"Löschen",no_photos:"Noch keine Fotos",no_videos:"Noch keine Videos",no_stories:"Noch keine Stories"},
-es:{auth_sub:"Comunidad • Gratis",login:"Iniciar sesión",register:"Crear cuenta",login_to:"Entrar a Mchrou3i",forgot:"¿Olvidaste la contraseña?",create_account:"Crear cuenta Mchrou3i",email:"Correo",password:"Contraseña",firstname:"Nombre",lastname:"Apellido",phone:"Teléfono",city:"Ciudad",password2:"Repetir",lang_label:"Idioma 🌐",search:"Buscar...",home:"Inicio",projects:"Proyectos",groups:"Grupos",favs:"Favoritos",categories:"Categorías",inventions:"Inventos",market:"Mercado",contracts:"Acuerdos",account:"Mi cuenta",welcome:"Bienvenido a Mchrou3i",hero_sub:"Nuestra comunidad de proyectos.",new_project:"+ Nuevo proyecto",what_project:"¿Cuál es tu proyecto?",project:"Proyecto",invention:"Invento",group:"Grupo",all_reels:"Ver todos los Reels",stats:"📊 Estadísticas",latest:"Últimos proyectos",photos:"Fotos",videos:"Vídeos",stories:"Historias",story:"Historia",photo:"Foto",video:"Vídeo",title:"Título",desc:"Descripción",publish_reel:"Publicar Reel",pick_video:"Elegir vídeo del móvil",create_contract:"Crear acuerdo",edit_profile:"✏️ Perfil",developer:"Panel de Desarrollador",back_account:"Volver a mi cuenta",all_users:"Todas las cuentas",all_projects:"Todos los proyectos",all_contracts:"Todos los acuerdos",publish:"Publicar",prev:"Anterior",next:"Siguiente",see_projects:"Ver proyectos",create_project:"Crear proyecto",publish_in:"Publicar en Mchrou3i",comments:"Comentarios",comment_ph:"Comentario...",send:"Enviar",cancel:"Cancelar",developer_pin:"PIN Panel Desarrollador - 1234",bio:"Descripción",profile_photo:"Foto de perfil",save:"Guardar",logout:"Cerrar sesión",followers:"Seguidores",following:"Siguiendo",discover:"Descubrir",follow:"Seguir",unfollow:"Dejar de seguir",no_followers:"Sin seguidores",no_following:"No sigues a nadie",no_users:"Sin otras cuentas",project_name:"Nombre del proyecto",pick_photo:"Elegir foto del móvil",all:"Todo",cat_all:"Todas las categorías",no_projects:"Sin proyectos - 0",be_first:"¡Sé el primero!",first_project:"+ Publicar primer proyecto",like:"Me gusta",liked:"Me gusta",comment:"Comentar",saved:"Guardado",save_btn:"Guardar",view:"Ver",project_label:"Proyecto",likes:"Me gusta",comments_count:"comentarios",no_comments:"Sin comentarios",no_fav:"Sin favoritos",market_empty:"El mercado está vacío",no_inv:"Sin inventos - 0",no_contract:"Sin acuerdos - 0",enter_group:"Entrar",group_label:"Grupo:",delete:"Eliminar",no_photos:"Sin fotos todavía",no_videos:"Sin vídeos todavía",no_stories:"Sin historias todavía"}
+// ===== بيانات =====
+var CATS = ["مبرمجون","فلاحة","تكنولوجيا واختراعات","حرفيون","نساء","أكل ومقاهي","تجارة","تعليم","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"];
+var CAT_IMG = {
+"مبرمجون":"https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&q=80",
+"فلاحة":"https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=400&q=80",
+"تكنولوجيا واختراعات":"https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&q=80",
+"حرفيون":"https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=400&q=80",
+"نساء":"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80",
+"أكل ومقاهي":"https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400&q=80",
+"تجارة":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80",
+"تعليم":"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&q=80",
+"صحة وجمال":"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80",
+"عقار":"https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80",
+"بيئة":"https://images.unsplash.com/photo-1470058869958-2a77ade41c02?w=400&q=80",
+"رياضة":"https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&q=80",
+"سياحة":"https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80",
+"خدمات":"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&q=80"
 };
-const CAT_T={ar:["مبرمجون","فلاحة","تكنولوجيا واختراعات","حرفيون","نساء","أكل ومقاهي","تجارة","تعليم","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"],fr:["Programmeurs","Agriculture","Technologie et inventions","Artisans","Femmes","Nourriture et cafés","Commerce","Éducation","Santé et beauté","Immobilier","Environnement","Sport","Tourisme","Services"],en:["Programmers","Farming","Tech & Inventions","Craftsmen","Women","Food & Cafes","Trade","Education","Health & Beauty","Real Estate","Environment","Sport","Tourism","Services"],de:["Programmierer","Landwirtschaft","Technologie & Erfindungen","Handwerker","Frauen","Essen & Cafés","Handel","Bildung","Gesundheit & Schönheit","Immobilien","Umwelt","Sport","Tourismus","Dienstleistungen"],es:["Programadores","Agricultura","Tecnología e inventos","Artesanos","Mujeres","Comida y cafés","Comercio","Educación","Salud y belleza","Inmobiliaria","Medio ambiente","Deporte","Turismo","Servicios"]};
-function tr(k){return (T[CUR_LANG]&&T[CUR_LANG][k])||T.ar[k]||k;}
-function catName(idx){return CAT_T[CUR_LANG][idx]||CAT_T.ar[idx];}
-function cleanEmail(e){return String(e||"").trim().toLowerCase();}
-function cleanPass(p){return String(p||"").trim();}
-let currentUser=null;try{currentUser=JSON.parse(localStorage.getItem("mch_session")||"null");}catch(e){currentUser=null;}
-let projects=JSON.parse(localStorage.getItem("mch_projects")||"[]");let inventions=JSON.parse(localStorage.getItem("mch_inventions")||"[]");let contracts=JSON.parse(localStorage.getItem("mch_contracts")||"[]");let reels=JSON.parse(localStorage.getItem("mch_reels")||"[]");let favs=JSON.parse(localStorage.getItem("mch_favs")||"[]");let likes=JSON.parse(localStorage.getItem("mch_likes")||"[]");let comments=JSON.parse(localStorage.getItem("mch_comments")||"{}");
-let myMedia=JSON.parse(localStorage.getItem("mch_my_media")||"[]");
-let follows=JSON.parse(localStorage.getItem("mch_follows")||"[]");
-let profileTab="projects";
-let clicks=0,currentPost=null,storyIndex=0,storyTimer=null,curFilter="";
-let selectedPubMedia="", selectedPubType="photo", selectedProjectMedia="", selectedReelVideo="";
-function readFile(file,cb){let r=new FileReader();r.onload=e=>cb(e.target.result);r.readAsDataURL(file);}
-function onPubFile(input,type){let f=input.files[0];if(!f)return;selectedPubType=type;readFile(f,data=>{selectedPubMedia=data;let box=document.getElementById("pubPreview");box.style.display="block";box.innerHTML=type==="video"?'<video controls src="'+data+'"></video>':'<img src="'+data+'">';});}
-function onProjectFile(input){let f=input.files[0];if(!f)return;readFile(f,data=>{selectedProjectMedia=data;let box=document.getElementById("pPreview");box.style.display="block";box.innerHTML=f.type.startsWith("video")?'<video controls src="'+data+'"></video>':'<img src="'+data+'">';});}
-function onReelFile(input){let f=input.files[0];if(!f)return;readFile(f,data=>{selectedReelVideo=data;let box=document.getElementById("reelPreview");box.style.display="block";box.innerHTML='<video controls src="'+data+'"></video>';});}
-function onAvatarFile(input){let f=input.files[0];if(!f)return;readFile(f,data=>{currentUser.avatar=data;localStorage.setItem("mch_session",JSON.stringify(currentUser));syncUserUI();renderProfile();});}
-function onUAvatarFile(input){let f=input.files[0];if(!f)return;readFile(f,data=>{currentUser.avatar=data;localStorage.setItem("mch_session",JSON.stringify(currentUser));syncUserUI();renderProfile();let box=document.getElementById("uPreview");box.style.display="block";box.innerHTML='<img src="'+data+'">';});}
-function onEditAvatarFile(input){let f=input.files[0];if(!f)return;readFile(f,data=>{currentUser.avatar=data;localStorage.setItem("mch_session",JSON.stringify(currentUser));syncUserUI();renderProfile();});}
-const CATS=CAT_T.ar;
-const CAT_IMGS={"مبرمجون":"https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&q=80","فلاحة":"https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=400&q=80","تكنولوجيا واختراعات":"https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=400&q=80","حرفيون":"https://images.unsplash.com/photo-1452860606245-08befc0ff44b?w=400&q=80","نساء":"https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=400&q=80","أكل ومقاهي":"https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=400&q=80","تجارة":"https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=400&q=80","تعليم":"https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=400&q=80","صحة وجمال":"https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=400&q=80","عقار":"https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=400&q=80","بيئة":"https://images.unsplash.com/photo-1470058869958-2a77ade41c02?w=400&q=80","رياضة":"https://images.unsplash.com/photo-1461896836934-ffe607ba8211?w=400&q=80","سياحة":"https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&q=80","خدمات":"https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=400&q=80"};
-const CAT_DESC_AR=["تطبيقات ومواقع","منتجات طبيعية","أفكار جديدة","صناعة تقليدية","مشاريع نساء","مطاعم ومقاهي","بيع وشراء","دروس","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"];
-const REEL_VIDEOS=["https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"];
-const DEFAULT_REELS=[{title:"مشروع فلاحي",desc:"من القرية",user:"أمين",video:REEL_VIDEOS[0],img:CAT_IMGS["فلاحة"]},{title:"تطبيق جديد",desc:"تكنولوجيا",user:"سارة",video:REEL_VIDEOS[1],img:CAT_IMGS["مبرمجون"]},{title:"حرفة تقليدية",desc:"صناعة يدوية",user:"يوسف",video:REEL_VIDEOS[2],img:CAT_IMGS["حرفيون"]},{title:"مقهى جديد",desc:"أكل",user:"مريم",video:REEL_VIDEOS[3],img:CAT_IMGS["أكل ومقاهي"]}];
-function applyLang(){
-  document.documentElement.lang=CUR_LANG;
-  document.documentElement.dir=(CUR_LANG==="ar")?"rtl":"ltr";
-  document.querySelectorAll("[data-i18n]").forEach(el=>{let k=el.getAttribute("data-i18n"); if(T[CUR_LANG]&&T[CUR_LANG][k]) el.textContent=T[CUR_LANG][k];});
-  document.querySelectorAll("[data-i18n-ph]").forEach(el=>{let k=el.getAttribute("data-i18n-ph"); if(T[CUR_LANG]&&T[CUR_LANG][k]) el.placeholder=T[CUR_LANG][k];});
-  document.querySelectorAll(".lang-select button").forEach(b=>b.classList.remove("active"));
-  let el=document.getElementById("l-"+CUR_LANG); if(el) el.classList.add("active");
-  renderCats(); renderFeed(); renderInventions(); renderContracts(); renderReels(); renderProfile(); renderFollowCounts();
-}
-function setLang(l){ CUR_LANG=l; localStorage.setItem("mch_lang",l); applyLang(); }
-function showError(msg){let e=document.getElementById("authError");e.style.display="block";e.textContent=msg;document.getElementById("authSuccess").style.display="none";setTimeout(()=>e.style.display="none",5000);}
-function showSuccess(msg){let e=document.getElementById("authSuccess");e.style.display="block";e.textContent=msg;document.getElementById("authError").style.display="none";}
-function switchAuth(t){document.getElementById("tabLogin").classList.toggle("active",t==="login");document.getElementById("tabReg").classList.toggle("active",t==="register");document.getElementById("loginForm").style.display=t==="login"?"block":"none";document.getElementById("regForm").style.display=t==="register"?"block":"none";}
-function getUsers(){try{let u=JSON.parse(localStorage.getItem("mch_users")||"[]");return Array.isArray(u)?u:[];}catch(e){return [];}}
-function saveUsers(u){localStorage.setItem("mch_users",JSON.stringify(u));localStorage.setItem("mch_users_backup",JSON.stringify(u));}
-function updateDebug(){let el=document.getElementById("debugInfo");if(el){let n=getUsers().length;el.textContent=n===0?"ماكاين حتى حساب مسجل دابا - دير حساب جديد أولا":"كاين "+n+" حساب مسجل - دخل بالبريد ديالك";}}
-document.getElementById("regFirst")?.addEventListener("input",syncFullName);document.getElementById("regLast")?.addEventListener("input",syncFullName);
-function syncFullName(){let f=document.getElementById("regFirst").value.trim();let l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();}
+var LANGS = {
+ar:{},
+fr:{home:"Accueil"},
+en:{home:"Home"},
+de:{home:"Start"},
+es:{home:"Inicio"}
+};
+var currentUser = null;
+try{ currentUser = JSON.parse(localStorage.getItem("mch_session")||"null"); }catch(e){ currentUser=null; }
+var projects = []; try{ projects = JSON.parse(localStorage.getItem("mch_projects")||"[]"); }catch(e){ projects=[]; }
+var inventions = []; try{ inventions = JSON.parse(localStorage.getItem("mch_inventions")||"[]"); }catch(e){ inventions=[]; }
+var myMedia = []; try{ myMedia = JSON.parse(localStorage.getItem("mch_my_media")||"[]"); }catch(e){ myMedia=[]; }
+var likes = []; try{ likes = JSON.parse(localStorage.getItem("mch_likes")||"[]"); }catch(e){ likes=[]; }
+var follows = []; try{ follows = JSON.parse(localStorage.getItem("mch_follows")||"[]"); }catch(e){ follows=[]; }
+var selProjectImg = "";
+var selPubMedia = "";
+var selPubType = "photo";
+var logoClicks = 0;
+var curLang = localStorage.getItem("mch_lang")||"ar";
 
-// ===== FIX دخول =====
-function doRegister(){
-  let first=document.getElementById("regFirst").value.trim();
-  let last=document.getElementById("regLast").value.trim();
-  let n=(first+" "+last).trim()||document.getElementById("regName").value.trim();
-  let e=cleanEmail(document.getElementById("regEmail").value);
-  let phone=document.getElementById("regPhone").value.trim();
-  let c=document.getElementById("regCity").value.trim();
-  let p=cleanPass(document.getElementById("regPass").value);
-  let p2=cleanPass(document.getElementById("regPass2").value);
-  if(!n){showError("❌ كتب الاسم والنسب");return;}
-  if(!e||!e.includes("@")){showError("❌ البريد خاصو يكون فيه @ - مثال: ferda@gmail.com");return;}
-  if(p.length<6){showError("❌ كلمة السر خاصها 6 حروف على الأقل");return;}
-  if(p!==p2){showError("❌ كلمة السر ماشي بحال بحال - عاود كتبها");return;}
-  let users=getUsers();
-  if(users.find(u=>cleanEmail(u.email)===e)){showError("⚠️ هاد البريد مسجل من قبل - دخل بيه نيشان");switchAuth('login');document.getElementById("loginEmail").value=e;return;}
-  let newUser={first,last,name:n,email:e,phone,city:c,pass:p,bio:"",avatar:"",created:Date.now()};
-  users.push(newUser); saveUsers(users);
-  currentUser={first,last,name:n,email:e,phone,city:c,bio:"",avatar:""};
-  try{localStorage.setItem("mch_session",JSON.stringify(currentUser));}catch(err){showError("المتصفح مانع التخزين - فعل Cookies");return;}
-  showSuccess("✅ تم إنشاء حسابك - مرحبا بيك "+n);
-  setTimeout(()=>{enterApp();},500);
+function esc(s){ return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function getUsers(){ try{ var u = JSON.parse(localStorage.getItem("mch_users")||"[]"); return Array.isArray(u)?u:[]; }catch(e){ return []; } }
+function saveUsers(u){ localStorage.setItem("mch_users", JSON.stringify(u)); }
+function showErr(t){ var e=document.getElementById("msgErr"); e.style.display="block"; e.textContent=t; document.getElementById("msgOk").style.display="none"; }
+function showOk(t){ var e=document.getElementById("msgOk"); e.style.display="block"; e.textContent=t; document.getElementById("msgErr").style.display="none"; }
+function cleanEmail(e){ return String(e||"").trim().toLowerCase(); }
+
+// ===== الدخول - خدام 100% =====
+function switchAuth(t){
+  document.getElementById("tabL").className = t==="login" ? "on" : "";
+  document.getElementById("tabR").className = t==="register" ? "on" : "";
+  document.getElementById("loginBox").style.display = t==="login" ? "block" : "none";
+  document.getElementById("regBox").style.display = t==="register" ? "block" : "none";
 }
 function doLogin(){
-  let btn=document.getElementById("loginBtn"); if(btn){btn.textContent="... كندخل"; btn.disabled=true; setTimeout(()=>{btn.textContent=tr("login_to"); btn.disabled=false;},1500);}
-  let e=cleanEmail(document.getElementById("loginEmail").value);
-  let p=cleanPass(document.getElementById("loginPass").value);
-  if(!e||!p){showError("❌ كتب البريد وكلمة السر بجوج");updateDebug();return;}
-  let users=getUsers();
-  if(users.length===0){showError("❌ ماكاين حتى حساب - دير حساب جديد أولا");switchAuth('register');updateDebug();return;}
-  let u=users.find(x=>cleanEmail(x.email)===e);
-  if(!u){showError("❌ هاد البريد مامسجلش: "+e+" - دير حساب جديد بهاد البريد");switchAuth('register');document.getElementById("regEmail").value=e;updateDebug();return;}
-  if(cleanPass(u.pass)!==p){showError("❌ كلمة السر غالطة لهاد البريد - برك على نسيت كلمة السر باش تشوفها");return;}
-  currentUser={first:u.first||"",last:u.last||"",name:u.name,email:u.email,phone:u.phone||"",city:u.city||"",bio:u.bio||"",avatar:u.avatar||""};
-  localStorage.setItem("mch_session",JSON.stringify(currentUser));
-  showSuccess("✅ مرحبا بيك "+u.name+" - كندخلك...");
-  setTimeout(()=>{enterApp();},400);
+  var email = cleanEmail(document.getElementById("loginEmail").value);
+  var pass = String(document.getElementById("loginPass").value||"").trim();
+  if(!email || !pass){ showErr("كتب البريد وكلمة السر بجوج"); return; }
+  if(email.indexOf("@")<0){ showErr("البريد خاصو يكون فيه @"); return; }
+  var users = getUsers();
+  var found = null;
+  for(var i=0;i<users.length;i++){ if(cleanEmail(users[i].email)===email){ found=users[i]; break; } }
+  if(!found){
+    // بريد جديد = حساب جديد نيشان
+    var nm = email.split("@")[0].replace(/[^a-zA-Z0-9]/g," ") || "عضو جديد";
+    var nu = {first:nm,last:"",name:nm,email:email,phone:"",city:"",pass:pass,bio:"",avatar:""};
+    users.push(nu); saveUsers(users);
+    currentUser = {first:nm,last:"",name:nm,email:email,phone:"",city:"",bio:"",avatar:""};
+    localStorage.setItem("mch_session", JSON.stringify(currentUser));
+    showOk("صايبنا ليك حساب جديد ودخلناك - مرحبا بيك");
+    setTimeout(enterApp, 300);
+    return;
+  }
+  if(String(found.pass||"").trim() !== pass){
+    showErr("كلمة السر غالطة - الصحيحة هي: " + found.pass);
+    document.getElementById("loginPass").value = found.pass;
+    return;
+  }
+  currentUser = {first:found.first||"",last:found.last||"",name:found.name,email:found.email,phone:found.phone||"",city:found.city||"",bio:found.bio||"",avatar:found.avatar||""};
+  localStorage.setItem("mch_session", JSON.stringify(currentUser));
+  showOk("مرحبا بيك " + found.name);
+  setTimeout(enterApp, 300);
+}
+function doRegister(){
+  var first = document.getElementById("regFirst").value.trim();
+  var last = document.getElementById("regLast").value.trim();
+  var name = (first+" "+last).trim();
+  var email = cleanEmail(document.getElementById("regEmail").value);
+  var phone = document.getElementById("regPhone").value.trim();
+  var city = document.getElementById("regCity").value.trim();
+  var p1 = String(document.getElementById("regPass").value||"").trim();
+  var p2 = String(document.getElementById("regPass2").value||"").trim();
+  if(!name){ showErr("كتب الاسم والنسب"); return; }
+  if(!email || email.indexOf("@")<0){ showErr("البريد خاصو يكون فيه @"); return; }
+  if(p1.length<4){ showErr("كلمة السر 4 حروف على الأقل"); return; }
+  if(p1!==p2){ showErr("كلمة السر ماشي بحال بحال"); return; }
+  var users = getUsers();
+  for(var i=0;i<users.length;i++){ if(cleanEmail(users[i].email)===email){ showErr("هاد البريد مسجل - غادي ندخلك بيه"); switchAuth("login"); document.getElementById("loginEmail").value=email; document.getElementById("loginPass").value=p1; setTimeout(doLogin, 400); return; } }
+  var nu = {first:first,last:last,name:name,email:email,phone:phone,city:city,pass:p1,bio:"",avatar:""};
+  users.push(nu); saveUsers(users);
+  currentUser = {first:first,last:last,name:name,email:email,phone:phone,city:city,bio:"",avatar:""};
+  localStorage.setItem("mch_session", JSON.stringify(currentUser));
+  showOk("تم إنشاء حسابك - مرحبا بيك " + name);
+  setTimeout(enterApp, 300);
 }
 function quickLogin(){
-  currentUser={first:"ضيف",last:"Mchrou3i",name:"ضيف Mchrou3i",email:"guest@mchrou3i.com",phone:"",city:"Kenitra",bio:"حساب تجريبي",avatar:""};
-  localStorage.setItem("mch_session",JSON.stringify(currentUser));
+  currentUser = {first:"ضيف",last:"",name:"ضيف Mchrou3i",email:"guest@mchrou3i.com",phone:"",city:"Kenitra",bio:"حساب تجريبي",avatar:""};
+  localStorage.setItem("mch_session", JSON.stringify(currentUser));
   enterApp();
 }
 function forgotPass(){
-  let e=cleanEmail(document.getElementById("loginEmail").value);
-  if(!e){showError("كتب البريد أولا فالخانة الفوق");return;}
-  let u=getUsers().find(x=>cleanEmail(x.email)===e);
-  if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");return;}
-  showSuccess("🔑 كلمة السر ديالك هي: "+u.pass+" - كتبها ودخل");
-  document.getElementById("loginPass").value=u.pass;
+  var email = cleanEmail(document.getElementById("loginEmail").value);
+  if(!email){ showErr("كتب البريد أولا"); return; }
+  var users = getUsers(); var f=null;
+  for(var i=0;i<users.length;i++){ if(cleanEmail(users[i].email)===email){ f=users[i]; break; } }
+  if(!f){ showOk("هاد البريد جديد - كتب كلمة سر وبرك دخول، غادي نصايبو ليك حساب"); return; }
+  showOk("كلمة السر ديالك هي: " + f.pass);
+  document.getElementById("loginPass").value = f.pass;
 }
-function doLogout(){localStorage.removeItem("mch_session");currentUser=null;document.getElementById("appScreen").style.display="none";document.getElementById("authScreen").style.display="flex";updateDebug();}
-function enterApp(){document.getElementById("authScreen").style.display="none";document.getElementById("appScreen").style.display="block";document.getElementById("heroName").textContent=currentUser?currentUser.name:"صديقي";syncUserUI();applyLang();loadData();}
-function syncUserUI(){if(!currentUser)return;document.getElementById("topAv").textContent=currentUser.name[0];document.getElementById("topAvBtn").textContent=currentUser.name[0];if(currentUser.avatar){document.getElementById("topAvBtn").innerHTML='<img src="'+currentUser.avatar+'">';}}
-function showSection(id){["home","reels","groups","market","projects","inventions","categories","contracts","favs","support","account","developer"].forEach(s=>{let e=document.getElementById("sec-"+s);if(e)e.style.display=s===id?"block":"none";});document.querySelectorAll(".bottom-nav button").forEach(b=>b.classList.toggle("active",b.getAttribute("data-nav")===id));window.scrollTo(0,0);if(id==="account")renderProfile();if(id==="developer")loadDeveloper();if(id==="reels")renderReels();if(id==="groups")renderGroups();if(id==="market")renderMarket();}
-function setFilter(c,btn){curFilter=c;document.querySelectorAll(".filter-row button").forEach(b=>b.classList.remove("active"));if(btn)btn.classList.add("active");let f=document.getElementById("filterCat");if(f)f.value=c;renderFeed();}
-function openComposer(){document.getElementById("composerModal").classList.add("show");}
-function closeComposer(){document.getElementById("composerModal").classList.remove("show");}
-function getAllUsersForFollow(){ let users=getUsers(); let fromProjects=projects.filter(p=>p.owner_email&&p.owner_email!==currentUser.email).map(p=>({name:p.owner_name||"مستخدم",email:p.owner_email,city:p.city||"",avatar:""})); let merged=[...users.filter(u=>u.email!==currentUser.email)]; fromProjects.forEach(fp=>{ if(!merged.find(m=>m.email===fp.email)) merged.push(fp); }); return merged; }
-function renderFollowCounts(){
-  if(!currentUser) return;
-  let all=getAllUsersForFollow();
-  let myFollowing=follows.filter(e=>e!==currentUser.email);
-  document.getElementById("followingCount").textContent=myFollowing.length;
-  let myFollowers=JSON.parse(localStorage.getItem("mch_followers_"+currentUser.email)||"[]");
-  document.getElementById("followersCount").textContent=myFollowers.length;
-  document.getElementById("discoverCount").textContent=all.length;
+function doLogout(){
+  localStorage.removeItem("mch_session");
+  currentUser = null;
+  document.getElementById("appScreen").style.display = "none";
+  document.getElementById("authScreen").style.display = "flex";
 }
-function toggleFollow(email,btn){
-  if(!currentUser) return;
-  if(email===currentUser.email) return;
-  let idx=follows.indexOf(email);
-  if(idx>=0){ follows.splice(idx,1); }
-  else { follows.push(email); let key="mch_followers_"+email; let arr=JSON.parse(localStorage.getItem(key)||"[]"); if(!arr.includes(currentUser.email)) arr.push(currentUser.email); localStorage.setItem(key,JSON.stringify(arr)); }
-  localStorage.setItem("mch_follows",JSON.stringify(follows));
-  renderFollowCounts(); renderFeed(); openFollowList(currentFollowTab);
+function enterApp(){
+  document.getElementById("authScreen").style.display = "none";
+  document.getElementById("appScreen").style.display = "block";
+  document.getElementById("heroName").textContent = currentUser ? currentUser.name : "صديقي";
+  document.getElementById("compAvatar").textContent = currentUser ? (currentUser.name||"م")[0] : "ض";
+  document.getElementById("topAvatar").textContent = currentUser ? (currentUser.name||"م")[0] : "●";
+  if(currentUser && currentUser.avatar){ document.getElementById("topAvatar").innerHTML = '<img src="'+currentUser.avatar+'">'; }
+  renderAll();
+  go("home");
 }
-let currentFollowTab="followers";
-function openFollowList(tab){
-  currentFollowTab=tab;
-  let title = tab==="followers"?tr("followers") : tab==="following"?tr("following") : tr("discover");
-  document.getElementById("followModalTitle").textContent=title;
-  let listEl=document.getElementById("followList");
-  let html="";
-  if(tab==="followers"){
-    let arr=JSON.parse(localStorage.getItem("mch_followers_"+currentUser.email)||"[]");
-    let users=getAllUsersForFollow().filter(u=>arr.includes(u.email));
-    if(!users.length) html="<p class='small'>"+tr("no_followers")+"</p>";
-    else html=users.map(u=>userRow(u)).join("");
-  } else if(tab==="following"){
-    let users=getAllUsersForFollow().filter(u=>follows.includes(u.email));
-    if(!users.length) html="<p class='small'>"+tr("no_following")+"</p>";
-    else html=users.map(u=>userRow(u)).join("");
-  } else {
-    let users=getAllUsersForFollow();
-    if(!users.length) html="<p class='small'>"+tr("no_users")+"</p>";
-    else html=users.map(u=>userRow(u)).join("");
+
+// ===== التنقل =====
+function go(page){
+  var pages = ["home","projects","inventions","groups","account","dev"];
+  for(var i=0;i<pages.length;i++){
+    var el = document.getElementById("page-"+pages[i]);
+    if(el) el.style.display = (pages[i]===page ? "block" : "none");
   }
-  listEl.innerHTML=html;
-  document.getElementById("followModal").classList.add("show");
+  var btns = document.querySelectorAll(".bottom button");
+  for(var j=0;j<btns.length;j++){ btns[j].className = ""; }
+  if(page==="account") renderProfile();
+  if(page==="dev") renderDev();
+  window.scrollTo(0,0);
 }
-function userRow(u){
-  let isFollowing=follows.includes(u.email);
-  let av=u.avatar?'<img src="'+u.avatar+'">':escapeHtml((u.name||"م")[0]);
-  return '<div class="user-row"><div class="avatar">'+av+'</div><div style="flex:1"><b style="font-size:12px">'+escapeHtml(u.name)+'</b><span style="font-size:10px;color:#65676B;display:block">'+escapeHtml(u.city||u.email)+'</span></div><button class="btn small '+(isFollowing?"out":"")+'" onclick="toggleFollow(\''+u.email+'\',this)">'+(isFollowing?tr("unfollow"):tr("follow"))+'</button></div>';
+function openComposer(){ document.getElementById("composerModal").className = "modal open"; }
+function closeComposer(){ document.getElementById("composerModal").className = "modal"; }
+function setLang(l){
+  curLang = l; localStorage.setItem("mch_lang", l);
+  document.documentElement.lang = l;
+  document.documentElement.dir = (l==="ar" ? "rtl" : "ltr");
+  var ids = ["lg-ar","lg-fr","lg-en","lg-de","lg-es"];
+  for(var i=0;i<ids.length;i++){ document.getElementById(ids[i]).className = ""; }
+  document.getElementById("lg-"+l).className = "on";
 }
-function closeFollowModal(){document.getElementById("followModal").classList.remove("show");}
-function openDeveloper(){ document.getElementById("pinModal").classList.add("show"); document.getElementById("pinInput").focus(); }
-function checkPin(){ if(document.getElementById("pinInput").value==="1234"){ document.getElementById("pinModal").classList.remove("show"); document.getElementById("pinInput").value=""; showSection("developer"); } else alert("رمز خاطئ - جرب 1234"); }
-function closePin(){ document.getElementById("pinModal").classList.remove("show"); }
-document.getElementById("logoBtn").addEventListener("click",()=>{clicks++; if(clicks>=5){clicks=0; openDeveloper();} setTimeout(()=>clicks=0,2000);});
-function renderCats(){let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");if(sel){sel.innerHTML="";CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);sel.appendChild(o);});}if(f){f.innerHTML="";let o0=document.createElement("option");o0.value="";o0.textContent=tr("cat_all");f.appendChild(o0);CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);f.appendChild(o);});}let fr=document.getElementById("filterRow");if(fr){fr.innerHTML='<button class="active" onclick="setFilter(\'\',this)">'+tr("all")+'</button>'+CATS.slice(0,7).map((c,i)=>'<button onclick="setFilter(\''+c+'\',this)">'+catName(i)+'</button>').join("");}let g=document.getElementById("catGrid");if(g){g.innerHTML="";CATS.forEach((c,i)=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<img src='"+CAT_IMGS[c]+"' style='width:100%;height:80px;object-fit:cover;border-radius:8px;margin-bottom:5px'><b style='font-size:12px'>"+catName(i)+"</b><p class='small'>"+n+" "+tr("projects")+"</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showSection("projects");renderFeed();};g.appendChild(d);});}let st=document.getElementById("stories");if(st){st.innerHTML=CATS.map((c,i)=>{let n=projects.filter(p=>p.category===c).length;return "<div class='story' onclick='openStory("+i+")'><img src='"+CAT_IMGS[c]+"'><div class='dot'>"+catName(i)[0]+"</div><div class='bg'><span>"+catName(i)+"</span><span>"+n+" "+tr("projects")+"</span></div></div>";}).join("");}}
-function openStory(i){storyIndex=i;renderStory();document.getElementById("storyViewer").classList.add("show");startStoryTimer();}
-function renderStory(){let c=CATS[storyIndex];let n=projects.filter(p=>p.category===c).length;document.getElementById("storyImg").src=CAT_IMGS[c];document.getElementById("storyProgress").innerHTML=CATS.map((_,idx)=>"<div><i style='width:"+(idx<storyIndex?100:idx===storyIndex?50:0)+"%'></i></div>").join("");document.getElementById("storyTitle").textContent=catName(storyIndex);document.getElementById("storyDesc").textContent=CAT_DESC_AR[storyIndex]||"";document.getElementById("storyCount").textContent=n+" "+tr("projects");document.getElementById("storyUser").textContent="Mchrou3i • "+catName(storyIndex);}
-function startStoryTimer(){clearTimeout(storyTimer);storyTimer=setTimeout(()=>{if(storyIndex<CATS.length-1){storyIndex++;renderStory();startStoryTimer();}else closeStory();},4000);}
-function nextStory(){if(storyIndex<CATS.length-1){storyIndex++;renderStory();startStoryTimer();}else closeStory();}
-function prevStory(){if(storyIndex>0){storyIndex--;renderStory();startStoryTimer();}}
-function closeStory(){clearTimeout(storyTimer);document.getElementById("storyViewer").classList.remove("show");}
-function openCategoryFromStory(){let c=CATS[storyIndex];closeStory();document.getElementById("filterCat").value=c;showSection("projects");renderFeed();}
-async function loadData(){document.getElementById("cProjects").textContent=projects.length;document.getElementById("cInv").textContent=inventions.length;document.getElementById("cContracts").textContent=contracts.length;renderFeed();renderInventions();renderContracts();renderCats();renderReels();renderGroups();renderMarket();renderProfile();renderFollowCounts();}
-function escapeHtml(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
-function catLabel(cat){let i=CATS.indexOf(cat);return i>=0?catName(i):cat;}
-function postCard(p){let liked=likes.includes(p.id);let cmt=(comments[p.id]||[]).length;let img=p.image||CAT_IMGS[p.category]||CAT_IMGS["خدمات"];let isVideo=(p.image||"").startsWith("data:[STRIPPED] isFollowing=follows.includes(p.owner_email);let showFollow = currentUser && p.owner_email && p.owner_email!==currentUser.email;
-return '<div class="card"><div class="post-head"><div class="avatar">'+escapeHtml((p.owner_name||"م")[0])+'</div><div><b>'+escapeHtml(p.owner_name||"مستخدم")+'</b><span>'+escapeHtml(p.city||"")+' • '+catLabel(p.category||"")+'</span></div>'+(showFollow?'<button class="btn small '+(isFollowing?"out":"")+'" style="margin-inline-start:auto" onclick="toggleFollow(\''+p.owner_email+'\')">'+(isFollowing?tr("unfollow"):tr("follow"))+'</button>':'<span class="pill" style="margin-inline-start:auto">'+tr("project_label")+'</span>')+'</div><div class="post-text"><b>'+escapeHtml(p.title||"")+'</b><br>'+escapeHtml((p.description||"").slice(0,200))+'</div>'+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img class="post-img" src="'+img+'" onerror="this.src=\'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80\'">')+'<div class="small">'+(liked?1:0)+' '+tr("likes")+' • '+cmt+' '+tr("comments_count")+'</div><div class="post-actions"><button class="'+(liked?"liked":"")+'" onclick="toggleLike(\''+p.id+'\')">👍 '+(liked?tr("liked"):tr("like"))+'</button><button onclick="openPost(\''+p.id+'\')">💬 '+tr("comment")+'</button><button onclick="toggleFav(\''+p.id+'\')">'+(favs.includes(p.id)?"♥ "+tr("saved"):"♡ "+tr("save_btn"))+'</button><button onclick="openPost(\''+p.id+'\')">↗ '+tr("view")+'</button></div></div>';}
-function renderFeed(){let q=(document.getElementById("searchP").value||"").toLowerCase();let cat=(document.getElementById("filterCat")&&document.getElementById("filterCat").value)||curFilter;let list=projects.filter(p=>(!cat||p.category===cat)&&(!q||(p.title||"").toLowerCase().includes(q)));let feedEl=document.getElementById("feed");if(feedEl)feedEl.innerHTML=list.length?list.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"<br>"+tr("be_first")+"</p><br><button class='btn' onclick='openComposer()'>"+tr("first_project")+"</button></div>";let pl=document.getElementById("projectList");if(pl)pl.innerHTML=feedEl?feedEl.innerHTML:"";renderFavs();}
-function renderReels(){let data=reels.length?reels:DEFAULT_REELS;let row=document.getElementById("reelsRow");if(row)row.innerHTML=data.slice(0,5).map((r,i)=>"<div class='reel' onclick='showSection(\"reels\")'><video muted loop autoplay playsinline src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' poster='"+(r.img||CAT_IMGS["خدمات"])+"'></video><div class='rt'><b>"+escapeHtml(r.title)+"</b><br><span>"+escapeHtml(r.user||"")+"</span></div></div>").join("");let list=document.getElementById("reelsList");if(list)list.innerHTML=data.map((r,i)=>"<div class='card'><div class='post-head'><div class='avatar'>▶</div><div><b>"+escapeHtml(r.title)+"</b><span>Reel • "+escapeHtml(r.user||"")+"</span></div></div><div class='video-box'><video controls poster='"+(r.img||CAT_IMGS["خدمات"])+"'><source src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' type='video/mp4'></video></div><p style='font-size:12px'>"+escapeHtml(r.desc||"")+"</p></div>").join("");}
-function addReel(){let t=document.getElementById("reelTitle").value.trim();let v=selectedReelVideo||REEL_VIDEOS[Math.floor(Math.random()*REEL_VIDEOS.length)];let d=document.getElementById("reelDesc").value.trim();if(!t)return alert("كتب عنوان الريل");reels.unshift({title:t,desc:d,user:currentUser.name,video:v,img:CAT_IMGS["خدمات"]});localStorage.setItem("mch_reels",JSON.stringify(reels));selectedReelVideo="";document.getElementById("reelPreview").style.display="none";renderReels();alert("تم نشر الريل ✅");}
-function renderGroups(){let el=document.getElementById("groupsList");if(!el)return;el.innerHTML=CATS.map((c,i)=>"<div class='card'><img src='"+CAT_IMGS[c]+"' style='width:100%;height:90px;object-fit:cover;border-radius:8px;margin-bottom:6px'><div class='post-head'><div class='avatar'>"+catName(i)[0]+"</div><div><b>"+tr("group_label")+" "+catName(i)+"</b><span>"+projects.filter(p=>p.category===c).length+" "+tr("projects")+"</span></div></div><p class='small'>"+(CAT_DESC_AR[i]||"")+"</p><br><button class='btn out' onclick=\"document.getElementById('filterCat').value='"+c+"';showSection('projects');renderFeed()\">"+tr("enter_group")+"</button></div>").join("");}
-function renderMarket(){let el=document.getElementById("marketList");if(!el)return;el.innerHTML=projects.length?projects.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("market_empty")+"</p></div>";}
-function renderInventions(){let el=document.getElementById("invList");if(!el)return;el.innerHTML=inventions.length?inventions.map(i=>'<div class="card"><img src="'+CAT_IMGS["تكنولوجيا واختراعات"]+'" style="width:100%;height:90px;object-fit:cover;border-radius:8px;margin-bottom:6px"><div class="post-head"><div class="avatar">💡</div><div><b>'+escapeHtml(i.title||"")+'</b><span>'+tr("invention")+'</span></div></div><p style="font-size:12px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_inv")+"</p></div>";}
-function renderContracts(){let el=document.getElementById("contractList");if(!el)return;el.innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+'</h3><p class="small">'+escapeHtml(c.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_contract")+"</p></div>";}
-async function addProject(){let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();let img=selectedProjectMedia||"";if(!t||!d)return alert("كمل الاسم والوصف");let newP={id:"local"+Date.now(),title:t,description:d,category:cat,city:city,owner_email:currentUser.email,owner_name:currentUser.name,image:img};projects.unshift(newP);localStorage.setItem("mch_projects",JSON.stringify(projects));document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";selectedProjectMedia="";document.getElementById("pPreview").style.display="none";closeComposer();loadData();showSection("home");alert("تم نشر مشروعك ✅");}
-function toggleLike(id){if(likes.includes(id))likes=likes.filter(x=>x!==id);else likes.push(id);localStorage.setItem("mch_likes",JSON.stringify(likes));renderFeed();}
-function toggleFav(id){if(favs.includes(id))favs=favs.filter(x=>x!==id);else favs.push(id);localStorage.setItem("mch_favs",JSON.stringify(favs));renderFeed();}
-function renderFavs(){let list=projects.filter(p=>favs.includes(p.id));let el=document.getElementById("favList");if(el)el.innerHTML=list.length?list.map(postCard).join(""):"<p class='small'>"+tr("no_fav")+"</p>";}
-function openPost(id){currentPost=projects.find(p=>p.id==id);if(!currentPost)return;let img=currentPost.image||CAT_IMGS[currentPost.category]||CAT_IMGS["خدمات"];let isVideo=(currentPost.image||"").startsWith("data:[STRIPPED] class='post-head'><div class='avatar'>"+escapeHtml((currentPost.owner_name||"م")[0])+"</div><div><b>"+escapeHtml(currentPost.owner_name||"")+"</b><span>"+catLabel(currentPost.category||"")+" • "+escapeHtml(currentPost.city||"")+"</span></div></div>"+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img src="'+img+'" style="width:100%;height:130px;object-fit:cover;border-radius:8px;margin-bottom:6px">')+"<h2 style='font-size:14px'>"+escapeHtml(currentPost.title)+"</h2><p style='line-height:1.5;margin-top:6px;font-size:12px'>"+escapeHtml(currentPost.description||"")+"</p>";renderComments();document.getElementById("postModal").classList.add("show");}
-function closePost(){document.getElementById("postModal").classList.remove("show");}
-function renderComments(){let list=comments[currentPost.id]||[];document.getElementById("commentList").innerHTML=list.length?list.map(c=>"<div class='comment'><b>"+escapeHtml(c.user)+"</b><br>"+escapeHtml(c.text)+"</div>").join(""):"<p class='small'>"+tr("no_comments")+"</p>";}
-function addComment(){let v=document.getElementById("commentInput").value.trim();if(!v||!currentPost)return;if(!comments[currentPost.id])comments[currentPost.id]=[];comments[currentPost.id].push({user:currentUser?currentUser.name:"ضيف",text:v});localStorage.setItem("mch_comments",JSON.stringify(comments));document.getElementById("commentInput").value="";renderComments();renderFeed();}
-async function addContract(){let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();if(!t||!d)return alert("كمل العنوان");let nc={id:"c"+Date.now(),title:t,description:d,owner_email:currentUser.email};contracts.unshift(nc);localStorage.setItem("mch_contracts",JSON.stringify(contracts));loadData();alert("تم إنشاء الاتفاق ✅");}
-function saveProfile(){
-let first=document.getElementById("uFirst").value.trim();let last=document.getElementById("uLast").value.trim();
-let name=(first+" "+last).trim()||currentUser.name;
-let bio=document.getElementById("uBio").value.trim();let email=document.getElementById("uEmail").value.trim();let phone=document.getElementById("uPhone").value.trim();let city=document.getElementById("uCity").value.trim();
-currentUser={...currentUser,first,last,name,bio,email,phone,city};
-localStorage.setItem("mch_session",JSON.stringify(currentUser));
-let users=getUsers();let idx=users.findIndex(u=>u.email===currentUser.email||u.email===email);if(idx>=0){users[idx]={...users[idx],first,last,name,bio,email,phone,city,avatar:currentUser.avatar};saveUsers(users);}
-syncUserUI();renderProfile();alert("تم حفظ حسابك ✅");
+function logoClick(){
+  logoClicks++;
+  if(logoClicks>=5){ logoClicks=0; openDev(); }
+  setTimeout(function(){ logoClicks=0; }, 2000);
 }
-function saveProfilePhotos(){localStorage.setItem("mch_session",JSON.stringify(currentUser));closeEditProfile();syncUserUI();renderProfile();alert("تم حفظ التصاور ✅");}
-function editProfile(){document.getElementById("editProfileModal").classList.add("show");}
-function closeEditProfile(){document.getElementById("editProfileModal").classList.remove("show");}
-function setProfileTab(tab){profileTab=tab;document.querySelectorAll(".profile-tabs button").forEach(b=>b.classList.remove("active"));let el=document.getElementById("tab-p-"+tab);if(el)el.classList.add("active");renderProfileContent();}
+function openDev(){ document.getElementById("pinModal").className = "modal open"; }
+function closePin(){ document.getElementById("pinModal").className = "modal"; }
+function checkPin(){
+  if(document.getElementById("pinInput").value==="1234"){
+    closePin(); document.getElementById("pinInput").value=""; go("dev");
+  } else { alert("رمز خاطئ - جرب 1234"); }
+}
+
+// ===== المشاريع =====
+function postCard(p){
+  var liked = likes.indexOf(p.id) >= 0;
+  var img = p.image || CAT_IMG[p.category] || CAT_IMG["خدمات"];
+  var isVideo = (p.image||"").indexOf("data:video")===0;
+  var isFollowing = follows.indexOf(p.owner_email) >= 0;
+  var showFollow = currentUser && p.owner_email && p.owner_email !== currentUser.email;
+  var mediaHtml = isVideo ? '<video controls src="'+img+'" style="width:100%;border-radius:10px;background:#000"></video>' : '<img class="post-img" src="'+img+'">';
+  return '<div class="card"><div style="display:flex;gap:8px;align-items:center"><div class="avatar">'+esc((p.owner_name||"م")[0])+'</div><div style="flex:1"><b>'+esc(p.owner_name||"مستخدم")+'</b><br><span class="small">'+esc(p.city||"")+' • '+esc(p.category||"")+'</span></div>'+(showFollow ? '<button class="btn small" style="width:auto" onclick="toggleFollow(\''+p.owner_email+'\')">'+(isFollowing?"إلغاء المتابعة":"متابعة")+'</button>' : '<span class="pill">مشروع</span>')+'</div><p style="margin-top:7px;line-height:1.5"><b>'+esc(p.title||"")+'</b><br>'+esc(p.description||"")+'</p>'+mediaHtml+'<div class="post-actions"><button onclick="toggleLike(\''+p.id+'\')">👍 '+(liked?"أعجبني":"إعجاب")+'</button><button onclick="alert(\''+esc(p.title||"")+'\')">💬 تعليق</button><button onclick="alert(\'تم الحفظ\')">♡ حفظ</button></div></div>';
+}
+function renderFeed(){
+  var q = (document.getElementById("searchInput").value||"").toLowerCase();
+  var list = projects.filter(function(p){ return !q || (p.title||"").toLowerCase().indexOf(q)>=0 || (p.description||"").toLowerCase().indexOf(q)>=0; });
+  var html = list.length ? list.map(postCard).join("") : '<div class="card"><p class="small">لا توجد مشاريع بعد - كون أول واحد ينشر!</p><button class="btn" style="margin-top:8px" onclick="openComposer()">+ نشر أول مشروع</button></div>';
+  document.getElementById("feed").innerHTML = html;
+  document.getElementById("projectList").innerHTML = html;
+  document.getElementById("countP").textContent = projects.length;
+}
+function addProject(){
+  var t = document.getElementById("pTitle").value.trim();
+  var d = document.getElementById("pDesc").value.trim();
+  var cat = document.getElementById("pCat").value;
+  var city = document.getElementById("pCity").value.trim();
+  if(!t || !d){ alert("كمل الاسم والوصف"); return; }
+  projects.unshift({id:"p"+Date.now(),title:t,description:d,category:cat,city:city,owner_email:currentUser.email,owner_name:currentUser.name,image:selProjectImg});
+  localStorage.setItem("mch_projects", JSON.stringify(projects));
+  document.getElementById("pTitle").value=""; document.getElementById("pDesc").value=""; selProjectImg=""; document.getElementById("pPreview").style.display="none";
+  closeComposer(); renderAll(); go("home"); alert("تم نشر مشروعك ✅");
+}
+function toggleLike(id){
+  if(likes.indexOf(id)>=0){ likes = likes.filter(function(x){return x!==id;}); } else { likes.push(id); }
+  localStorage.setItem("mch_likes", JSON.stringify(likes)); renderFeed();
+}
+function toggleFollow(email){
+  if(!currentUser || email===currentUser.email) return;
+  if(follows.indexOf(email)>=0){ follows = follows.filter(function(x){return x!==email;}); }
+  else { follows.push(email); var key="mch_followers_"+email; var arr=[]; try{arr=JSON.parse(localStorage.getItem(key)||"[]");}catch(e){arr=[];} if(arr.indexOf(currentUser.email)<0){ arr.push(currentUser.email); localStorage.setItem(key, JSON.stringify(arr)); } }
+  localStorage.setItem("mch_follows", JSON.stringify(follows));
+  renderFeed(); renderProfile();
+}
+function addInvention(){
+  var t = document.getElementById("invTitle").value.trim();
+  var d = document.getElementById("invDesc").value.trim();
+  if(!t){ alert("كتب عنوان الاختراع"); return; }
+  inventions.unshift({title:t,description:d,owner:currentUser.name});
+  localStorage.setItem("mch_inventions", JSON.stringify(inventions));
+  document.getElementById("invTitle").value=""; document.getElementById("invDesc").value="";
+  renderInventions(); alert("تم نشر الاختراع ✅");
+}
+function renderInventions(){
+  var el = document.getElementById("invList");
+  el.innerHTML = inventions.length ? inventions.map(function(it){ return '<div class="card"><b>💡 '+esc(it.title)+'</b><p class="small" style="margin-top:5px">'+esc(it.description||"")+'</p><p class="small">بواسطة '+esc(it.owner||"")+'</p></div>'; }).join("") : '<div class="card"><p class="small">لا توجد اختراعات بعد</p></div>';
+}
+function renderGroups(){
+  var el = document.getElementById("groupsList");
+  el.innerHTML = CATS.map(function(c){
+    var n = projects.filter(function(p){return p.category===c;}).length;
+    return '<div class="card"><img src="'+CAT_IMG[c]+'" style="width:100%;height:90px;object-fit:cover;border-radius:10px;margin-bottom:6px"><b>'+c+'</b><p class="small">'+n+' مشروع</p><button class="btn out" style="margin-top:6px" onclick="go(\'projects\')">دخل للمجموعة</button></div>';
+  }).join("");
+}
+function renderAll(){
+  var sel = document.getElementById("pCat");
+  sel.innerHTML = CATS.map(function(c){ return '<option value="'+c+'">'+c+'</option>'; }).join("");
+  renderFeed(); renderInventions(); renderGroups();
+  if(currentUser) renderProfile();
+}
+
+// ===== البروفيل =====
 function renderProfile(){
-if(!currentUser)return;
-document.getElementById("profileFullName").textContent=currentUser.name||"—";
-document.getElementById("profileBioText").textContent=currentUser.bio||"—";
-let av=document.getElementById("profileAvatar");av.innerHTML=currentUser.avatar?'<img src="'+currentUser.avatar+'">':escapeHtml((currentUser.name||"م")[0]);
-let infos=[];if(currentUser.city)infos.push("📍 "+currentUser.city);if(currentUser.phone)infos.push("📞 "+currentUser.phone);if(currentUser.email)infos.push("✉️ "+currentUser.email);
-document.getElementById("profileInfos").innerHTML=infos.map(s=>"<span>"+escapeHtml(s)+"</span>").join("");
-document.getElementById("uFirst").value=currentUser.first||"";document.getElementById("uLast").value=currentUser.last||"";document.getElementById("uBio").value=currentUser.bio||"";document.getElementById("uEmail").value=currentUser.email||"";document.getElementById("uPhone").value=currentUser.phone||"";document.getElementById("uCity").value=currentUser.city||"";
-let mine=projects.filter(p=>p.owner_email===currentUser.email);
-let photos=myMedia.filter(m=>m.type==="photo");let videos=myMedia.filter(m=>m.type==="video");let stories=myMedia.filter(m=>m.type==="story");
-document.getElementById("statProjects").textContent=mine.length;
-document.getElementById("statPhotos").textContent=photos.length;
-document.getElementById("statVideos").textContent=videos.length;
-document.getElementById("statStories").textContent=stories.length;
-renderProfileContent(); renderFollowCounts();
+  if(!currentUser) return;
+  document.getElementById("profileName").textContent = currentUser.name || "—";
+  document.getElementById("profileBio").textContent = currentUser.bio || "—";
+  document.getElementById("profileEmail").textContent = currentUser.email || "";
+  document.getElementById("profileCity").textContent = currentUser.city || "";
+  var av = document.getElementById("profileAvatar");
+  av.innerHTML = currentUser.avatar ? '<img src="'+currentUser.avatar+'">' : esc((currentUser.name||"م")[0]);
+  document.getElementById("uFirst").value = currentUser.first||"";
+  document.getElementById("uLast").value = currentUser.last||"";
+  document.getElementById("uBio").value = currentUser.bio||"";
+  document.getElementById("uEmail").value = currentUser.email||"";
+  document.getElementById("uPhone").value = currentUser.phone||"";
+  document.getElementById("uCity").value = currentUser.city||"";
+  var mine = projects.filter(function(p){return p.owner_email===currentUser.email;});
+  document.getElementById("myProjectsN").textContent = mine.length;
+  document.getElementById("followingN").textContent = follows.length;
+  var fl=[]; try{ fl = JSON.parse(localStorage.getItem("mch_followers_"+currentUser.email)||"[]"); }catch(e){ fl=[]; }
+  document.getElementById("followersN").textContent = fl.length;
+  var my = document.getElementById("myList");
+  my.innerHTML = mine.length ? '<h3 style="margin:8px 2px">مشاريعي</h3>' + mine.map(postCard).join("") : "";
 }
-function renderProfileContent(){
-let el=document.getElementById("profileContent");if(!el||!currentUser)return;
-if(profileTab==="projects"){let mine=projects.filter(p=>p.owner_email===currentUser.email);el.innerHTML=mine.length?mine.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"</p></div>";}
-if(profileTab==="photos"){let list=myMedia.filter(m=>m.type==="photo");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+"</b><img class='post-img' src='"+m.media+"'><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_photos")+"</p></div>";}
-if(profileTab==="videos"){let list=myMedia.filter(m=>m.type==="video");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+"</b><div class='video-box'><video controls src='"+m.media+"'></video></div><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_videos")+"</p></div>";}
-if(profileTab==="stories"){let list=myMedia.filter(m=>m.type==="story");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>✨ "+escapeHtml(m.title)+"</b>"+(m.media.startsWith("data:video")?'<div class="video-box"><video controls src="'+m.media+'"></video></div>':'<img class="post-img" src="'+m.media+'">')+"<p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_stories")+"</p></div>";}
+function saveProfile(){
+  var first = document.getElementById("uFirst").value.trim();
+  var last = document.getElementById("uLast").value.trim();
+  var name = (first+" "+last).trim() || currentUser.name;
+  var bio = document.getElementById("uBio").value.trim();
+  var email = document.getElementById("uEmail").value.trim();
+  var phone = document.getElementById("uPhone").value.trim();
+  var city = document.getElementById("uCity").value.trim();
+  var oldPass = "";
+  var users = getUsers();
+  for(var i=0;i<users.length;i++){ if(users[i].email===currentUser.email){ oldPass = users[i].pass; users[i] = {first:first,last:last,name:name,email:email,phone:phone,city:city,bio:bio,avatar:currentUser.avatar||"",pass:oldPass}; break; } }
+  saveUsers(users);
+  currentUser = {first:first,last:last,name:name,email:email,phone:phone,city:city,bio:bio,avatar:currentUser.avatar||""};
+  localStorage.setItem("mch_session", JSON.stringify(currentUser));
+  document.getElementById("heroName").textContent = name;
+  renderProfile(); alert("تم حفظ حسابك ✅");
+}
+function changeAvatar(input){
+  var f = input.files[0]; if(!f) return;
+  var r = new FileReader(); r.onload = function(e){
+    currentUser.avatar = e.target.result;
+    localStorage.setItem("mch_session", JSON.stringify(currentUser));
+    renderProfile();
+  }; r.readAsDataURL(f);
+}
+function previewProject(input){
+  var f = input.files[0]; if(!f) return;
+  var r = new FileReader(); r.onload = function(e){
+    selProjectImg = e.target.result;
+    var box = document.getElementById("pPreview"); box.style.display="block";
+    box.innerHTML = f.type.indexOf("video")===0 ? '<video controls src="'+selProjectImg+'"></video>' : '<img src="'+selProjectImg+'">';
+  }; r.readAsDataURL(f);
+}
+function previewPub(input){
+  var f = input.files[0]; if(!f) return;
+  selPubType = f.type.indexOf("video")===0 ? "video" : "photo";
+  var r = new FileReader(); r.onload = function(e){
+    selPubMedia = e.target.result;
+    var box = document.getElementById("pubPreview"); box.style.display="block";
+    box.innerHTML = selPubType==="video" ? '<video controls src="'+selPubMedia+'"></video>' : '<img src="'+selPubMedia+'">';
+  }; r.readAsDataURL(f);
 }
 function publishMedia(){
-let title=document.getElementById("pubTitle").value.trim();let desc=document.getElementById("pubDesc").value.trim();let media=selectedPubMedia;
-if(!title)return alert("كتب عنوان");
-if(!media)return alert("ختار تصويرة ولا فيديو من تيليفونك");
-let type=selectedPubType;
-myMedia.unshift({id:"m"+Date.now(),type,title,desc,media,owner_email:currentUser.email,owner_name:currentUser.name});
-localStorage.setItem("mch_my_media",JSON.stringify(myMedia));
-if(type!=="video"){projects.unshift({id:"local"+Date.now(),title,description:desc,category:"خدمات",city:currentUser.city||"",owner_email:currentUser.email,owner_name:currentUser.name,image:media});localStorage.setItem("mch_projects",JSON.stringify(projects));}
-if(type==="video"){reels.unshift({title,desc,user:currentUser.name,video:media,img:CAT_IMGS["خدمات"]});localStorage.setItem("mch_reels",JSON.stringify(reels));}
-document.getElementById("pubTitle").value="";document.getElementById("pubDesc").value="";selectedPubMedia="";document.getElementById("pubPreview").style.display="none";document.getElementById("pubPreview").innerHTML="";
-renderProfile();renderFeed();renderReels();
-alert("تم النشر ✅");
+  var title = document.getElementById("pubTitle").value.trim();
+  var desc = document.getElementById("pubDesc").value.trim();
+  if(!title){ alert("كتب عنوان"); return; }
+  if(!selPubMedia){ alert("ختار تصويرة ولا فيديو"); return; }
+  myMedia.unshift({title:title,desc:desc,media:selPubMedia,type:selPubType});
+  localStorage.setItem("mch_my_media", JSON.stringify(myMedia));
+  projects.unshift({id:"p"+Date.now(),title:title,description:desc,category:"خدمات",city:currentUser.city||"",owner_email:currentUser.email,owner_name:currentUser.name,image:selPubMedia});
+  localStorage.setItem("mch_projects", JSON.stringify(projects));
+  document.getElementById("pubTitle").value=""; document.getElementById("pubDesc").value=""; selPubMedia=""; document.getElementById("pubPreview").style.display="none";
+  renderAll(); alert("تم النشر ✅");
 }
-function loadDeveloper(){
-  document.getElementById("developerStats").textContent = getUsers().length+" حساب • "+projects.length+" مشروع • "+contracts.length+" اتفاق";
-  let users=getUsers();
-  document.getElementById("developerUsers").innerHTML = users.length?users.map(u=>'<div class="user-row"><div class="avatar">'+escapeHtml((u.name||"م")[0])+'</div><div style="flex:1"><b style="font-size:12px">'+escapeHtml(u.name)+'</b><span style="font-size:10px;color:#65676B;display:block">'+escapeHtml(u.email)+' • '+(u.city||"")+'</span></div><button class="btn small out" onclick="deleteUser(\''+u.email+'\')">'+tr("delete")+'</button></div>').join(""):"<p class='small'>0</p>";
-  document.getElementById("developerList").innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button class="btn small" style="margin-top:6px" onclick="deleteProj(\''+p.id+'\')">'+tr("delete")+'</button></div>').join("")||tr("no_projects");
-  document.getElementById("developerContracts").innerHTML=contracts.map(c=>'<div class="card">'+escapeHtml(c.title)+' <button class="btn small" onclick="deleteContract(\''+c.id+'\')">'+tr("delete")+'</button></div>').join("")||tr("no_contract");
+
+// ===== لوحة مطور =====
+function renderDev(){
+  var users = getUsers();
+  document.getElementById("devStats").textContent = users.length + " حساب • " + projects.length + " مشروع • " + inventions.length + " اختراع";
+  document.getElementById("devUsers").innerHTML = users.length ? users.map(function(u){ return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee"><div><b>'+esc(u.name)+'</b><br><span class="small">'+esc(u.email)+'</span></div><button class="btn out" style="width:auto;padding:6px 10px" onclick="deleteUser(\''+u.email+'\')">حذف</button></div>'; }).join("") : "0 حساب";
+  document.getElementById("devProjects").innerHTML = projects.length ? projects.map(function(p){ return '<div style="display:flex;justify-content:space-between;align-items:center;padding:8px 0;border-bottom:1px solid #eee"><b>'+esc(p.title)+'</b><button class="btn out" style="width:auto;padding:6px 10px" onclick="deleteProject(\''+p.id+'\')">حذف</button></div>'; }).join("") : "0 مشروع";
 }
-function deleteUser(email){ if(!confirm("حذف هاد الحساب؟"))return; let users=getUsers().filter(u=>u.email!==email); saveUsers(users); projects=projects.filter(p=>p.owner_email!==email); localStorage.setItem("mch_projects",JSON.stringify(projects)); loadData(); loadDeveloper(); }
-function deleteContract(id){ contracts=contracts.filter(c=>c.id!=id); localStorage.setItem("mch_contracts",JSON.stringify(contracts)); loadData(); loadDeveloper(); }
-async function deleteProj(id){if(!confirm("حذف؟"))return;projects=projects.filter(p=>p.id!=id);localStorage.setItem("mch_projects",JSON.stringify(projects));loadData();loadDeveloper();}
-applyLang();
-updateDebug();
-if(currentUser){enterApp();}else{document.getElementById("authScreen").style.display="flex";document.getElementById("appScreen").style.display="none";}
-// Enter كيدخل نيشان
-document.getElementById("loginPass")?.addEventListener("keydown",e=>{if(e.key==="Enter")doLogin();});
-document.getElementById("loginEmail")?.addEventListener("keydown",e=>{if(e.key==="Enter")doLogin();});
+function deleteUser(email){
+  if(!confirm("حذف هاد الحساب؟")) return;
+  var users = getUsers().filter(function(u){return u.email!==email;});
+  saveUsers(users);
+  projects = projects.filter(function(p){return p.owner_email!==email;});
+  localStorage.setItem("mch_projects", JSON.stringify(projects));
+  renderAll(); renderDev();
+}
+function deleteProject(id){
+  if(!confirm("حذف هاد المشروع؟")) return;
+  projects = projects.filter(function(p){return String(p.id)!==String(id);});
+  localStorage.setItem("mch_projects", JSON.stringify(projects));
+  renderAll(); renderDev();
+}
+
+// ===== بداية =====
+if(currentUser){
+  enterApp();
+} else {
+  document.getElementById("authScreen").style.display = "flex";
+  document.getElementById("appScreen").style.display = "none";
+  var sel2 = document.getElementById("pCat");
+  sel2.innerHTML = CATS.map(function(c){ return '<option value="'+c+'">'+c+'</option>'; }).join("");
+}
+document.getElementById("loginPass").addEventListener("keydown", function(e){ if(e.key==="Enter") doLogin(); });
 </script>
 </body>
 </html>
