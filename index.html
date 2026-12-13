@@ -3,125 +3,143 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Mchrou3i v1008 FINAL - كود واحد كامل</title>
+<title>Mchrou3i PRO - v1009</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:system-ui,Arial}
-body{background:#F0F2F5;color:#111;font-size:13px;overflow-x:hidden}
-header{height:52px;background:#fff;display:flex;align-items:center;gap:8px;padding:0 10px;position:sticky;top:0;z-index:30;box-shadow:0 1px 4px rgba(0,0,0,.06)}
-.logo{width:36px;height:36px;min-width:36px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;border:2px solid #C9A227;cursor:pointer}
-.logo b{font-size:14px;line-height:1}.logo b i{color:#C9A227;font-style:normal}.logo small{font-size:4px;color:#C9A227}
-.brand-top{line-height:1}.brand-top b{font-size:14px;color:#0B3D2E}.brand-top b i{color:#C9A227;font-style:normal}.brand-top span{font-size:8px;color:#65676B;display:block;letter-spacing:1px}
-.search{flex:1;background:#F0F2F5;border:0;border-radius:20px;padding:9px 12px;font-size:12px;min-width:0;outline:none}
-.avatar-btn{width:32px;height:32px;min-width:32px;border-radius:50%;background:#0B3D2E;color:#fff;border:0;font-weight:900;font-size:13px;cursor:pointer;overflow:hidden}
+:root{--emerald:#0B3D2E;--emerald2:#0E5A43;--gold:#C9A227;--gold2:#E8C84A;--bg:#F6F7F9;--card:#fff;--line:#EDEEF2;--mut:#6B7280;--txt:#0F1115;--radius:20px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo','Inter',system-ui,Arial}
+body{background:var(--bg);color:var(--txt);font-size:13px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+/* ===== HEADER PRO ===== */
+header{height:64px;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);display:flex;align-items:center;gap:10px;padding:0 14px;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
+.logo{width:44px;height:44px;min-width:44px;border-radius:14px;background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(11,61,46,.25);cursor:pointer;position:relative}
+.logo b{font-size:20px;line-height:1;letter-spacing:-1px}.logo b i{color:var(--gold2);font-style:normal}.logo small{font-size:5px;letter-spacing:.8px;color:#E8C84A;font-weight:800}
+.brand-top{line-height:1}.brand-top b{font-size:18px;font-weight:900;letter-spacing:-.3px}.brand-top b i{color:var(--gold);font-style:normal}.brand-top span{font-size:8px;letter-spacing:2.2px;color:var(--mut);font-weight:800;display:block;margin-top:2px}
+.search{flex:1;background:#F1F2F4;border:1px solid transparent;border-radius:999px;padding:11px 14px;font-size:12.5px;min-width:0;outline:none;font-weight:600}
+.search:focus{background:#fff;border-color:#E5E7EB;box-shadow:0 0 0 4px rgba(11,61,46,.06)}
+.avatar-btn{width:40px;height:40px;min-width:40px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.15);font-weight:900;font-size:14px;cursor:pointer;overflow:hidden}
 .avatar-btn img{width:100%;height:100%;object-fit:cover}
-.lang-bar{background:#fff;padding:6px 10px;display:flex;align-items:center;gap:6px;border-bottom:1px solid #E4E6EB}
-.lang-bar .lbl{font-size:10px;color:#65676B;font-weight:700;white-space:nowrap}
-.lang-select{flex:1;display:flex;background:#F0F2F5;border-radius:20px;padding:3px;gap:2px}
-.lang-select button{flex:1;border:0;background:transparent;padding:6px 2px;border-radius:15px;font-size:11px;font-weight:700;cursor:pointer;color:#65676B}
-.lang-select button.active{background:#111;color:#fff}
-.layout{max-width:480px;margin:auto;padding:8px;padding-bottom:70px}
-.menu-pro{background:#fff;border-radius:14px;padding:8px;display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-bottom:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.menu-pro button{border:0;background:transparent;border-radius:10px;padding:8px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:4px}
-.menu-pro button.active{background:#EFF6FF}
-.menu-pro .ic{width:32px;height:32px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:16px}
-.menu-pro small{font-size:10px;font-weight:700;line-height:1}
-.hero{border-radius:14px;overflow:hidden;position:relative;margin-bottom:8px;color:#fff}
-.hero img{width:100%;height:115px;object-fit:cover;display:block}
-.hero .txt{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000D);display:flex;flex-direction:column;justify-content:flex-end;padding:12px}
-.hero h2{font-size:15px}.hero p{font-size:11px;opacity:.9}
-.hero button{background:#fff;color:#111;border:0;padding:8px 14px;border-radius:20px;font-weight:800;margin-top:7px;width:fit-content;font-size:11px;cursor:pointer}
-.filter-row{display:flex;gap:5px;overflow-x:auto;padding-bottom:7px}
-.filter-row button{white-space:nowrap;border:1px solid #E4E6EB;background:#fff;padding:7px 12px;border-radius:20px;font-weight:700;font-size:11px;cursor:pointer}
-.filter-row button.active{background:#111;color:#fff}
-.stories{display:flex;gap:6px;overflow-x:auto;padding-bottom:6px}
-.story{min-width:68px;height:104px;border-radius:12px;position:relative;overflow:hidden;cursor:pointer;flex-shrink:0}
+/* ===== LANG - صغير وأنيق ===== */
+.lang-row{display:flex;align-items:center;gap:8px;padding:10px 14px 2px;max-width:480px;margin:auto}
+.lang-row span{font-size:11px;font-weight:800;color:var(--mut)}
+.lang-pills{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;box-shadow:0 2px 8px rgba(0,0,0,.03)}
+.lang-pills button{border:0;background:transparent;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800;cursor:pointer;color:var(--mut)}
+.lang-pills button.active{background:#0F1115;color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.18)}
+.layout{max-width:480px;margin:auto;padding:10px 12px 100px}
+/* ===== MENU PRO ===== */
+.menu-pro{background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px 8px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0;box-shadow:0 4px 20px rgba(0,0,0,.04)}
+.menu-pro button{border:0;background:transparent;border-radius:16px;padding:10px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:7px;transition:.15s}
+.menu-pro button:active{transform:scale(.96);background:#F8FAFC}
+.menu-pro .ic{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.03)}
+.menu-pro small{font-size:10.5px;font-weight:800;line-height:1;color:#1F2937}
+/* ===== HERO PRO ===== */
+.hero{border-radius:24px;overflow:hidden;position:relative;margin:12px 0;color:#fff;box-shadow:0 12px 30px rgba(11,61,46,.25)}
+.hero img{width:100%;height:150px;object-fit:cover;display:block}
+.hero .txt{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(5,20,15,.92));display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+.hero h2{font-size:17px;font-weight:900;line-height:1.3}.hero p{font-size:12px;opacity:.85;margin-top:3px}
+.hero button{background:#fff;color:#111;border:0;padding:10px 16px;border-radius:999px;font-weight:900;margin-top:10px;width:fit-content;font-size:12px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}
+.filter-row{display:flex;gap:6px;overflow-x:auto;padding:6px 0 10px;scrollbar-width:none}
+.filter-row::-webkit-scrollbar{display:none}
+.filter-row button{white-space:nowrap;border:1px solid var(--line);background:#fff;padding:9px 15px;border-radius:999px;font-weight:800;font-size:12px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.03)}
+.filter-row button.active{background:#0F1115;color:#fff;border-color:#0F1115}
+.stories{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
+.stories::-webkit-scrollbar{display:none}
+.story{min-width:76px;height:118px;border-radius:18px;position:relative;overflow:hidden;cursor:pointer;flex-shrink:0;border:2px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.12)}
 .story img{width:100%;height:100%;object-fit:cover}
-.story .bg{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000B);display:flex;flex-direction:column;justify-content:flex-end;padding:6px;color:#fff;font-weight:800;font-size:10px}
-.story .dot{position:absolute;top:5px;right:5px;width:24px;height:24px;border-radius:50%;border:2px solid #fff;background:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;color:#1877F2;font-size:11px}
-.card{background:#fff;border-radius:12px;padding:10px;margin-bottom:8px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
-.card h3{font-size:13px}.card h2{font-size:14px}
-.card img.post-img{width:100%;height:145px;object-fit:cover;border-radius:10px;margin:7px 0;display:block}
-.composer{display:flex;gap:7px;align-items:center}
-.avatar{width:30px;height:30px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;font-size:12px;overflow:hidden}
+.story .bg{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000C);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;color:#fff;font-weight:800;font-size:11px}
+.story .dot{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;font-size:12px}
+/* ===== CARD PRO ===== */
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;margin-bottom:10px;box-shadow:0 4px 18px rgba(15,17,21,.04)}
+.card h3{font-size:14px;font-weight:900}.card h2{font-size:15px;font-weight:900}
+.card img.post-img{width:100%;height:180px;object-fit:cover;border-radius:16px;margin:10px 0;display:block}
+.composer{display:flex;gap:9px;align-items:center}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;font-size:13px;overflow:hidden;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.1)}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.composer input{flex:1;background:#F0F2F5;border:0;border-radius:20px;padding:9px 11px;cursor:pointer;font-size:12px;min-width:0}
-.composer-btns{display:flex;gap:4px;margin-top:8px;border-top:1px solid #eee;padding-top:8px}
-.composer-btns button{flex:1;border:0;background:#F8F9FA;padding:8px 2px;border-radius:10px;cursor:pointer;font-weight:700;font-size:11px;display:flex;align-items:center;justify-content:center;gap:4px}
-.reels-row{display:flex;gap:6px;overflow-x:auto;padding-bottom:4px}
-.reel{min-width:96px;height:148px;border-radius:12px;overflow:hidden;position:relative;flex-shrink:0;background:#000;cursor:pointer}
+.composer input{flex:1;background:#F1F2F4;border:0;border-radius:999px;padding:12px 14px;cursor:pointer;font-size:12.5px;min-width:0;font-weight:600}
+.composer-btns{display:flex;gap:6px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
+.composer-btns button{flex:1;border:0;background:#F8FAFC;padding:10px 2px;border-radius:12px;cursor:pointer;font-weight:800;font-size:11.5px;display:flex;align-items:center;justify-content:center;gap:5px}
+.reels-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
+.reels-row::-webkit-scrollbar{display:none}
+.reel{min-width:112px;height:168px;border-radius:18px;overflow:hidden;position:relative;flex-shrink:0;background:#000;cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.18)}
 .reel video{width:100%;height:100%;object-fit:cover}
-.reel .rt{position:absolute;bottom:0;left:0;right:0;padding:7px;background:linear-gradient(180deg,transparent,#000C);color:#fff;font-size:10px}
-.post-head{display:flex;gap:6px;align-items:center}
-.post-head b{font-size:12px}.post-head span{font-size:10px;color:#65676B;display:block}
-.post-text{line-height:1.5;font-size:12px;margin:6px 0}
-.post-actions{display:flex;border-top:1px solid #eee;padding-top:5px}
-.post-actions button{flex:1;border:0;background:none;padding:7px;border-radius:8px;cursor:pointer;font-weight:700;color:#65676B;font-size:11px}
+.reel .rt{position:absolute;bottom:0;left:0;right:0;padding:10px;background:linear-gradient(180deg,transparent,#000D);color:#fff;font-size:11px;font-weight:700}
+.post-head{display:flex;gap:8px;align-items:center}
+.post-head b{font-size:13px}.post-head span{font-size:11px;color:var(--mut);display:block}
+.post-text{line-height:1.6;font-size:13px;margin:8px 0}
+.post-actions{display:flex;border-top:1px solid var(--line);padding-top:6px}
+.post-actions button{flex:1;border:0;background:none;padding:9px;border-radius:10px;cursor:pointer;font-weight:800;color:var(--mut);font-size:12px}
 .post-actions button.liked{color:#E11D48}
-input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius:10px;margin:5px 0;font-size:12px}
-.btn{background:#111;color:#fff;border:0;padding:10px;border-radius:10px;font-weight:800;width:100%;cursor:pointer;font-size:12px}
-.btn.green{background:#0B3D2E}.btn.gold{background:#C9A227}.btn.out{background:#E4E6EB;color:#000}
-.small{font-size:11px;color:#65676B;line-height:1.5}
-.pill{background:#E4E6EB;padding:3px 7px;border-radius:15px;font-size:10px}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.5);display:none;align-items:flex-end;justify-content:center;z-index:50}
-.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:480px;border-radius:16px 16px 0 0;padding:13px;max-height:90vh;overflow:auto}
-.comment{background:#F0F2F5;border-radius:12px;padding:6px 9px;margin:4px 0;font-size:11px}
+input,textarea,select{width:100%;padding:12px 13px;border:1.5px solid #E5E7EB;border-radius:14px;margin:6px 0;font-size:13px;outline:none;background:#fff;font-weight:600}
+input:focus,textarea:focus,select:focus{border-color:#0B3D2E;box-shadow:0 0 0 4px rgba(11,61,46,.07)}
+.btn{background:#0F1115;color:#fff;border:0;padding:13px;border-radius:999px;font-weight:900;width:100%;cursor:pointer;font-size:13px;box-shadow:0 8px 18px rgba(15,17,21,.18)}
+.btn.green{background:linear-gradient(135deg,#0B3D2E,#0E5A43)}.btn.gold{background:linear-gradient(135deg,#C9A227,#E8C84A);color:#111}.btn.out{background:#F1F2F4;color:#111;box-shadow:none}
+.small{font-size:12px;color:var(--mut);line-height:1.6}
+.pill{background:#F1F2F4;padding:5px 9px;border-radius:999px;font-size:10.5px;font-weight:800}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center;z-index:50}
+.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:480px;border-radius:24px 24px 0 0;padding:16px;max-height:92vh;overflow:auto}
+.comment{background:#F8FAFC;border-radius:14px;padding:8px 10px;margin:5px 0;font-size:12px}
 .story-viewer{position:fixed;inset:0;background:#000;display:none;z-index:100;flex-direction:column}
 .story-viewer.show{display:flex}.story-viewer img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
-.story-progress{display:flex;gap:3px;padding:10px;position:relative;z-index:2}.story-progress div{flex:1;height:3px;background:rgba(255,255,255,.25);border-radius:10px;overflow:hidden}.story-progress div i{display:block;height:100%;background:#fff;width:0%}
-.story-content{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:#fff;padding:14px;text-align:center;position:relative;z-index:2;background:linear-gradient(180deg,transparent,#000C)}
-.story-nav{display:flex;gap:6px;padding:10px;position:relative;z-index:2}.story-nav button{background:#fff;border:0;padding:9px;border-radius:15px;font-weight:800;cursor:pointer;font-size:11px;flex:1}
-.video-box video{width:100%;border-radius:10px;background:#000;max-height:190px}
-.error-box{background:#FFE4E4;color:#B42318;padding:8px;border-radius:8px;font-size:11px;margin:6px 0;display:none}
-.bottom-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;display:flex;border-top:1px solid #E4E6EB;z-index:30;padding:6px 4px 10px;max-width:480px;margin:auto}
-.bottom-nav button{flex:1;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:10px;font-weight:700;color:#65676B}
-.bottom-nav button.active{color:#111}.bottom-nav button .ic{font-size:19px}
-.bottom-nav .plus{width:36px;height:36px;border-radius:50%;background:#111;color:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;margin-top:-18px;border:3px solid #F0F2F5}
-.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:12px;background:linear-gradient(135deg,#0B3D2E,#111)}
-.auth-card{background:#fff;width:100%;max-width:340px;border-radius:16px;padding:16px;text-align:center}
-.auth-card img{width:100%;height:90px;object-fit:cover;border-radius:10px;margin-bottom:8px}
-.auth-logo{width:58px;height:58px;border-radius:50%;background:#0B3D2E;color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:0 auto 6px;border:3px solid #C9A227}
-.auth-logo b{font-size:20px}.auth-logo b i{color:#C9A227;font-style:normal}.auth-logo small{font-size:6px;color:#C9A227}
-.tabs{display:flex;background:#F0F2F5;border-radius:10px;padding:3px;margin:9px 0}.tabs button{flex:1;border:0;padding:9px;border-radius:8px;font-weight:800;cursor:pointer;background:transparent;font-size:12px}.tabs button.active{background:#111;color:#fff}
-.profile-top{text-align:center;padding:14px 10px 10px}
-.profile-avatar{width:90px;height:90px;border-radius:50%;border:4px solid #fff;background:#0B3D2E;color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;margin:auto;overflow:hidden;box-shadow:0 2px 10px rgba(0,0,0,.2);cursor:pointer}
+.story-progress{display:flex;gap:4px;padding:12px;position:relative;z-index:2}.story-progress div{flex:1;height:3px;background:rgba(255,255,255,.3);border-radius:10px;overflow:hidden}.story-progress div i{display:block;height:100%;background:#fff;width:0%}
+.story-content{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:#fff;padding:16px;text-align:center;position:relative;z-index:2;background:linear-gradient(180deg,transparent,#000D)}
+.story-nav{display:flex;gap:8px;padding:12px;position:relative;z-index:2}.story-nav button{background:#fff;border:0;padding:11px;border-radius:999px;font-weight:900;cursor:pointer;font-size:12px;flex:1}
+.video-box video{width:100%;border-radius:16px;background:#000;max-height:210px}
+.error-box{background:#FEF2F2;color:#B42318;padding:10px;border-radius:12px;font-size:12px;margin:8px 0;display:none;font-weight:700}
+/* ===== BOTTOM NAV PRO - زجاجي عائم ===== */
+.bottom-nav{position:fixed;bottom:12px;left:12px;right:12px;background:rgba(255,255,255,.95);backdrop-filter:blur(20px);display:flex;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:30;padding:8px 6px;border-radius:24px;max-width:456px;margin:auto}
+.bottom-nav button{flex:1;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:800;color:var(--mut)}
+.bottom-nav button.active{color:#0B3D2E}.bottom-nav button .ic{font-size:21px;line-height:1}
+.bottom-nav .plus{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-top:-26px;border:4px solid #F6F7F9;box-shadow:0 10px 20px rgba(11,61,46,.35)}
+/* ===== AUTH PRO ===== */
+.auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;background:radial-gradient(600px 400px at 20% 0%,#0E5A43,transparent),linear-gradient(180deg,#071F18,#0B3D2E)}
+.auth-card{background:#fff;width:100%;max-width:360px;border-radius:28px;padding:20px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+.auth-card img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px}
+.auth-logo{width:68px;height:68px;border-radius:20px;background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:-52px auto 10px;border:3px solid #fff;box-shadow:0 12px 24px rgba(0,0,0,.25)}
+.auth-logo b{font-size:24px}.auth-logo b i{color:var(--gold2);font-style:normal}.auth-logo small{font-size:6px;color:#E8C84A;letter-spacing:1px}
+.tabs{display:flex;background:#F1F2F4;border-radius:999px;padding:4px;margin:12px 0}.tabs button{flex:1;border:0;padding:11px;border-radius:999px;font-weight:900;cursor:pointer;background:transparent;font-size:13px}.tabs button.active{background:#0F1115;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+/* ===== PROFILE PRO ===== */
+.profile-card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.05)}
+.profile-cover{height:88px;background:linear-gradient(135deg,#0B3D2E,#0E5A43 55%,#C9A227);position:relative}
+.profile-top{text-align:center;padding:0 14px 14px;margin-top:-36px;position:relative}
+.profile-avatar{width:92px;height:92px;border-radius:50%;border:4px solid #fff;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;margin:auto;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.22);cursor:pointer}
 .profile-avatar img{width:100%;height:100%;object-fit:cover}
-.profile-name{font-size:17px;margin-top:6px}
-.profile-bio{font-size:12px;color:#65676B;line-height:1.5;margin-top:4px}
-.profile-infos{display:flex;flex-wrap:wrap;gap:5px;justify-content:center;margin-top:8px}
-.profile-infos span{background:#F0F2F5;padding:5px 9px;border-radius:20px;font-size:11px;font-weight:600}
-.profile-stats{display:flex;background:#F8F9FA;border-radius:12px;padding:10px;margin-top:10px}
-.profile-stats div{flex:1;text-align:center}.profile-stats b{display:block;font-size:15px}.profile-stats span{font-size:10px;color:#65676B}
-.profile-tabs{display:flex;background:#F0F2F5;border-radius:20px;padding:3px;margin:10px 0}
-.profile-tabs button{flex:1;border:0;background:transparent;padding:8px 2px;border-radius:15px;font-size:11px;font-weight:800;cursor:pointer}
-.profile-tabs button.active{background:#111;color:#fff}
-.publish-box{background:#F8F9FA;border-radius:12px;padding:9px;margin-bottom:8px}
-.publish-box .row{display:flex;gap:5px;margin-top:7px}
-.publish-box .row button{flex:1;border:0;padding:10px;border-radius:10px;font-weight:800;font-size:11px;cursor:pointer}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.profile-name{font-size:19px;margin-top:8px;font-weight:900}
+.profile-bio{font-size:12.5px;color:var(--mut);line-height:1.6;margin-top:4px}
+.profile-infos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
+.profile-infos span{background:#F8FAFC;border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
+.profile-stats{display:flex;background:#F8FAFC;border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:12px}
+.profile-stats div{flex:1;text-align:center}.profile-stats b{display:block;font-size:16px}.profile-stats span{font-size:10.5px;color:var(--mut);font-weight:700}
+.profile-tabs{display:flex;background:#F1F2F4;border-radius:999px;padding:4px;margin:12px 0}
+.profile-tabs button{flex:1;border:0;background:transparent;padding:10px 2px;border-radius:999px;font-size:11.5px;font-weight:900;cursor:pointer}
+.profile-tabs button.active{background:#0F1115;color:#fff}
+.publish-box{background:#F8FAFC;border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:8px}
+.publish-box .row{display:flex;gap:6px;margin-top:8px}
+.publish-box .row button{flex:1;border:0;padding:12px;border-radius:14px;font-weight:900;font-size:12px;cursor:pointer}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:8px}
 .two-col input{margin:4px 0}
-.preview-box{display:none;margin-top:7px;border-radius:10px;overflow:hidden}
-.preview-box img,.preview-box video{width:100%;max-height:180px;object-fit:cover;display:block}
-.pick-btn{width:100%;border:1px dashed #bbb;background:#fff;padding:10px;border-radius:10px;font-weight:800;cursor:pointer;font-size:12px;margin:5px 0}
-.follow-row{display:flex;gap:6px;justify-content:center;margin-top:8px}
-.follow-row button{border:0;padding:8px 14px;border-radius:20px;font-weight:800;font-size:11px;cursor:pointer}
-.badge{background:#0B3D2E;color:#fff;padding:3px 8px;border-radius:15px;font-size:10px}
+.preview-box{display:none;margin-top:8px;border-radius:14px;overflow:hidden}
+.preview-box img,.preview-box video{width:100%;max-height:200px;object-fit:cover;display:block}
+.pick-btn{width:100%;border:1.5px dashed #D1D5DB;background:#fff;padding:13px;border-radius:14px;font-weight:900;cursor:pointer;font-size:12.5px;margin:6px 0}
+.follow-row{display:flex;gap:6px;justify-content:center;margin-top:10px}
+.follow-row button{border:0;padding:9px 16px;border-radius:999px;font-weight:900;font-size:12px;cursor:pointer}
+.badge{background:#0B3D2E;color:#fff;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800}
 </style>
 </head>
 <body>
-<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1>Mchrou3i</h1><p>Mchrou3i - MEIN PROJEKT - v1008 FINAL</p><div id="authError" class="error-box"></div><div class="tabs"><button type="button" id="tabLogin" class="active" onclick="switchAuth('login')">دخول</button><button type="button" id="tabReg" onclick="switchAuth('register')">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" placeholder="البريد"><input id="loginPass" type="password" placeholder="كلمة السر"><button type="button" id="btnLogin" class="btn" onclick="doLogin()">دخول لـ Mchrou3i</button><button type="button" class="btn out" onclick="forgotPass()">نسيت كلمة السر؟</button></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" placeholder="الاسم"><input id="regLast" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" placeholder="البريد"><input id="regPhone" placeholder="رقم الهاتف"><input id="regCity" placeholder="المدينة"><input id="regPass" type="password" placeholder="كلمة السر"><input id="regPass2" type="password" placeholder="عاود كلمة السر"><button type="button" id="btnRegister" class="btn green" onclick="doRegister()">إنشاء حساب في Mchrou3i</button></div></div></div>
+<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1 style="font-size:26px;font-weight:900">Mchrou3i</h1><p class="small" style="margin-top:4px">مجتمع المشاريع • مجاني • احترافي</p><div id="authError" class="error-box"></div><div class="tabs"><button type="button" id="tabLogin" class="active" onclick="switchAuth('login')">دخول</button><button type="button" id="tabReg" onclick="switchAuth('register')">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" placeholder="البريد الإلكتروني"><input id="loginPass" type="password" placeholder="كلمة السر"><button type="button" id="btnLogin" class="btn" onclick="doLogin()">دخول لـ Mchrou3i</button><button type="button" class="btn out" onclick="forgotPass()" style="margin-top:8px">نسيت كلمة السر؟</button></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" placeholder="الاسم"><input id="regLast" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" placeholder="البريد الإلكتروني"><input id="regPhone" placeholder="رقم الهاتف"><input id="regCity" placeholder="المدينة"><input id="regPass" type="password" placeholder="كلمة السر"><input id="regPass2" type="password" placeholder="عاود كلمة السر"><button type="button" id="btnRegister" class="btn green" onclick="doRegister()">إنشاء حساب في Mchrou3i</button></div></div></div>
 
 <div id="appScreen" style="display:none">
 <header><div class="logo" id="logoBtn"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><div class="brand-top"><b>Mchrou3i <i>↑</i></b><span>MEIN PROJEKT</span></div><input class="search" id="searchP" oninput="safeRender()" placeholder="قلب في Mchrou3i..."><button class="avatar-btn" id="topAvBtn" onclick="showSection('account')">●</button></header>
-<div class="lang-bar"><span class="lbl">اللغة</span><div class="lang-select"><button type="button" onclick="setLang('ar')" id="l-ar" class="active">العربية</button><button type="button" onclick="setLang('fr')" id="l-fr">FR</button><button type="button" onclick="setLang('en')" id="l-en">EN</button><button type="button" onclick="setLang('de')" id="l-de">DE</button><button type="button" onclick="setLang('es')" id="l-es">ES</button></div></div>
+<div class="lang-row"><span>اللغة</span><div class="lang-pills"><button type="button" onclick="setLang('ar')" id="l-ar" class="active">العربية</button><button type="button" onclick="setLang('fr')" id="l-fr">FR</button><button type="button" onclick="setLang('en')" id="l-en">EN</button><button type="button" onclick="setLang('de')" id="l-de">DE</button><button type="button" onclick="setLang('es')" id="l-es">ES</button></div></div>
 <div class="layout">
 <div id="sec-home">
 <div class="menu-pro">
-<button type="button" onclick="showSection('home')"><span class="ic" style="background:#E7F3FF">⌂</span><small>الرئيسية</small></button>
+<button type="button" onclick="showSection('home')"><span class="ic" style="background:#EFF6FF">⌂</span><small>الرئيسية</small></button>
 <button type="button" onclick="showSection('reels')"><span class="ic" style="background:#FEF3C7">▶</span><small>Reels</small></button>
-<button type="button" onclick="showSection('projects')"><span class="ic" style="background:#E9F9EE">▦</span><small>مشاريع</small></button>
-<button type="button" onclick="showSection('groups')"><span class="ic" style="background:#F3E8FF">👥</span><small>مجموعات</small></button>
-<button type="button" onclick="showSection('favs')"><span class="ic" style="background:#FFE4E6">♥</span><small>المفضلة</small></button>
-<button type="button" onclick="showSection('categories')"><span class="ic" style="background:#FFF7ED">#</span><small>تصنيفات</small></button>
+<button type="button" onclick="showSection('projects')"><span class="ic" style="background:#ECFDF5">▦</span><small>مشاريع</small></button>
+<button type="button" onclick="showSection('groups')"><span class="ic" style="background:#F5F3FF">👥</span><small>مجموعات</small></button>
+<button type="button" onclick="showSection('favs')"><span class="ic" style="background:#FFF1F2">♥</span><small>المفضلة</small></button>
+<button type="button" onclick="showSection('categories')"><span class="ic" style="background:#FFFBEB">#</span><small>تصنيفات</small></button>
 <button type="button" onclick="showSection('inventions')"><span class="ic" style="background:#ECFEFF">💡</span><small>اختراعات</small></button>
 <button type="button" onclick="showSection('market')"><span class="ic" style="background:#FEF9C3">▣</span><small>سوق</small></button>
 <button type="button" onclick="showSection('contracts')"><span class="ic" style="background:#EEF2FF">◈</span><small>اتفاقات</small></button>
@@ -131,12 +149,12 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <div class="filter-row" id="filterRow"></div>
 <div class="stories" id="stories"></div>
 <div class="card"><div class="composer"><div class="avatar" id="topAv">ض</div><input readonly onclick="openComposer()" placeholder="شنو مشروعك؟"></div><div class="composer-btns"><button type="button" onclick="openComposer()">📝 مشروع</button><button type="button" onclick="showSection('inventions')">💡 اختراع</button><button type="button" onclick="showSection('reels')">🎥 Reel</button><button type="button" onclick="showSection('groups')">👥 مجموعة</button></div></div>
-<div class="card"><h3>🔥 Reels Mchrou3i</h3><div class="reels-row" id="reelsRow"></div><button type="button" class="btn out" onclick="showSection('reels')">شوف كل Reels</button></div>
-<div class="card"><h3>📊 إحصائيات Mchrou3i</h3><p class="small"><b id="cProjects">0</b> مشاريع • <b id="cInv">0</b> اختراعات • <b id="cContracts">0</b> اتفاقات • <b id="cUsers">0</b> مستخدم</p><p class="small" id="serverStatus">السيرفر: محلي - بدل مفاتيح Supabase باش يولي حقيقي</p></div>
-<h3 style="margin:8px 2px;font-size:13px">آخر المشاريع في Mchrou3i</h3><div id="feed"></div>
+<div class="card"><h3>🔥 Reels Mchrou3i</h3><div class="reels-row" id="reelsRow" style="margin-top:10px"></div><button type="button" class="btn out" style="margin-top:10px" onclick="showSection('reels')">شوف كل Reels</button></div>
+<div class="card"><h3>📊 إحصائيات Mchrou3i</h3><p class="small" style="margin-top:6px"><b id="cProjects" style="color:#111">0</b> مشاريع • <b id="cInv" style="color:#111">0</b> اختراعات • <b id="cContracts" style="color:#111">0</b> اتفاقات • <b id="cUsers" style="color:#111">0</b> مستخدم</p><p class="small" id="serverStatus">السيرفر: محلي - بدل مفاتيح Supabase باش يولي حقيقي</p></div>
+<h3 style="margin:10px 2px;font-size:14px;font-weight:900">آخر المشاريع في Mchrou3i</h3><div id="feed"></div>
 </div>
 
-<div id="sec-reels" style="display:none"><div class="card"><h2>Reels Mchrou3i</h2><input id="reelTitle" placeholder="عنوان"><button type="button" class="pick-btn" onclick="document.getElementById('reelFile').click()">🎥 اختار فيديو من تيليفونك</button><input type="file" id="reelFile" accept="video/*" style="display:none" onchange="onReelFile(this)"><div class="preview-box" id="reelPreview"></div><textarea id="reelDesc" placeholder="وصف"></textarea><button type="button" class="btn" onclick="addReel()">نشر Reel</button></div><div id="reelsList"></div></div>
+<div id="sec-reels" style="display:none"><div class="card"><h2>Reels Mchrou3i</h2><input id="reelTitle" placeholder="عنوان الريل"><button type="button" class="pick-btn" onclick="document.getElementById('reelFile').click()">🎥 اختار فيديو من تيليفونك</button><input type="file" id="reelFile" accept="video/*" style="display:none" onchange="onReelFile(this)"><div class="preview-box" id="reelPreview"></div><textarea id="reelDesc" placeholder="وصف الريل..."></textarea><button type="button" class="btn" onclick="addReel()">نشر Reel</button></div><div id="reelsList"></div></div>
 <div id="sec-groups" style="display:none"><div class="card"><h2>مجموعات Mchrou3i</h2></div><div id="groupsList"></div></div>
 <div id="sec-market" style="display:none"><div class="card"><h2>سوق Mchrou3i</h2></div><div id="marketList"></div></div>
 <div id="sec-projects" style="display:none"><div class="card"><h2>مشاريع Mchrou3i</h2><select id="filterCat" onchange="safeRender()"></select></div><div id="projectList"></div></div>
@@ -147,7 +165,8 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <div id="sec-support" style="display:none"><div class="card"><h2>دعم Mchrou3i</h2><p class="small">عندك مشكل؟ كتب لينا و غادي نجاوبوك.</p><input id="supName" placeholder="الاسم"><textarea id="supMsg" placeholder="شنو المشكل؟"></textarea><button type="button" class="btn" onclick="sendSupport()">إرسال للدعم</button></div><div id="supportList"></div></div>
 
 <div id="sec-account" style="display:none">
-<div class="card" style="padding:0;overflow:hidden">
+<div class="profile-card">
+<div class="profile-cover"></div>
 <div class="profile-top">
 <div class="profile-avatar" id="profileAvatar" onclick="document.getElementById('avatarFile').click()">ض</div><input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="onAvatarFile(this)">
 <h2 class="profile-name" id="profileFullName">—</h2>
@@ -160,10 +179,10 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <div><b id="statVideos">0</b><span>فيديوهات</span></div>
 <div><b id="statStories">0</b><span>سطوريات</span></div>
 </div>
-<button type="button" class="btn" style="margin-top:10px" onclick="editProfile()">✏️ الملف الشخصي</button>
+<button type="button" class="btn" style="margin-top:12px" onclick="editProfile()">✏️ الملف الشخصي</button>
 </div>
 </div>
-<div class="card">
+<div class="card" style="margin-top:10px">
 <div class="publish-box">
 <input id="pubTitle" placeholder="عنوان">
 <textarea id="pubDesc" placeholder="وصف"></textarea>
@@ -176,7 +195,7 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <button type="button" style="background:#0B3D2E;color:#fff" onclick="document.getElementById('pubVideoFile').click()">🎥 فيديو</button>
 <button type="button" style="background:#C9A227;color:#fff" onclick="document.getElementById('pubStoryFile').click()">✨ سطوري</button>
 </div>
-<button type="button" class="btn" style="margin-top:7px" onclick="publishMedia()">نشر</button>
+<button type="button" class="btn" style="margin-top:8px" onclick="publishMedia()">نشر</button>
 </div>
 </div>
 <div class="profile-tabs">
@@ -200,7 +219,7 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <button type="button" class="btn out" onclick="doLogout()">خروج</button>
 </div>
 </div>
-<div id="sec-admin" style="display:none"><div class="card"><h2>لوحة المطور</h2><p class="small">كلشي هنا: المشاريع، المستخدمين، الدعم</p><button type="button" class="btn gold" onclick="saveLimits()">حفظ</button></div><div class="card"><h3>كل المشاريع</h3><div id="adminList"></div></div><div class="card"><h3>رسائل الدعم</h3><div id="adminSupport"></div></div></div>
+<div id="sec-admin" style="display:none"><div class="card"><h2>لوحة المطور</h2><p class="small">كلشي هنا: المشاريع، المستخدمين، الدعم</p><button type="button" class="btn gold" style="margin-top:10px" onclick="saveLimits()">حفظ</button></div><div class="card"><h3>كل المشاريع</h3><div id="adminList" style="margin-top:8px"></div></div><div class="card"><h3>رسائل الدعم</h3><div id="adminSupport" style="margin-top:8px"></div></div></div>
 </div>
 <div class="bottom-nav">
 <button type="button" onclick="showSection('home')" data-nav="home" class="active"><span class="ic">⌂</span><span>الرئيسية</span></button>
@@ -210,15 +229,14 @@ input,textarea,select{width:100%;padding:9px;border:1px solid #ddd;border-radius
 <button type="button" onclick="showSection('account')" data-nav="account"><span class="ic">●</span><span>حسابي</span></button>
 </div>
 </div>
-<div class="story-viewer" id="storyViewer"><img id="storyImg" src=""><div class="story-progress" id="storyProgress"></div><div style="display:flex;justify-content:space-between;padding:0 10px;color:#fff;position:relative;z-index:2"><b id="storyUser" style="font-size:12px">Mchrou3i</b><button type="button" onclick="closeStory()" style="background:none;border:0;color:#fff;font-size:18px">✕</button></div><div class="story-content"><h2 id="storyTitle">تصنيف</h2><p id="storyDesc">وصف</p><br><span class="pill" id="storyCount">0</span></div><div class="story-nav"><button type="button" onclick="prevStory()">‹ السابق</button><button type="button" onclick="openCategoryFromStory()">شوف المشاريع</button><button type="button" onclick="nextStory()">التالي ›</button></div></div>
-<div class="modal" id="composerModal"><div><div style="display:flex;justify-content:space-between"><h2>إنشاء مشروع في Mchrou3i</h2><button type="button" onclick="closeComposer()" style="border:0;background:none;font-size:18px">✕</button></div><hr style="margin:8px 0"><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="2000" placeholder="وصف"></textarea><input id="pCity" placeholder="المدينة"><button type="button" class="pick-btn" onclick="document.getElementById('pFile').click()">🖼️ اختار تصويرة من تيليفونك</button><input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="onProjectFile(this)"><div class="preview-box" id="pPreview"></div><button type="button" class="btn" onclick="addProject()">نشر في Mchrou3i</button></div></div>
-<div class="modal" id="postModal"><div><button type="button" onclick="closePost()" style="float:left;border:0;background:none;font-size:18px">✕</button><div id="postDetail"></div><br><h3 style="font-size:13px">التعليقات</h3><div id="commentList"></div><div style="display:flex;gap:6px"><input id="commentInput" placeholder="تعليق..."><button type="button" class="btn" style="width:70px" onclick="addComment()">إرسال</button></div></div></div>
-<div class="modal" id="pinModal"><div><h2>رمز المطور</h2><input id="pinInput" type="password" placeholder="1234"><button type="button" class="btn" onclick="checkPin()">دخول</button><button type="button" class="btn out" onclick="closePin()">إلغاء</button></div></div>
-<div class="modal" id="editProfileModal"><div><h2>الملف الشخصي</h2><button type="button" class="pick-btn" onclick="document.getElementById('editAvatarFile').click()">🖼️ تصويرة البروفيل</button><input type="file" id="editAvatarFile" accept="image/*" style="display:none" onchange="onEditAvatarFile(this)"><button type="button" class="btn" onclick="saveProfilePhotos()">حفظ</button><button type="button" class="btn out" onclick="closeEditProfile()">إلغاء</button></div></div>
+<div class="story-viewer" id="storyViewer"><img id="storyImg" src=""><div class="story-progress" id="storyProgress"></div><div style="display:flex;justify-content:space-between;padding:0 12px;color:#fff;position:relative;z-index:2"><b id="storyUser" style="font-size:12px">Mchrou3i</b><button type="button" onclick="closeStory()" style="background:none;border:0;color:#fff;font-size:20px">✕</button></div><div class="story-content"><h2 id="storyTitle">تصنيف</h2><p id="storyDesc">وصف</p><br><span class="pill" id="storyCount">0</span></div><div class="story-nav"><button type="button" onclick="prevStory()">‹ السابق</button><button type="button" onclick="openCategoryFromStory()">شوف المشاريع</button><button type="button" onclick="nextStory()">التالي ›</button></div></div>
+<div class="modal" id="composerModal"><div><div style="display:flex;justify-content:space-between;align-items:center"><h2>إنشاء مشروع في Mchrou3i</h2><button type="button" onclick="closeComposer()" style="border:0;background:none;font-size:20px">✕</button></div><hr style="margin:10px 0;border:0;border-top:1px solid #eee"><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="2000" placeholder="وصف المشروع..."></textarea><input id="pCity" placeholder="المدينة"><button type="button" class="pick-btn" onclick="document.getElementById('pFile').click()">🖼️ اختار تصويرة من تيليفونك</button><input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="onProjectFile(this)"><div class="preview-box" id="pPreview"></div><button type="button" class="btn" onclick="addProject()">نشر في Mchrou3i</button></div></div>
+<div class="modal" id="postModal"><div><button type="button" onclick="closePost()" style="float:left;border:0;background:none;font-size:20px">✕</button><div id="postDetail"></div><br><h3 style="font-size:13px">التعليقات</h3><div id="commentList"></div><div style="display:flex;gap:6px;margin-top:8px"><input id="commentInput" placeholder="تعليق..."><button type="button" class="btn" style="width:76px" onclick="addComment()">إرسال</button></div></div></div>
+<div class="modal" id="pinModal"><div><h2>رمز المطور</h2><input id="pinInput" type="password" placeholder="1234"><button type="button" class="btn" onclick="checkPin()">دخول</button><button type="button" class="btn out" style="margin-top:8px" onclick="closePin()">إلغاء</button></div></div>
+<div class="modal" id="editProfileModal"><div><h2>الملف الشخصي</h2><button type="button" class="pick-btn" onclick="document.getElementById('editAvatarFile').click()">🖼️ تصويرة البروفيل</button><input type="file" id="editAvatarFile" accept="image/*" style="display:none" onchange="onEditAvatarFile(this)"><button type="button" class="btn" onclick="saveProfilePhotos()">حفظ</button><button type="button" class="btn out" style="margin-top:8px" onclick="closeEditProfile()">إلغاء</button></div></div>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-// ===== NAVIGATION - خدام 100% =====
 window.showSection = function(id){
   try{
     var all = document.querySelectorAll('[id^="sec-"]');
@@ -248,16 +266,6 @@ window.editProfile = function(){ try{ document.getElementById("editProfileModal"
 window.closeStory = function(){ try{ clearTimeout(storyTimer); document.getElementById("storyViewer").classList.remove("show"); }catch(e){} };
 </script>
 <script>
-/* ===== سيرفر حقيقي 0 درهم - Supabase =====
-    1. سير supabase.com > New Project > سميه mchrou3i
-    2. SQL Editor > لسق هادشي:
-  create table if not exists profiles (id uuid primary key default gen_random_uuid(), email text unique not null, name text, first_name text, last_name text, phone text, city text, bio text, avatar text, created_at timestamp default now());
-  create table if not exists projects (id uuid primary key default gen_random_uuid(), title text, description text, category text, city text, owner_email text, owner_name text, image text, created_at timestamp default now());
-  create table if not exists likes (id uuid primary key default gen_random_uuid(), project_id text, user_email text, created_at timestamp default now());
-  create table if not exists support_messages (id uuid primary key default gen_random_uuid(), name text, message text, email text, created_at timestamp default now());
-  alter table profiles disable row level security; alter table projects disable row level security; alter table likes disable row level security; alter table support_messages disable row level security;
-    3. Settings > API > نسخ Project URL و anon key و حطهم هنا
-*/
 var SUPABASE_URL = "حط هنا Project URL ديالك";
 var SUPABASE_KEY = "حط هنا anon key ديالك";
 var supabaseClient = null;
@@ -371,14 +379,14 @@ const CAT_IMGS={"مبرمجون":"https://images.unsplash.com/photo-1555066931-4
 const CAT_DESC_AR=["تطبيقات ومواقع","منتجات طبيعية","أفكار جديدة","صناعة تقليدية","مشاريع نساء","مطاعم ومقاهي","بيع وشراء","دروس","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"];
 const REEL_VIDEOS=["https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4","https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"];
 const DEFAULT_REELS=[{title:"مشروع فلاحي",desc:"من القرية",user:"أمين",video:REEL_VIDEOS[0],img:CAT_IMGS["فلاحة"]},{title:"تطبيق جديد",desc:"تكنولوجيا",user:"سارة",video:REEL_VIDEOS[1],img:CAT_IMGS["مبرمجون"]},{title:"حرفة تقليدية",desc:"صناعة يدوية",user:"يوسف",video:REEL_VIDEOS[2],img:CAT_IMGS["حرفيون"]},{title:"مقهى جديد",desc:"أكل",user:"مريم",video:REEL_VIDEOS[3],img:CAT_IMGS["أكل ومقاهي"]}];
-function applyLang(){try{document.documentElement.lang=CUR_LANG;document.documentElement.dir=CUR_LANG==="ar"?"rtl":"ltr";document.querySelectorAll(".lang-select button").forEach(b=>b.classList.remove("active"));let el=document.getElementById("l-"+CUR_LANG);if(el)el.classList.add("active");renderCats();renderFeed();renderInventions();renderContracts();renderReels();renderProfile();}catch(e){}}
+function applyLang(){try{document.documentElement.lang=CUR_LANG;document.documentElement.dir=CUR_LANG==="ar"?"rtl":"ltr";document.querySelectorAll(".lang-pills button").forEach(b=>b.classList.remove("active"));let el=document.getElementById("l-"+CUR_LANG);if(el)el.classList.add("active");renderCats();renderFeed();renderInventions();renderContracts();renderReels();renderProfile();}catch(e){}}
 window.applyLang=applyLang;
 function setLang(l){CUR_LANG=l;safeSet("mch_lang",l);applyLang();}
 function doLogout(){try{localStorage.removeItem("mch_session");}catch(e){}currentUser=null;window.__cu=null;document.getElementById("appScreen").style.display="none";document.getElementById("authScreen").style.display="flex";}
 function syncUserUI(){try{if(window.__cu)currentUser=window.__cu;if(!currentUser)return;var a=document.getElementById("topAv");if(a)a.textContent=(currentUser.name||"م")[0];var b=document.getElementById("topAvBtn");if(b){b.textContent=(currentUser.name||"م")[0];if(currentUser.avatar){b.innerHTML='<img src="'+currentUser.avatar+'">';}}}catch(e){}}
 window.syncUserUI=syncUserUI;
 function setFilter(c,btn){curFilter=c;document.querySelectorAll(".filter-row button").forEach(b=>b.classList.remove("active"));if(btn)btn.classList.add("active");let f=document.getElementById("filterCat");if(f)f.value=c;try{renderFeed();}catch(e){}}
-function renderCats(){try{let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");if(sel){sel.innerHTML="";CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);sel.appendChild(o);});}if(f){f.innerHTML="";let o0=document.createElement("option");o0.value="";o0.textContent=tr("cat_all");f.appendChild(o0);CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);f.appendChild(o);});}let fr=document.getElementById("filterRow");if(fr){fr.innerHTML='<button type="button" class="active" onclick="setFilter(\'\',this)">'+tr("all")+'</button>'+CATS.slice(0,7).map((c,i)=>'<button type="button" onclick="setFilter(\''+c+'\',this)">'+catName(i)+'</button>').join("");}let g=document.getElementById("catGrid");if(g){g.innerHTML="";CATS.forEach((c,i)=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<img src='"+CAT_IMGS[c]+"' style='width:100%;height:80px;object-fit:cover;border-radius:8px;margin-bottom:5px'><b style='font-size:12px'>"+catName(i)+"</b><p class='small'>"+n+" "+tr("projects")+"</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showSection("projects");renderFeed();};g.appendChild(d);});}let st=document.getElementById("stories");if(st){st.innerHTML=CATS.map((c,i)=>{let n=projects.filter(p=>p.category===c).length;return "<div class='story' onclick='openStory("+i+")'><img src='"+CAT_IMGS[c]+"'><div class='dot'>"+catName(i)[0]+"</div><div class='bg'><span>"+catName(i)+"</span><span>"+n+" "+tr("projects")+"</span></div></div>";}).join("");}}catch(e){}}
+function renderCats(){try{let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");if(sel){sel.innerHTML="";CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);sel.appendChild(o);});}if(f){f.innerHTML="";let o0=document.createElement("option");o0.value="";o0.textContent=tr("cat_all");f.appendChild(o0);CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);f.appendChild(o);});}let fr=document.getElementById("filterRow");if(fr){fr.innerHTML='<button type="button" class="active" onclick="setFilter(\'\',this)">'+tr("all")+'</button>'+CATS.slice(0,7).map((c,i)=>'<button type="button" onclick="setFilter(\''+c+'\',this)">'+catName(i)+'</button>').join("");}let g=document.getElementById("catGrid");if(g){g.innerHTML="";CATS.forEach((c,i)=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<img src='"+CAT_IMGS[c]+"' style='width:100%;height:88px;object-fit:cover;border-radius:14px;margin-bottom:8px'><b style='font-size:13px'>"+catName(i)+"</b><p class='small'>"+n+" "+tr("projects")+"</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showSection("projects");renderFeed();};g.appendChild(d);});}let st=document.getElementById("stories");if(st){st.innerHTML=CATS.map((c,i)=>{let n=projects.filter(p=>p.category===c).length;return "<div class='story' onclick='openStory("+i+")'><img src='"+CAT_IMGS[c]+"'><div class='dot'>"+catName(i)[0]+"</div><div class='bg'><span>"+catName(i)+"</span><span>"+n+" "+tr("projects")+"</span></div></div>";}).join("");}}catch(e){}}
 function openStory(i){storyIndex=i;renderStory();document.getElementById("storyViewer").classList.add("show");startStoryTimer();}
 function renderStory(){let c=CATS[storyIndex];let n=projects.filter(p=>p.category===c).length;document.getElementById("storyImg").src=CAT_IMGS[c];document.getElementById("storyProgress").innerHTML=CATS.map((_,idx)=>"<div><i style='width:"+(idx<storyIndex?100:idx===storyIndex?50:0)+"%'></i></div>").join("");document.getElementById("storyTitle").textContent=catName(storyIndex);document.getElementById("storyDesc").textContent=CAT_DESC_AR[storyIndex]||"";document.getElementById("storyCount").textContent=n+" "+tr("projects");document.getElementById("storyUser").textContent="Mchrou3i • "+catName(storyIndex);}
 function startStoryTimer(){clearTimeout(storyTimer);storyTimer=setTimeout(()=>{if(storyIndex<CATS.length-1){storyIndex++;renderStory();startStoryTimer();}else closeStory();},4000);}
@@ -392,18 +400,18 @@ function catLabel(cat){let i=CATS.indexOf(cat);return i>=0?catName(i):cat;}
 function isVideoSrc(src){return typeof src==="string" && (src.indexOf("data:video")==0 || src.indexOf(".mp4")>-1);}
 function postCard(p){let liked=likes.indexOf(p.id)>-1;let cmt=(comments[p.id]||[]).length;let img=p.image||CAT_IMGS[p.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(p.image);let fav=favs.indexOf(p.id)>-1;return '<div class="card"><div class="post-head"><div class="avatar">'+escapeHtml((p.owner_name||"م")[0])+'</div><div><b>'+escapeHtml(p.owner_name||"مستخدم")+'</b><span>'+escapeHtml(p.city||"")+' • '+catLabel(p.category||"")+'</span></div><span class="pill" style="margin-inline-start:auto">'+tr("project_label")+'</span></div><div class="post-text"><b>'+escapeHtml(p.title||"")+'</b><br>'+escapeHtml((p.description||"").slice(0,200))+'</div>'+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img class="post-img" src="'+img+'" onerror="this.src=\'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80\'">')+'<div class="small">'+(liked?1:0)+' '+tr("likes")+' • '+cmt+' '+tr("comments_count")+'</div><div class="post-actions"><button type="button" class="'+(liked?"liked":"")+'" onclick="toggleLike(\''+p.id+'\')">♥ '+(liked?tr("liked"):tr("like"))+'</button><button type="button" onclick="openPost(\''+p.id+'\')">💬 '+tr("comment")+'</button><button type="button" onclick="toggleFav(\''+p.id+'\')">'+(fav?"♥ "+tr("saved"):"♡ "+tr("save_btn"))+'</button><button type="button" onclick="openPost(\''+p.id+'\')">↗ '+tr("view")+'</button></div></div>';}
 function renderFeed(){try{let q=(document.getElementById("searchP").value||"").toLowerCase();let cat=(document.getElementById("filterCat")&&document.getElementById("filterCat").value)||curFilter;let list=projects.filter(p=>(!cat||p.category===cat)&&(!q||(p.title||"").toLowerCase().indexOf(q)>-1));let feedEl=document.getElementById("feed");if(feedEl)feedEl.innerHTML=list.length?list.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"<br>"+tr("be_first")+"</p><br><button type='button' class='btn' onclick='openComposer()'>"+tr("first_project")+"</button></div>";let pl=document.getElementById("projectList");if(pl)pl.innerHTML=feedEl?feedEl.innerHTML:"";renderFavs();}catch(e){}}
-function renderReels(){try{let data=reels.length?reels:DEFAULT_REELS;let row=document.getElementById("reelsRow");if(row)row.innerHTML=data.slice(0,5).map((r,i)=>"<div class='reel' onclick='showSection(\"reels\")'><video muted loop autoplay playsinline src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' poster='"+(r.img||CAT_IMGS["خدمات"])+"'></video><div class='rt'><b>"+escapeHtml(r.title)+"</b><br><span>"+escapeHtml(r.user||"")+"</span></div></div>").join("");let list=document.getElementById("reelsList");if(list)list.innerHTML=data.map((r,i)=>"<div class='card'><div class='post-head'><div class='avatar'>▶</div><div><b>"+escapeHtml(r.title)+"</b><span>Reel • "+escapeHtml(r.user||"")+"</span></div></div><div class='video-box'><video controls poster='"+(r.img||CAT_IMGS["خدمات"])+"'><source src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' type='video/mp4'></video></div><p style='font-size:12px'>"+escapeHtml(r.desc||"")+"</p></div>").join("");}catch(e){}}
+function renderReels(){try{let data=reels.length?reels:DEFAULT_REELS;let row=document.getElementById("reelsRow");if(row)row.innerHTML=data.slice(0,5).map((r,i)=>"<div class='reel' onclick='showSection(\"reels\")'><video muted loop autoplay playsinline src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' poster='"+(r.img||CAT_IMGS["خدمات"])+"'></video><div class='rt'><b>"+escapeHtml(r.title)+"</b><br><span>"+escapeHtml(r.user||"")+"</span></div></div>").join("");let list=document.getElementById("reelsList");if(list)list.innerHTML=data.map((r,i)=>"<div class='card'><div class='post-head'><div class='avatar'>▶</div><div><b>"+escapeHtml(r.title)+"</b><span>Reel • "+escapeHtml(r.user||"")+"</span></div></div><div class='video-box'><video controls poster='"+(r.img||CAT_IMGS["خدمات"])+"'><source src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' type='video/mp4'></video></div><p style='font-size:12.5px;margin-top:8px'>"+escapeHtml(r.desc||"")+"</p></div>").join("");}catch(e){}}
 function addReel(){let t=document.getElementById("reelTitle").value.trim();let v=selectedReelVideo||REEL_VIDEOS[Math.floor(Math.random()*REEL_VIDEOS.length)];let d=document.getElementById("reelDesc").value.trim();if(!t)return alert("كتب عنوان الريل");reels.unshift({title:t,desc:d,user:currentUser?currentUser.name:"ضيف",video:v,img:CAT_IMGS["خدمات"]});safeSet("mch_reels",JSON.stringify(reels));selectedReelVideo="";document.getElementById("reelPreview").style.display="none";renderReels();alert("تم نشر الريل ✅");}
-function renderGroups(){try{let el=document.getElementById("groupsList");if(!el)return;el.innerHTML=CATS.map((c,i)=>"<div class='card'><img src='"+CAT_IMGS[c]+"' style='width:100%;height:90px;object-fit:cover;border-radius:8px;margin-bottom:6px'><div class='post-head'><div class='avatar'>"+catName(i)[0]+"</div><div><b>"+tr("group_label")+" "+catName(i)+"</b><span>"+projects.filter(p=>p.category===c).length+" "+tr("projects")+"</span></div></div><p class='small'>"+(CAT_DESC_AR[i]||"")+"</p><br><button type='button' class='btn out' onclick=\"document.getElementById('filterCat').value='"+c+"';showSection('projects');renderFeed()\">"+tr("enter_group")+"</button></div>").join("");}catch(e){}}
+function renderGroups(){try{let el=document.getElementById("groupsList");if(!el)return;el.innerHTML=CATS.map((c,i)=>"<div class='card'><img src='"+CAT_IMGS[c]+"' style='width:100%;height:100px;object-fit:cover;border-radius:14px;margin-bottom:8px'><div class='post-head'><div class='avatar'>"+catName(i)[0]+"</div><div><b>"+tr("group_label")+" "+catName(i)+"</b><span>"+projects.filter(p=>p.category===c).length+" "+tr("projects")+"</span></div></div><p class='small'>"+(CAT_DESC_AR[i]||"")+"</p><br><button type='button' class='btn out' onclick=\"document.getElementById('filterCat').value='"+c+"';showSection('projects');renderFeed()\">"+tr("enter_group")+"</button></div>").join("");}catch(e){}}
 function renderMarket(){try{let el=document.getElementById("marketList");if(!el)return;el.innerHTML=projects.length?projects.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("market_empty")+"</p></div>";}catch(e){}}
-function renderInventions(){try{let el=document.getElementById("invList");if(!el)return;el.innerHTML=inventions.length?inventions.map(i=>'<div class="card"><img src="'+CAT_IMGS["تكنولوجيا واختراعات"]+'" style="width:100%;height:90px;object-fit:cover;border-radius:8px;margin-bottom:6px"><div class="post-head"><div class="avatar">💡</div><div><b>'+escapeHtml(i.title||"")+'</b><span>'+tr("invention")+'</span></div></div><p style="font-size:12px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_inv")+"</p></div>";}catch(e){}}
+function renderInventions(){try{let el=document.getElementById("invList");if(!el)return;el.innerHTML=inventions.length?inventions.map(i=>'<div class="card"><img src="'+CAT_IMGS["تكنولوجيا واختراعات"]+'" style="width:100%;height:100px;object-fit:cover;border-radius:14px;margin-bottom:8px"><div class="post-head"><div class="avatar">💡</div><div><b>'+escapeHtml(i.title||"")+'</b><span>'+tr("invention")+'</span></div></div><p style="font-size:12.5px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_inv")+"</p></div>";}catch(e){}}
 function addInvention(){let t=document.getElementById("invTitle").value.trim();let d=document.getElementById("invDesc").value.trim();if(!t)return alert("كتب عنوان");inventions.unshift({id:"inv"+Date.now(),title:t,description:d});safeSet("mch_inventions",JSON.stringify(inventions));document.getElementById("invTitle").value="";document.getElementById("invDesc").value="";renderInventions();alert("تم نشر الاختراع ✅");}
 function renderContracts(){try{let el=document.getElementById("contractList");if(!el)return;el.innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+'</h3><p class="small">'+escapeHtml(c.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_contract")+"</p></div>";}catch(e){}}
 function addProject(){let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();let img=selectedProjectMedia||"";if(!t||!d)return alert("كمل الاسم والوصف");let newP={id:"local"+Date.now(),title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف",image:img};projects.unshift(newP);safeSet("mch_projects",JSON.stringify(projects));syncToServer("projects",{title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"",image:img});document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";selectedProjectMedia="";document.getElementById("pPreview").style.display="none";closeComposer();loadData();showSection("home");alert("تم نشر مشروعك ✅");}
 function toggleLike(id){if(likes.indexOf(id)>-1)likes=likes.filter(x=>x!==id);else likes.push(id);safeSet("mch_likes",JSON.stringify(likes));syncToServer("likes",{project_id:String(id),user_email:currentUser?currentUser.email:""});renderFeed();}
 function toggleFav(id){if(favs.indexOf(id)>-1)favs=favs.filter(x=>x!==id);else favs.push(id);safeSet("mch_favs",JSON.stringify(favs));renderFeed();}
 function renderFavs(){try{let list=projects.filter(p=>favs.indexOf(p.id)>-1);let el=document.getElementById("favList");if(el)el.innerHTML=list.length?list.map(postCard).join(""):"<p class='small'>"+tr("no_fav")+"</p>";}catch(e){}}
-function openPost(id){currentPost=null;for(var i=0;i<projects.length;i++){if(String(projects[i].id)===String(id)){currentPost=projects[i];break;}}if(!currentPost)return;let img=currentPost.image||CAT_IMGS[currentPost.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(currentPost.image);document.getElementById("postDetail").innerHTML="<div class='post-head'><div class='avatar'>"+escapeHtml((currentPost.owner_name||"م")[0])+"</div><div><b>"+escapeHtml(currentPost.owner_name||"")+"</b><span>"+catLabel(currentPost.category||"")+" • "+escapeHtml(currentPost.city||"")+"</span></div></div>"+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img src="'+img+'" style="width:100%;height:130px;object-fit:cover;border-radius:8px;margin-bottom:6px">')+"<h2 style='font-size:14px'>"+escapeHtml(currentPost.title)+"</h2><p style='line-height:1.5;margin-top:6px;font-size:12px'>"+escapeHtml(currentPost.description||"")+"</p>";renderComments();document.getElementById("postModal").classList.add("show");}
+function openPost(id){currentPost=null;for(var i=0;i<projects.length;i++){if(String(projects[i].id)===String(id)){currentPost=projects[i];break;}}if(!currentPost)return;let img=currentPost.image||CAT_IMGS[currentPost.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(currentPost.image);document.getElementById("postDetail").innerHTML="<div class='post-head'><div class='avatar'>"+escapeHtml((currentPost.owner_name||"م")[0])+"</div><div><b>"+escapeHtml(currentPost.owner_name||"")+"</b><span>"+catLabel(currentPost.category||"")+" • "+escapeHtml(currentPost.city||"")+"</span></div></div>"+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img src="'+img+'" style="width:100%;height:160px;object-fit:cover;border-radius:14px;margin:8px 0">')+"<h2 style='font-size:15px'>"+escapeHtml(currentPost.title)+"</h2><p style='line-height:1.6;margin-top:6px;font-size:13px'>"+escapeHtml(currentPost.description||"")+"</p>";renderComments();document.getElementById("postModal").classList.add("show");}
 function renderComments(){let list=comments[currentPost.id]||[];document.getElementById("commentList").innerHTML=list.length?list.map(c=>"<div class='comment'><b>"+escapeHtml(c.user)+"</b><br>"+escapeHtml(c.text)+"</div>").join(""):"<p class='small'>"+tr("no_comments")+"</p>";}
 function addComment(){let v=document.getElementById("commentInput").value.trim();if(!v||!currentPost)return;if(!comments[currentPost.id])comments[currentPost.id]=[];comments[currentPost.id].push({user:currentUser?currentUser.name:"ضيف",text:v});safeSet("mch_comments",JSON.stringify(comments));document.getElementById("commentInput").value="";renderComments();renderFeed();}
 function addContract(){let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();if(!t||!d)return alert("كمل العنوان");let nc={id:"c"+Date.now(),title:t,description:d,owner_email:currentUser?currentUser.email:""};contracts.unshift(nc);safeSet("mch_contracts",JSON.stringify(contracts));loadData();alert("تم إنشاء الاتفاق ✅");}
@@ -473,7 +481,7 @@ document.getElementById("pubTitle").value="";document.getElementById("pubDesc").
 renderProfile();renderFeed();renderReels();
 alert("تم النشر ✅");
 }
-function loadAdmin(){try{let el=document.getElementById("adminList");if(!el)return;el.innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button type="button" class="btn" style="width:auto;padding:6px 10px;margin-top:6px" onclick="deleteProj(\''+p.id+'\')">'+tr("delete")+'</button></div>').join("")||tr("no_projects");let sup=document.getElementById("adminSupport");if(sup)sup.innerHTML=supportMsgs.map(s=>'<div class="card"><b>'+escapeHtml(s.name)+'</b><p class="small">'+escapeHtml(s.message)+'</p></div>').join("")||"لا توجد رسائل";}catch(e){}}
+function loadAdmin(){try{let el=document.getElementById("adminList");if(!el)return;el.innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button type="button" class="btn" style="width:auto;padding:8px 14px;margin-top:8px" onclick="deleteProj(\''+p.id+'\')">'+tr("delete")+'</button></div>').join("")||tr("no_projects");let sup=document.getElementById("adminSupport");if(sup)sup.innerHTML=supportMsgs.map(s=>'<div class="card"><b>'+escapeHtml(s.name)+'</b><p class="small">'+escapeHtml(s.message)+'</p></div>').join("")||"لا توجد رسائل";}catch(e){}}
 function deleteProj(id){if(!confirm("حذف؟"))return;projects=projects.filter(p=>String(p.id)!==String(id));safeSet("mch_projects",JSON.stringify(projects));loadData();loadAdmin();}
 function saveLimits(){alert("تم ✅");}
 var _logo=document.getElementById("logoBtn");if(_logo)_logo.addEventListener("click",()=>{clicks++;if(clicks>=5){clicks=0;document.getElementById("pinModal").classList.add("show");}setTimeout(()=>clicks=0,2000);});
