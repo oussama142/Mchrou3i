@@ -3,282 +3,209 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
-<title>Mchrou3i PRO - v1009</title>
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Cairo:wght@600;700;800;900&display=swap" rel="stylesheet">
+<title>Mchrou3i PRO - v1013</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;600;700;800;900&family=Inter:wght@600;700;800;900&display=swap" rel="stylesheet">
 <style>
-:root{--emerald:#0B3D2E;--emerald2:#0E5A43;--gold:#C9A227;--gold2:#E8C84A;--bg:#F6F7F9;--card:#fff;--line:#EDEEF2;--mut:#6B7280;--txt:#0F1115;--radius:20px}
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo','Inter',system-ui,Arial}
-body{background:var(--bg);color:var(--txt);font-size:13px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
-a{color:inherit}
-/* ===== HEADER PRO ===== */
-header{height:64px;background:rgba(255,255,255,.92);backdrop-filter:blur(16px);display:flex;align-items:center;gap:10px;padding:0 14px;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line)}
-.logo{width:44px;height:44px;min-width:44px;border-radius:14px;background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(11,61,46,.25);cursor:pointer;position:relative}
-.logo b{font-size:20px;line-height:1;letter-spacing:-1px}.logo b i{color:var(--gold2);font-style:normal}.logo small{font-size:5px;letter-spacing:.8px;color:#E8C84A;font-weight:800}
-.brand-top{line-height:1}.brand-top b{font-size:18px;font-weight:900;letter-spacing:-.3px}.brand-top b i{color:var(--gold);font-style:normal}.brand-top span{font-size:8px;letter-spacing:2.2px;color:var(--mut);font-weight:800;display:block;margin-top:2px}
-.search{flex:1;background:#F1F2F4;border:1px solid transparent;border-radius:999px;padding:11px 14px;font-size:12.5px;min-width:0;outline:none;font-weight:600}
-.search:focus{background:#fff;border-color:#E5E7EB;box-shadow:0 0 0 4px rgba(11,61,46,.06)}
-.avatar-btn{width:40px;height:40px;min-width:40px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;border:2px solid #fff;box-shadow:0 4px 12px rgba(0,0,0,.15);font-weight:900;font-size:14px;cursor:pointer;overflow:hidden}
+:root{--emerald:#0B3D2E;--emerald2:#0E5A43;--gold:#C9A227;--gold2:#E8C84A;--bg:#F0F2F5;--card:#fff;--line:#E4E6EB;--mut:#65676B;--txt:#050505;--blue:#1877F2}
+*{box-sizing:border-box;margin:0;padding:0;font-family:'Cairo','Inter',system-ui,-apple-system}
+body{background:var(--bg);color:var(--txt);font-size:13.5px;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+header{height:60px;background:#fff;display:flex;align-items:center;gap:10px;padding:0 14px;position:sticky;top:0;z-index:40;border-bottom:1px solid var(--line);box-shadow:0 1px 8px rgba(0,0,0,.06)}
+.logo{width:44px;height:44px;min-width:44px;border-radius:12px;background:linear-gradient(145deg,#0E5A43,#071F18);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 6px 14px rgba(11,61,46,.28),inset 0 1px 0 rgba(255,255,255,.35);cursor:pointer}
+.logo b{font-size:20px;line-height:1;letter-spacing:-.5px}.logo b i{color:var(--gold2);font-style:normal}.logo small{font-size:4.5px;letter-spacing:.9px;color:#F2D85C;font-weight:800;margin-top:1px}
+.brand-top{line-height:1.1}.brand-top b{font-size:17px;font-weight:900;letter-spacing:-.3px}.brand-top b i{color:var(--gold);font-style:normal}.brand-top span{font-size:7.5px;letter-spacing:2px;color:var(--mut);font-weight:800;display:flex;align-items:center;gap:4px;margin-top:2px}.pro-badge{background:#0B3D2E;color:#fff;font-size:7px;padding:2px 5px;border-radius:5px;letter-spacing:.5px}
+.search{flex:1;background:#F0F2F5;border:0;border-radius:999px;padding:10px 14px;font-size:12.5px;min-width:0;outline:none;font-weight:600;color:#050505}
+.search::placeholder{color:#65676B}
+.avatar-btn{width:38px;height:38px;min-width:38px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;border:0;font-weight:900;cursor:pointer;overflow:hidden;box-shadow:0 2px 8px rgba(0,0,0,.15)}
 .avatar-btn img{width:100%;height:100%;object-fit:cover}
-/* ===== LANG - صغير وأنيق ===== */
-.lang-row{display:flex;align-items:center;gap:8px;padding:10px 14px 2px;max-width:480px;margin:auto}
-.lang-row span{font-size:11px;font-weight:800;color:var(--mut)}
-.lang-pills{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;box-shadow:0 2px 8px rgba(0,0,0,.03)}
-.lang-pills button{border:0;background:transparent;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800;cursor:pointer;color:var(--mut)}
-.lang-pills button.active{background:#0F1115;color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.18)}
-.layout{max-width:480px;margin:auto;padding:10px 12px 100px}
-/* ===== MENU PRO ===== */
-.menu-pro{background:#fff;border:1px solid var(--line);border-radius:22px;padding:12px 8px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0;box-shadow:0 4px 20px rgba(0,0,0,.04)}
-.menu-pro button{border:0;background:transparent;border-radius:16px;padding:10px 2px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:7px;transition:.15s}
-.menu-pro button:active{transform:scale(.96);background:#F8FAFC}
-.menu-pro .ic{width:44px;height:44px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:19px;box-shadow:inset 0 0 0 1px rgba(0,0,0,.03)}
-.menu-pro small{font-size:10.5px;font-weight:800;line-height:1;color:#1F2937}
-/* ===== HERO PRO ===== */
-.hero{border-radius:24px;overflow:hidden;position:relative;margin:12px 0;color:#fff;box-shadow:0 12px 30px rgba(11,61,46,.25)}
-.hero img{width:100%;height:150px;object-fit:cover;display:block}
-.hero .txt{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 20%,rgba(5,20,15,.92));display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
-.hero h2{font-size:17px;font-weight:900;line-height:1.3}.hero p{font-size:12px;opacity:.85;margin-top:3px}
-.hero button{background:#fff;color:#111;border:0;padding:10px 16px;border-radius:999px;font-weight:900;margin-top:10px;width:fit-content;font-size:12px;cursor:pointer;box-shadow:0 6px 16px rgba(0,0,0,.25)}
-.filter-row{display:flex;gap:6px;overflow-x:auto;padding:6px 0 10px;scrollbar-width:none}
-.filter-row::-webkit-scrollbar{display:none}
-.filter-row button{white-space:nowrap;border:1px solid var(--line);background:#fff;padding:9px 15px;border-radius:999px;font-weight:800;font-size:12px;cursor:pointer;box-shadow:0 1px 4px rgba(0,0,0,.03)}
-.filter-row button.active{background:#0F1115;color:#fff;border-color:#0F1115}
-.stories{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}
-.stories::-webkit-scrollbar{display:none}
-.story{min-width:76px;height:118px;border-radius:18px;position:relative;overflow:hidden;cursor:pointer;flex-shrink:0;border:2px solid #fff;box-shadow:0 6px 16px rgba(0,0,0,.12)}
-.story img{width:100%;height:100%;object-fit:cover}
-.story .bg{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000C);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;color:#fff;font-weight:800;font-size:11px}
+.lang-row{display:flex;align-items:center;gap:8px;padding:10px 14px 0;max-width:500px;margin:auto}
+.lang-row span{font-size:11px;color:var(--mut);font-weight:700}
+.lang-pills{display:flex;background:#fff;border:1px solid var(--line);border-radius:999px;padding:3px;gap:2px;box-shadow:0 1px 4px rgba(0,0,0,.04)}
+.lang-pills button{border:0;background:transparent;padding:6px 11px;border-radius:999px;font-size:11px;font-weight:800;cursor:pointer;color:var(--mut)}
+.lang-pills button.active{background:#050505;color:#fff}
+.layout{max-width:500px;margin:auto;padding:10px 12px 110px}
+.menu-pro{background:#fff;border:1px solid var(--line);border-radius:16px;padding:12px 8px;display:grid;grid-template-columns:repeat(5,1fr);gap:6px;margin:10px 0;box-shadow:0 1px 4px rgba(0,0,0,.05)}
+.menu-pro button{border:0;background:transparent;border-radius:12px;padding:6px 2px 7px;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:6px}
+.menu-pro button:active{transform:scale(.96)}
+.ic3d{width:52px;height:52px;border-radius:16px;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 7px 14px rgba(0,0,0,.18),inset 0 1px 0 rgba(255,255,255,.55),inset 0 -3px 5px rgba(0,0,0,.18)}
+.ic3d::after{content:"";position:absolute;top:5px;left:8px;right:20px;height:10px;background:linear-gradient(90deg,rgba(255,255,255,.65),transparent);border-radius:10px}
+.ic3d svg{width:26px;height:26px;filter:drop-shadow(0 1.5px 1.5px rgba(0,0,0,.22))}
+.menu-pro small{font-size:10.5px;font-weight:800;color:#050505}
+.logo-home{background:linear-gradient(145deg,#60A5FA,#1E40AF)}.logo-reels{background:linear-gradient(145deg,#F472B6,#9D174D)}.logo-projects{background:linear-gradient(145deg,#34D399,#065F46)}.logo-groups{background:linear-gradient(145deg,#A78BFA,#5B21B6)}.logo-fav{background:linear-gradient(145deg,#FB7185,#9F1239)}.logo-cat{background:linear-gradient(145deg,#FBBF24,#92400E)}.logo-inv{background:linear-gradient(145deg,#FDE047,#CA8A04)}.logo-market{background:linear-gradient(145deg,#FB923C,#9A3412)}.logo-contract{background:linear-gradient(145deg,#94A3B8,#1E293B)}.logo-support{background:linear-gradient(145deg,#2DD4BF,#0F766E)}
+.hero{border-radius:16px;overflow:hidden;position:relative;margin:10px 0;color:#fff;box-shadow:0 4px 16px rgba(0,0,0,.12)}
+.hero img{width:100%;height:148px;object-fit:cover;display:block}
+.hero .txt{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05),rgba(5,20,15,.92));display:flex;flex-direction:column;justify-content:flex-end;padding:16px}
+.hero h2{font-size:17px;font-weight:900;line-height:1.3}.hero p{font-size:12px;opacity:.9;margin-top:3px}
+.hero button{background:#fff;color:#111;border:0;padding:9px 16px;border-radius:999px;font-weight:900;margin-top:10px;width:fit-content;font-size:12px;cursor:pointer;box-shadow:0 4px 12px rgba(0,0,0,.2)}
+.filter-row{display:flex;gap:6px;overflow-x:auto;padding:4px 0 10px;scrollbar-width:none}.filter-row::-webkit-scrollbar{display:none}
+.filter-row button{white-space:nowrap;border:1px solid var(--line);background:#fff;padding:8px 14px;border-radius:999px;font-weight:800;font-size:12px;cursor:pointer;color:#050505}
+.filter-row button.active{background:#050505;color:#fff;border-color:#050505}
+.stories{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none}.stories::-webkit-scrollbar{display:none}
+.story{min-width:78px;height:120px;border-radius:14px;position:relative;overflow:hidden;flex-shrink:0;border:1px solid var(--line);cursor:pointer;box-shadow:0 2px 8px rgba(0,0,0,.08)}
+.story img{width:100%;height:100%;object-fit:cover}.story .bg{position:absolute;inset:0;background:linear-gradient(180deg,transparent,#000C);display:flex;flex-direction:column;justify-content:flex-end;padding:8px;color:#fff;font-weight:800;font-size:11px}
 .story .dot{position:absolute;top:6px;right:6px;width:28px;height:28px;border-radius:50%;border:2px solid #fff;background:linear-gradient(135deg,#0B3D2E,#C9A227);display:flex;align-items:center;justify-content:center;font-weight:900;color:#fff;font-size:12px}
-/* ===== CARD PRO ===== */
-.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:14px;margin-bottom:10px;box-shadow:0 4px 18px rgba(15,17,21,.04)}
-.card h3{font-size:14px;font-weight:900}.card h2{font-size:15px;font-weight:900}
-.card img.post-img{width:100%;height:180px;object-fit:cover;border-radius:16px;margin:10px 0;display:block}
+/* PRO CARD */
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px;margin-bottom:10px;box-shadow:0 1px 3px rgba(0,0,0,.06)}
+.card h3{font-size:14px;font-weight:900;letter-spacing:-.2px}.card h2{font-size:15px;font-weight:900;letter-spacing:-.2px}
+.card img.post-img{width:100%;height:190px;object-fit:cover;border-radius:12px;margin:10px 0;display:block;cursor:pointer}
 .composer{display:flex;gap:9px;align-items:center}
-.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;font-size:13px;overflow:hidden;border:2px solid #fff;box-shadow:0 3px 10px rgba(0,0,0,.1)}
+.avatar{width:38px;height:38px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:900;flex-shrink:0;overflow:hidden;border:0;box-shadow:0 2px 6px rgba(0,0,0,.12)}
 .avatar img{width:100%;height:100%;object-fit:cover}
-.composer input{flex:1;background:#F1F2F4;border:0;border-radius:999px;padding:12px 14px;cursor:pointer;font-size:12.5px;min-width:0;font-weight:600}
+.composer input{flex:1;background:#F0F2F5;border:0;border-radius:999px;padding:11px 14px;cursor:pointer;font-size:12.5px;min-width:0;font-weight:600}
 .composer-btns{display:flex;gap:6px;margin-top:10px;border-top:1px solid var(--line);padding-top:10px}
-.composer-btns button{flex:1;border:0;background:#F8FAFC;padding:10px 2px;border-radius:12px;cursor:pointer;font-weight:800;font-size:11.5px;display:flex;align-items:center;justify-content:center;gap:5px}
-.reels-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}
-.reels-row::-webkit-scrollbar{display:none}
-.reel{min-width:112px;height:168px;border-radius:18px;overflow:hidden;position:relative;flex-shrink:0;background:#000;cursor:pointer;box-shadow:0 8px 18px rgba(0,0,0,.18)}
-.reel video{width:100%;height:100%;object-fit:cover}
-.reel .rt{position:absolute;bottom:0;left:0;right:0;padding:10px;background:linear-gradient(180deg,transparent,#000D);color:#fff;font-size:11px;font-weight:700}
-.post-head{display:flex;gap:8px;align-items:center}
-.post-head b{font-size:13px}.post-head span{font-size:11px;color:var(--mut);display:block}
-.post-text{line-height:1.6;font-size:13px;margin:8px 0}
-.post-actions{display:flex;border-top:1px solid var(--line);padding-top:6px}
-.post-actions button{flex:1;border:0;background:none;padding:9px;border-radius:10px;cursor:pointer;font-weight:800;color:var(--mut);font-size:12px}
+.composer-btns button{flex:1;border:0;background:#fff;padding:9px 2px;border-radius:10px;cursor:pointer;font-weight:800;font-size:11.5px;color:#050505}
+.reels-row{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;scrollbar-width:none}.reels-row::-webkit-scrollbar{display:none}
+.reel{min-width:112px;height:168px;border-radius:14px;overflow:hidden;position:relative;flex-shrink:0;background:#000;cursor:pointer}
+.reel video{width:100%;height:100%;object-fit:cover}.reel .rt{position:absolute;bottom:0;left:0;right:0;padding:10px;background:linear-gradient(180deg,transparent,#000D);color:#fff;font-size:11px;font-weight:700}
+.post-head{display:flex;gap:9px;align-items:flex-start}.post-head b{font-size:13.5px;display:flex;align-items:center;gap:4px}.verified{width:15px;height:15px;min-width:15px;border-radius:50%;background:#1877F2;color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:9px;font-weight:900}.post-head span{font-size:11.5px;color:var(--mut);display:block;margin-top:1px;font-weight:600}
+.post-head .time{font-size:11px;color:var(--mut)}
+.post-text{line-height:1.6;font-size:13.5px;margin:9px 0;color:#050505}
+.post-text b{font-size:14px}
+.stats-bar{display:flex;justify-content:space-between;align-items:center;padding:9px 2px;font-size:12px;color:var(--mut);font-weight:600}
+.stats-bar b{color:#050505}
+.stats-bar .left{display:flex;gap:12px;align-items:center}
+.stats-bar .heart-mini{width:19px;height:19px;border-radius:50%;background:#FEE2E2;display:inline-flex;align-items:center;justify-content:center;font-size:11px}
+.stats-bar .views{color:var(--mut);font-size:11.5px}
+.post-actions{display:flex;border-top:1px solid var(--line);padding-top:6px;gap:4px}
+.post-actions button{flex:1;border:0;background:transparent;padding:10px 2px;border-radius:10px;cursor:pointer;font-weight:800;color:#65676B;font-size:12.5px;display:flex;align-items:center;justify-content:center;gap:5px;transition:.15s}
+.post-actions button:hover{background:#F0F2F5}
 .post-actions button.liked{color:#E11D48}
-input,textarea,select{width:100%;padding:12px 13px;border:1.5px solid #E5E7EB;border-radius:14px;margin:6px 0;font-size:13px;outline:none;background:#fff;font-weight:600}
-input:focus,textarea:focus,select:focus{border-color:#0B3D2E;box-shadow:0 0 0 4px rgba(11,61,46,.07)}
-.btn{background:#0F1115;color:#fff;border:0;padding:13px;border-radius:999px;font-weight:900;width:100%;cursor:pointer;font-size:13px;box-shadow:0 8px 18px rgba(15,17,21,.18)}
-.btn.green{background:linear-gradient(135deg,#0B3D2E,#0E5A43)}.btn.gold{background:linear-gradient(135deg,#C9A227,#E8C84A);color:#111}.btn.out{background:#F1F2F4;color:#111;box-shadow:none}
-.small{font-size:12px;color:var(--mut);line-height:1.6}
-.pill{background:#F1F2F4;padding:5px 9px;border-radius:999px;font-size:10.5px;font-weight:800}
-.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);display:none;align-items:flex-end;justify-content:center;z-index:50}
-.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:480px;border-radius:24px 24px 0 0;padding:16px;max-height:92vh;overflow:auto}
-.comment{background:#F8FAFC;border-radius:14px;padding:8px 10px;margin:5px 0;font-size:12px}
-.story-viewer{position:fixed;inset:0;background:#000;display:none;z-index:100;flex-direction:column}
-.story-viewer.show{display:flex}.story-viewer img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
+.post-actions button.shared{color:#065F46}
+.post-actions button.active-c{color:#1877F2}
+.comments-box{background:#F0F2F5;border-radius:12px;padding:8px;margin-top:8px}
+.comments-box .c-item{display:flex;gap:7px;margin:6px 0;align-items:flex-start}
+.comments-box .c-av{width:28px;height:28px;min-width:28px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:900}
+.comments-box .c-bubble{background:#fff;border:1px solid #E4E6EB;border-radius:12px;padding:7px 10px;font-size:12.5px;line-height:1.5;flex:1}
+.comments-box .c-bubble b{font-size:11.5px;display:block;color:#050505}
+.comment-input-row{display:flex;gap:6px;margin-top:8px;align-items:center}
+.comment-input-row input{flex:1;background:#fff;border:1px solid #E4E6EB;border-radius:999px;padding:9px 12px;font-size:12.5px;outline:none}
+.comment-input-row button{border:0;background:#050505;color:#fff;border-radius:999px;padding:9px 14px;font-weight:900;font-size:12px;cursor:pointer;white-space:nowrap}
+.share-sheet{display:none;position:fixed;inset:0;background:rgba(0,0,0,.55);z-index:99;align-items:flex-end;justify-content:center}
+.share-sheet.show{display:flex}
+.share-sheet>div{background:#fff;width:100%;max-width:500px;border-radius:20px 20px 0 0;padding:16px 16px 22px}
+.share-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0;text-align:center}
+.share-grid button{border:0;background:#F0F2F5;border-radius:14px;padding:12px 2px;cursor:pointer;font-weight:800;font-size:11px;color:#050505}
+.share-grid span{font-size:22px;display:block;margin-bottom:4px}
+input,textarea,select{width:100%;padding:12px 13px;border:1.5px solid #E4E6EB;border-radius:12px;margin:6px 0;font-size:13px;outline:none;background:#fff;font-weight:600}
+input:focus,textarea:focus,select:focus{border-color:#0B3D2E}
+.btn{background:#050505;color:#fff;border:0;padding:13px;border-radius:999px;font-weight:900;width:100%;cursor:pointer;font-size:13px;box-shadow:0 4px 12px rgba(0,0,0,.12)}
+.btn.green{background:linear-gradient(135deg,#0B3D2E,#0E5A43)}.btn.gold{background:linear-gradient(135deg,#C9A227,#E8C84A);color:#111}.btn.out{background:#F0F2F5;color:#111;box-shadow:none}
+.small{font-size:12px;color:var(--mut);line-height:1.6}.pill{background:#F0F2F5;padding:5px 9px;border-radius:999px;font-size:10.5px;font-weight:800;color:#050505}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:flex-end;justify-content:center;z-index:50}.modal.show{display:flex}.modal>div{background:#fff;width:100%;max-width:500px;border-radius:20px 20px 0 0;padding:16px;max-height:92vh;overflow:auto}
+.comment{background:#fff;border-radius:12px;padding:8px 10px;margin:5px 0;font-size:12px;border:1px solid #E4E6EB}
+.story-viewer{position:fixed;inset:0;background:#000;display:none;z-index:100;flex-direction:column}.story-viewer.show{display:flex}.story-viewer img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0}
 .story-progress{display:flex;gap:4px;padding:12px;position:relative;z-index:2}.story-progress div{flex:1;height:3px;background:rgba(255,255,255,.3);border-radius:10px;overflow:hidden}.story-progress div i{display:block;height:100%;background:#fff;width:0%}
 .story-content{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;color:#fff;padding:16px;text-align:center;position:relative;z-index:2;background:linear-gradient(180deg,transparent,#000D)}
 .story-nav{display:flex;gap:8px;padding:12px;position:relative;z-index:2}.story-nav button{background:#fff;border:0;padding:11px;border-radius:999px;font-weight:900;cursor:pointer;font-size:12px;flex:1}
-.video-box video{width:100%;border-radius:16px;background:#000;max-height:210px}
-.error-box{background:#FEF2F2;color:#B42318;padding:10px;border-radius:12px;font-size:12px;margin:8px 0;display:none;font-weight:700}
-/* ===== BOTTOM NAV PRO - زجاجي عائم ===== */
-.bottom-nav{position:fixed;bottom:12px;left:12px;right:12px;background:rgba(255,255,255,.95);backdrop-filter:blur(20px);display:flex;border:1px solid var(--line);box-shadow:0 12px 30px rgba(0,0,0,.14);z-index:30;padding:8px 6px;border-radius:24px;max-width:456px;margin:auto}
+.video-box video{width:100%;border-radius:12px;background:#000;max-height:210px}
+.error-box{background:#FEF2F2;color:#B42318;padding:10px;border-radius:10px;font-size:12px;margin:8px 0;display:none;font-weight:700}
+.bottom-nav{position:fixed;bottom:12px;left:12px;right:12px;background:rgba(255,255,255,.97);backdrop-filter:blur(20px);display:flex;border:1px solid var(--line);box-shadow:0 10px 24px rgba(0,0,0,.12);z-index:30;padding:7px 6px;border-radius:22px;max-width:476px;margin:auto}
 .bottom-nav button{flex:1;border:0;background:none;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px;font-size:10.5px;font-weight:800;color:var(--mut)}
-.bottom-nav button.active{color:#0B3D2E}.bottom-nav button .ic{font-size:21px;line-height:1}
-.bottom-nav .plus{width:52px;height:52px;border-radius:50%;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-top:-26px;border:4px solid #F6F7F9;box-shadow:0 10px 20px rgba(11,61,46,.35)}
-/* ===== AUTH PRO ===== */
+.bottom-nav button.active{color:#0B3D2E}
+.nav-ic{width:42px;height:42px;border-radius:13px;position:relative;display:flex;align-items:center;justify-content:center;box-shadow:0 5px 10px rgba(0,0,0,.16),inset 0 1px 0 rgba(255,255,255,.5)}
+.nav-ic svg{width:22px;height:22px}
+.bottom-nav .plus{width:52px;height:52px;border-radius:50%;background:linear-gradient(145deg,#E8C84A,#0B3D2E);color:#fff;display:flex;align-items:center;justify-content:center;font-size:26px;margin-top:-24px;border:4px solid #F0F2F5;box-shadow:0 8px 16px rgba(11,61,46,.3),inset 0 1px 0 rgba(255,255,255,.5)}
 .auth-wrap{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:16px;background:radial-gradient(600px 400px at 20% 0%,#0E5A43,transparent),linear-gradient(180deg,#071F18,#0B3D2E)}
-.auth-card{background:#fff;width:100%;max-width:360px;border-radius:28px;padding:20px;text-align:center;box-shadow:0 30px 60px rgba(0,0,0,.35)}
-.auth-card img{width:100%;height:110px;object-fit:cover;border-radius:18px;margin-bottom:12px}
-.auth-logo{width:68px;height:68px;border-radius:20px;background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:-52px auto 10px;border:3px solid #fff;box-shadow:0 12px 24px rgba(0,0,0,.25)}
-.auth-logo b{font-size:24px}.auth-logo b i{color:var(--gold2);font-style:normal}.auth-logo small{font-size:6px;color:#E8C84A;letter-spacing:1px}
-.tabs{display:flex;background:#F1F2F4;border-radius:999px;padding:4px;margin:12px 0}.tabs button{flex:1;border:0;padding:11px;border-radius:999px;font-weight:900;cursor:pointer;background:transparent;font-size:13px}.tabs button.active{background:#0F1115;color:#fff;box-shadow:0 4px 12px rgba(0,0,0,.2)}
-/* ===== PROFILE PRO ===== */
-.profile-card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);box-shadow:0 6px 20px rgba(0,0,0,.05)}
-.profile-cover{height:88px;background:linear-gradient(135deg,#0B3D2E,#0E5A43 55%,#C9A227);position:relative}
-.profile-top{text-align:center;padding:0 14px 14px;margin-top:-36px;position:relative}
-.profile-avatar{width:92px;height:92px;border-radius:50%;border:4px solid #fff;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:34px;font-weight:900;margin:auto;overflow:hidden;box-shadow:0 10px 24px rgba(0,0,0,.22);cursor:pointer}
+.auth-card{background:#fff;width:100%;max-width:360px;border-radius:24px;padding:20px;text-align:center;box-shadow:0 24px 48px rgba(0,0,0,.3)}
+.auth-card img{width:100%;height:110px;object-fit:cover;border-radius:16px;margin-bottom:12px}
+.auth-logo{width:66px;height:66px;border-radius:18px;background:linear-gradient(135deg,#0B3D2E,#0E5A43);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;margin:-50px auto 10px;border:3px solid #fff;box-shadow:0 10px 20px rgba(0,0,0,.22)}
+.auth-logo b{font-size:23px}.auth-logo b i{color:var(--gold2);font-style:normal}.auth-logo small{font-size:5.5px;color:#E8C84A;letter-spacing:1px}
+.tabs{display:flex;background:#F0F2F5;border-radius:999px;padding:4px;margin:12px 0}.tabs button{flex:1;border:0;padding:11px;border-radius:999px;font-weight:900;cursor:pointer;background:transparent;font-size:13px}.tabs button.active{background:#050505;color:#fff}
+.profile-card{background:#fff;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.profile-cover{height:86px;background:linear-gradient(135deg,#0B3D2E,#0E5A43 55%,#C9A227)}
+.profile-top{text-align:center;padding:0 14px 14px;margin-top:-34px;position:relative}
+.profile-avatar{width:90px;height:90px;border-radius:50%;border:4px solid #fff;background:linear-gradient(135deg,#0B3D2E,#C9A227);color:#fff;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:900;margin:auto;overflow:hidden;box-shadow:0 8px 20px rgba(0,0,0,.18);cursor:pointer}
 .profile-avatar img{width:100%;height:100%;object-fit:cover}
-.profile-name{font-size:19px;margin-top:8px;font-weight:900}
-.profile-bio{font-size:12.5px;color:var(--mut);line-height:1.6;margin-top:4px}
-.profile-infos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}
-.profile-infos span{background:#F8FAFC;border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:11.5px;font-weight:700}
-.profile-stats{display:flex;background:#F8FAFC;border:1px solid var(--line);border-radius:16px;padding:12px;margin-top:12px}
-.profile-stats div{flex:1;text-align:center}.profile-stats b{display:block;font-size:16px}.profile-stats span{font-size:10.5px;color:var(--mut);font-weight:700}
-.profile-tabs{display:flex;background:#F1F2F4;border-radius:999px;padding:4px;margin:12px 0}
-.profile-tabs button{flex:1;border:0;background:transparent;padding:10px 2px;border-radius:999px;font-size:11.5px;font-weight:900;cursor:pointer}
-.profile-tabs button.active{background:#0F1115;color:#fff}
-.publish-box{background:#F8FAFC;border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:8px}
-.publish-box .row{display:flex;gap:6px;margin-top:8px}
-.publish-box .row button{flex:1;border:0;padding:12px;border-radius:14px;font-weight:900;font-size:12px;cursor:pointer}
+.profile-name{font-size:19px;margin-top:8px;font-weight:900;display:flex;align-items:center;justify-content:center;gap:5px}.profile-bio{font-size:12.5px;color:var(--mut);line-height:1.6;margin-top:4px}
+.profile-infos{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;margin-top:10px}.profile-infos span{background:#F0F2F5;border:1px solid var(--line);padding:6px 10px;border-radius:999px;font-size:11.5px;font-weight:700;color:#050505}
+.profile-stats{display:flex;background:#F0F2F5;border:1px solid var(--line);border-radius:14px;padding:12px;margin-top:12px}.profile-stats div{flex:1;text-align:center}.profile-stats b{display:block;font-size:16px}.profile-stats span{font-size:10.5px;color:var(--mut);font-weight:700}
+.profile-tabs{display:flex;background:#F0F2F5;border-radius:999px;padding:4px;margin:12px 0}.profile-tabs button{flex:1;border:0;background:transparent;padding:10px 2px;border-radius:999px;font-size:11.5px;font-weight:900;cursor:pointer;color:#050505}.profile-tabs button.active{background:#050505;color:#fff}
+.publish-box{background:#F0F2F5;border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:8px}.publish-box .row{display:flex;gap:6px;margin-top:8px}
+.pub-ic{width:100%;border:0;padding:12px;border-radius:12px;font-weight:900;font-size:12px;cursor:pointer;color:#fff;box-shadow:0 4px 10px rgba(0,0,0,.14),inset 0 1px 0 rgba(255,255,255,.4);display:flex;align-items:center;justify-content:center;gap:6px}
+.pub-ic svg{width:20px;height:20px}
 .two-col{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.two-col input{margin:4px 0}
-.preview-box{display:none;margin-top:8px;border-radius:14px;overflow:hidden}
-.preview-box img,.preview-box video{width:100%;max-height:200px;object-fit:cover;display:block}
-.pick-btn{width:100%;border:1.5px dashed #D1D5DB;background:#fff;padding:13px;border-radius:14px;font-weight:900;cursor:pointer;font-size:12.5px;margin:6px 0}
-.follow-row{display:flex;gap:6px;justify-content:center;margin-top:10px}
-.follow-row button{border:0;padding:9px 16px;border-radius:999px;font-weight:900;font-size:12px;cursor:pointer}
+.preview-box{display:none;margin-top:8px;border-radius:12px;overflow:hidden}.preview-box img,.preview-box video{width:100%;max-height:200px;object-fit:cover;display:block}
+.pick-btn{width:100%;border:1.5px dashed #D1D5DB;background:#fff;padding:13px;border-radius:12px;font-weight:900;cursor:pointer;font-size:12.5px;margin:6px 0}
+.follow-row{display:flex;gap:6px;justify-content:center;margin-top:10px}.follow-row button{border:0;padding:9px 16px;border-radius:999px;font-weight:900;font-size:12px;cursor:pointer}
 .badge{background:#0B3D2E;color:#fff;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:800}
+.trust-row{display:flex;gap:6px;justify-content:center;margin-top:10px}.trust-row span{background:#ECFDF5;border:1px solid #A7F3D0;color:#065F46;padding:5px 9px;border-radius:999px;font-size:10.5px;font-weight:800}
 </style>
 </head>
 <body>
-<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1 style="font-size:26px;font-weight:900">Mchrou3i</h1><p class="small" style="margin-top:4px">مجتمع المشاريع • مجاني • احترافي</p><div id="authError" class="error-box"></div><div class="tabs"><button type="button" id="tabLogin" class="active" onclick="switchAuth('login')">دخول</button><button type="button" id="tabReg" onclick="switchAuth('register')">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" placeholder="البريد الإلكتروني"><input id="loginPass" type="password" placeholder="كلمة السر"><button type="button" id="btnLogin" class="btn" onclick="doLogin()">دخول لـ Mchrou3i</button><button type="button" class="btn out" onclick="forgotPass()" style="margin-top:8px">نسيت كلمة السر؟</button></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" placeholder="الاسم"><input id="regLast" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" placeholder="البريد الإلكتروني"><input id="regPhone" placeholder="رقم الهاتف"><input id="regCity" placeholder="المدينة"><input id="regPass" type="password" placeholder="كلمة السر"><input id="regPass2" type="password" placeholder="عاود كلمة السر"><button type="button" id="btnRegister" class="btn green" onclick="doRegister()">إنشاء حساب في Mchrou3i</button></div></div></div>
+<div id="authScreen" class="auth-wrap"><div class="auth-card"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=600&q=80"><div class="auth-logo"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1 style="font-size:26px;font-weight:900;letter-spacing:-.5px">Mchrou3i <span style="font-size:11px;background:#0B3D2E;color:#fff;padding:3px 7px;border-radius:6px;vertical-align:middle">PRO</span></h1><p class="small" style="margin-top:5px">منصة المشاريع الاحترافية • مجاني • موثوق</p><div id="authError" class="error-box"></div><div class="tabs"><button type="button" id="tabLogin" class="active" onclick="switchAuth('login')">دخول</button><button type="button" id="tabReg" onclick="switchAuth('register')">حساب جديد</button></div><div id="loginForm"><input id="loginEmail" placeholder="البريد الإلكتروني"><input id="loginPass" type="password" placeholder="كلمة السر"><button type="button" id="btnLogin" class="btn" onclick="doLogin()">دخول لـ Mchrou3i PRO</button><button type="button" class="btn out" onclick="forgotPass()" style="margin-top:8px">نسيت كلمة السر؟</button></div><div id="regForm" style="display:none"><div class="two-col"><input id="regFirst" placeholder="الاسم"><input id="regLast" placeholder="النسب"></div><input id="regName" placeholder="الاسم الكامل" readonly><input id="regEmail" placeholder="البريد الإلكتروني"><input id="regPhone" placeholder="رقم الهاتف"><input id="regCity" placeholder="المدينة"><input id="regPass" type="password" placeholder="كلمة السر"><input id="regPass2" type="password" placeholder="عاود كلمة السر"><button type="button" id="btnRegister" class="btn green" onclick="doRegister()">إنشاء حساب PRO مجاني</button></div></div></div>
 
 <div id="appScreen" style="display:none">
-<header><div class="logo" id="logoBtn"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><div class="brand-top"><b>Mchrou3i <i>↑</i></b><span>MEIN PROJEKT</span></div><input class="search" id="searchP" oninput="safeRender()" placeholder="قلب في Mchrou3i..."><button class="avatar-btn" id="topAvBtn" onclick="showSection('account')">●</button></header>
+<header><div class="logo" id="logoBtn"><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><div class="brand-top"><b>Mchrou3i <i>↑</i></b><span>MEIN PROJEKT <span class="pro-badge">PRO</span></span></div><input class="search" id="searchP" oninput="safeRender()" placeholder="قلب في Mchrou3i PRO..."><button class="avatar-btn" id="topAvBtn" onclick="showSection('account')">●</button></header>
 <div class="lang-row"><span>اللغة</span><div class="lang-pills"><button type="button" onclick="setLang('ar')" id="l-ar" class="active">العربية</button><button type="button" onclick="setLang('fr')" id="l-fr">FR</button><button type="button" onclick="setLang('en')" id="l-en">EN</button><button type="button" onclick="setLang('de')" id="l-de">DE</button><button type="button" onclick="setLang('es')" id="l-es">ES</button></div></div>
 <div class="layout">
 <div id="sec-home">
 <div class="menu-pro">
-<button type="button" onclick="showSection('home')"><span class="ic" style="background:#EFF6FF">⌂</span><small>الرئيسية</small></button>
-<button type="button" onclick="showSection('reels')"><span class="ic" style="background:#FEF3C7">▶</span><small>Reels</small></button>
-<button type="button" onclick="showSection('projects')"><span class="ic" style="background:#ECFDF5">▦</span><small>مشاريع</small></button>
-<button type="button" onclick="showSection('groups')"><span class="ic" style="background:#F5F3FF">👥</span><small>مجموعات</small></button>
-<button type="button" onclick="showSection('favs')"><span class="ic" style="background:#FFF1F2">♥</span><small>المفضلة</small></button>
-<button type="button" onclick="showSection('categories')"><span class="ic" style="background:#FFFBEB">#</span><small>تصنيفات</small></button>
-<button type="button" onclick="showSection('inventions')"><span class="ic" style="background:#ECFEFF">💡</span><small>اختراعات</small></button>
-<button type="button" onclick="showSection('market')"><span class="ic" style="background:#FEF9C3">▣</span><small>سوق</small></button>
-<button type="button" onclick="showSection('contracts')"><span class="ic" style="background:#EEF2FF">◈</span><small>اتفاقات</small></button>
-<button type="button" onclick="showSection('support')"><span class="ic" style="background:#F0FDF4">?</span><small>دعم</small></button>
+<button type="button" onclick="showSection('home')"><span class="ic3d logo-home"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2L2 12h3v9h6v-6h2v6h6v-9h3L12 2z"/></svg></span><small>الرئيسية</small></button>
+<button type="button" onclick="showSection('reels')"><span class="ic3d logo-reels"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7L8 5z"/><circle cx="12" cy="12" r="10" fill="none" stroke="white" stroke-width="1.5" opacity=".6"/></svg></span><small>Reels</small></button>
+<button type="button" onclick="showSection('projects')"><span class="ic3d logo-projects"><svg viewBox="0 0 24 24" fill="white"><path d="M10 4H4v16h16V8h-8l-2-4z"/><path d="M7 12h10M7 15h7" stroke="#065F46" stroke-width="1.6" stroke-linecap="round"/></svg></span><small>مشاريع</small></button>
+<button type="button" onclick="showSection('groups')"><span class="ic3d logo-groups"><svg viewBox="0 0 24 24" fill="white"><circle cx="8" cy="8" r="3.5"/><circle cx="17" cy="9" r="2.8"/><path d="M2 19c0-3 2.7-5 6-5s6 2 6 5M14 14.5c2.8-.3 6 1.2 6 4.5"/></svg></span><small>مجموعات</small></button>
+<button type="button" onclick="showSection('favs')"><span class="ic3d logo-fav"><svg viewBox="0 0 24 24" fill="white"><path d="M12 21s-7-4.5-9.5-9C1 8 3 4.5 6.5 4.5c2 0 3.5 1 5.5 3 2-2 3.5-3 5.5-3C21 4.5 23 8 21.5 12 19 16.5 12 21 12 21z"/></svg></span><small>المفضلة</small></button>
+<button type="button" onclick="showSection('categories')"><span class="ic3d logo-cat"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2.2" stroke-linecap="round"><path d="M9 4L7 20M17 4l-2 16M4 9h17M3 15h17"/></svg></span><small>تصنيفات</small></button>
+<button type="button" onclick="showSection('inventions')"><span class="ic3d logo-inv"><svg viewBox="0 0 24 24" fill="white"><path d="M9 18h6M10 21h4M12 2a7 7 0 0 0-4 12.7c.8.6 1 1.3 1 2.3h6c0-1 .2-1.7 1-2.3A7 7 0 0 0 12 2z"/></svg></span><small>اختراعات</small></button>
+<button type="button" onclick="showSection('market')"><span class="ic3d logo-market"><svg viewBox="0 0 24 24" fill="white"><path d="M6 7h12l-1 13H7L6 7z"/><path d="M9 7a3 3 0 0 1 6 0" fill="none" stroke="white" stroke-width="1.8"/><path d="M9 11h6" stroke="#9A3412" stroke-width="1.5"/></svg></span><small>سوق</small></button>
+<button type="button" onclick="showSection('contracts')"><span class="ic3d logo-contract"><svg viewBox="0 0 24 24" fill="white"><path d="M6 2h9l5 5v15H6V2z"/><path d="M8 12h8M8 15h8M8 18h5" stroke="#1E293B" stroke-width="1.4" stroke-linecap="round"/></svg></span><small>اتفاقات</small></button>
+<button type="button" onclick="showSection('support')"><span class="ic3d logo-support"><svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2" stroke-linecap="round"><path d="M4 13a8 8 0 0 1 16 0"/><rect x="3" y="13" width="4" height="6" rx="1.5" fill="white" stroke="none"/><rect x="17" y="13" width="4" height="6" rx="1.5" fill="white" stroke="none"/></svg></span><small>دعم</small></button>
 </div>
-<div class="hero"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"><div class="txt"><h2>مرحبا بيك في Mchrou3i ، <span id="heroName">صديقي</span></h2><p>مجتمع المشاريع ديالنا.</p><button type="button" onclick="openComposer()">+ مشروع جديد</button></div></div>
+<div class="hero"><img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80"><div class="txt"><h2>مرحبا بيك في Mchrou3i PRO ، <span id="heroName">صديقي</span></h2><p>منصة المشاريع الاحترافية ديال المغرب.</p><button type="button" onclick="openComposer()">+ مشروع جديد</button></div></div>
 <div class="filter-row" id="filterRow"></div>
 <div class="stories" id="stories"></div>
-<div class="card"><div class="composer"><div class="avatar" id="topAv">ض</div><input readonly onclick="openComposer()" placeholder="شنو مشروعك؟"></div><div class="composer-btns"><button type="button" onclick="openComposer()">📝 مشروع</button><button type="button" onclick="showSection('inventions')">💡 اختراع</button><button type="button" onclick="showSection('reels')">🎥 Reel</button><button type="button" onclick="showSection('groups')">👥 مجموعة</button></div></div>
-<div class="card"><h3>🔥 Reels Mchrou3i</h3><div class="reels-row" id="reelsRow" style="margin-top:10px"></div><button type="button" class="btn out" style="margin-top:10px" onclick="showSection('reels')">شوف كل Reels</button></div>
-<div class="card"><h3>📊 إحصائيات Mchrou3i</h3><p class="small" style="margin-top:6px"><b id="cProjects" style="color:#111">0</b> مشاريع • <b id="cInv" style="color:#111">0</b> اختراعات • <b id="cContracts" style="color:#111">0</b> اتفاقات • <b id="cUsers" style="color:#111">0</b> مستخدم</p><p class="small" id="serverStatus">السيرفر: محلي - بدل مفاتيح Supabase باش يولي حقيقي</p></div>
-<h3 style="margin:10px 2px;font-size:14px;font-weight:900">آخر المشاريع في Mchrou3i</h3><div id="feed"></div>
+<div class="card"><div class="composer"><div class="avatar" id="topAv">ض</div><input readonly onclick="openComposer()" placeholder="شنو مشروعك اليوم؟"></div><div class="composer-btns"><button type="button" onclick="openComposer()">📝 مشروع</button><button type="button" onclick="showSection('inventions')">💡 اختراع</button><button type="button" onclick="showSection('reels')">🎥 Reel</button><button type="button" onclick="showSection('groups')">👥 مجموعة</button></div></div>
+<div class="card"><h3>🔥 Reels Mchrou3i PRO</h3><div class="reels-row" id="reelsRow" style="margin-top:10px"></div><button type="button" class="btn out" style="margin-top:10px" onclick="showSection('reels')">شوف كل Reels</button></div>
+<div class="card"><h3>📊 إحصائيات Mchrou3i PRO</h3><p class="small" style="margin-top:6px"><b id="cProjects" style="color:#111">0</b> مشاريع • <b id="cInv" style="color:#111">0</b> اختراعات • <b id="cContracts" style="color:#111">0</b> اتفاقات • <b id="cUsers" style="color:#111">0</b> مستخدم</p><p class="small" id="serverStatus">السيرفر: محلي - بدل مفاتيح Supabase باش يولي حقيقي</p></div>
+<h3 style="margin:10px 2px;font-size:14px;font-weight:900">آخر المشاريع في Mchrou3i PRO</h3><div id="feed"></div>
 </div>
-
-<div id="sec-reels" style="display:none"><div class="card"><h2>Reels Mchrou3i</h2><input id="reelTitle" placeholder="عنوان الريل"><button type="button" class="pick-btn" onclick="document.getElementById('reelFile').click()">🎥 اختار فيديو من تيليفونك</button><input type="file" id="reelFile" accept="video/*" style="display:none" onchange="onReelFile(this)"><div class="preview-box" id="reelPreview"></div><textarea id="reelDesc" placeholder="وصف الريل..."></textarea><button type="button" class="btn" onclick="addReel()">نشر Reel</button></div><div id="reelsList"></div></div>
-<div id="sec-groups" style="display:none"><div class="card"><h2>مجموعات Mchrou3i</h2></div><div id="groupsList"></div></div>
-<div id="sec-market" style="display:none"><div class="card"><h2>سوق Mchrou3i</h2></div><div id="marketList"></div></div>
-<div id="sec-projects" style="display:none"><div class="card"><h2>مشاريع Mchrou3i</h2><select id="filterCat" onchange="safeRender()"></select></div><div id="projectList"></div></div>
-<div id="sec-inventions" style="display:none"><div class="card"><h2>اختراعات Mchrou3i</h2><input id="invTitle" placeholder="عنوان الاختراع"><textarea id="invDesc" placeholder="وصف الاختراع"></textarea><button type="button" class="btn" onclick="addInvention()">نشر اختراع</button></div><div id="invList"></div></div>
-<div id="sec-categories" style="display:none"><div class="card"><h2>تصنيفات Mchrou3i - 14</h2></div><div id="catGrid"></div></div>
-<div id="sec-contracts" style="display:none"><div class="card"><h2>اتفاقات Mchrou3i</h2><input id="ctTitle" placeholder="عنوان"><textarea id="ctDesc" maxlength="2000" placeholder="تفاصيل"></textarea><button type="button" class="btn" onclick="addContract()">إنشاء اتفاق</button></div><div id="contractList"></div></div>
+<div id="sec-reels" style="display:none"><div class="card"><h2>Reels Mchrou3i PRO</h2><input id="reelTitle" placeholder="عنوان الريل"><button type="button" class="pick-btn" onclick="document.getElementById('reelFile').click()">🎥 اختار فيديو من تيليفونك</button><input type="file" id="reelFile" accept="video/*" style="display:none" onchange="onReelFile(this)"><div class="preview-box" id="reelPreview"></div><textarea id="reelDesc" placeholder="وصف الريل..."></textarea><button type="button" class="btn" onclick="addReel()">نشر Reel</button></div><div id="reelsList"></div></div>
+<div id="sec-groups" style="display:none"><div class="card"><h2>مجموعات Mchrou3i PRO</h2></div><div id="groupsList"></div></div>
+<div id="sec-market" style="display:none"><div class="card"><h2>سوق Mchrou3i PRO</h2></div><div id="marketList"></div></div>
+<div id="sec-projects" style="display:none"><div class="card"><h2>مشاريع Mchrou3i PRO</h2><select id="filterCat" onchange="safeRender()"></select></div><div id="projectList"></div></div>
+<div id="sec-inventions" style="display:none"><div class="card"><h2>اختراعات Mchrou3i PRO</h2><input id="invTitle" placeholder="عنوان الاختراع"><textarea id="invDesc" placeholder="وصف الاختراع"></textarea><button type="button" class="btn" onclick="addInvention()">نشر اختراع</button></div><div id="invList"></div></div>
+<div id="sec-categories" style="display:none"><div class="card"><h2>تصنيفات Mchrou3i PRO - 14</h2></div><div id="catGrid"></div></div>
+<div id="sec-contracts" style="display:none"><div class="card"><h2>اتفاقات Mchrou3i PRO</h2><input id="ctTitle" placeholder="عنوان"><textarea id="ctDesc" maxlength="2000" placeholder="تفاصيل"></textarea><button type="button" class="btn" onclick="addContract()">إنشاء اتفاق</button></div><div id="contractList"></div></div>
 <div id="sec-favs" style="display:none"><div class="card"><h2>المفضلة</h2><div id="favList"></div></div></div>
-<div id="sec-support" style="display:none"><div class="card"><h2>دعم Mchrou3i</h2><p class="small">عندك مشكل؟ كتب لينا و غادي نجاوبوك.</p><input id="supName" placeholder="الاسم"><textarea id="supMsg" placeholder="شنو المشكل؟"></textarea><button type="button" class="btn" onclick="sendSupport()">إرسال للدعم</button></div><div id="supportList"></div></div>
-
+<div id="sec-support" style="display:none"><div class="card"><h2>دعم Mchrou3i PRO</h2><p class="small">فريق الدعم كيجاوب في أقل من 24 ساعة.</p><input id="supName" placeholder="الاسم"><textarea id="supMsg" placeholder="شنو المشكل؟"></textarea><button type="button" class="btn" onclick="sendSupport()">إرسال للدعم</button></div><div id="supportList"></div></div>
 <div id="sec-account" style="display:none">
-<div class="profile-card">
-<div class="profile-cover"></div>
-<div class="profile-top">
-<div class="profile-avatar" id="profileAvatar" onclick="document.getElementById('avatarFile').click()">ض</div><input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="onAvatarFile(this)">
-<h2 class="profile-name" id="profileFullName">—</h2>
-<p class="profile-bio" id="profileBioText">—</p>
-<div class="profile-infos" id="profileInfos"></div>
-<div class="follow-row"><span class="badge" id="followersCount">0 متابع</span><span class="badge" id="followingCount">0 متابعو</span><button type="button" id="followBtn" style="background:#111;color:#fff" onclick="toggleFollowProfile()">متابعة</button></div>
-<div class="profile-stats">
-<div><b id="statProjects">0</b><span>مشاريع</span></div>
-<div><b id="statPhotos">0</b><span>تصاور</span></div>
-<div><b id="statVideos">0</b><span>فيديوهات</span></div>
-<div><b id="statStories">0</b><span>سطوريات</span></div>
-</div>
-<button type="button" class="btn" style="margin-top:12px" onclick="editProfile()">✏️ الملف الشخصي</button>
-</div>
-</div>
-<div class="card" style="margin-top:10px">
-<div class="publish-box">
-<input id="pubTitle" placeholder="عنوان">
-<textarea id="pubDesc" placeholder="وصف"></textarea>
-<input type="file" id="pubPhotoFile" accept="image/*" style="display:none" onchange="onPubFile(this,'photo')">
-<input type="file" id="pubVideoFile" accept="video/*" style="display:none" onchange="onPubFile(this,'video')">
-<input type="file" id="pubStoryFile" accept="image/*,video/*" style="display:none" onchange="onPubFile(this,'story')">
-<div class="preview-box" id="pubPreview"></div>
-<div class="row">
-<button type="button" style="background:#111;color:#fff" onclick="document.getElementById('pubPhotoFile').click()">📸 تصويرة</button>
-<button type="button" style="background:#0B3D2E;color:#fff" onclick="document.getElementById('pubVideoFile').click()">🎥 فيديو</button>
-<button type="button" style="background:#C9A227;color:#fff" onclick="document.getElementById('pubStoryFile').click()">✨ سطوري</button>
-</div>
-<button type="button" class="btn" style="margin-top:8px" onclick="publishMedia()">نشر</button>
-</div>
-</div>
-<div class="profile-tabs">
-<button type="button" id="tab-p-projects" class="active" onclick="setProfileTab('projects')">مشاريع</button>
-<button type="button" id="tab-p-photos" onclick="setProfileTab('photos')">تصاور</button>
-<button type="button" id="tab-p-videos" onclick="setProfileTab('videos')">فيديوهات</button>
-<button type="button" id="tab-p-stories" onclick="setProfileTab('stories')">سطوريات</button>
-</div>
-<div id="profileContent"></div>
-<div class="card">
-<input id="uFirst" placeholder="الاسم">
-<input id="uLast" placeholder="النسب">
-<textarea id="uBio" placeholder="الوصف"></textarea>
-<input id="uEmail" placeholder="البريد">
-<input id="uPhone" placeholder="رقم الهاتف">
-<input id="uCity" placeholder="المكان">
-<button type="button" class="pick-btn" onclick="document.getElementById('uAvatarFile').click()">🖼️ تصويرة البروفيل</button><input type="file" id="uAvatarFile" accept="image/*" style="display:none" onchange="onUAvatarFile(this)">
-<div class="preview-box" id="uPreview"></div>
-<button type="button" class="btn" onclick="saveProfile()">حفظ</button><br><br>
-<button type="button" class="btn gold" onclick="document.getElementById('pinModal').classList.add('show')">لوحة المطور</button><br><br>
-<button type="button" class="btn out" onclick="doLogout()">خروج</button>
-</div>
-</div>
-<div id="sec-admin" style="display:none"><div class="card"><h2>لوحة المطور</h2><p class="small">كلشي هنا: المشاريع، المستخدمين، الدعم</p><button type="button" class="btn gold" style="margin-top:10px" onclick="saveLimits()">حفظ</button></div><div class="card"><h3>كل المشاريع</h3><div id="adminList" style="margin-top:8px"></div></div><div class="card"><h3>رسائل الدعم</h3><div id="adminSupport" style="margin-top:8px"></div></div></div>
+<div class="profile-card"><div class="profile-cover"></div><div class="profile-top"><div class="profile-avatar" id="profileAvatar" onclick="document.getElementById('avatarFile').click()">ض</div><input type="file" id="avatarFile" accept="image/*" style="display:none" onchange="onAvatarFile(this)"><h2 class="profile-name" id="profileFullName">— <span class="verified">✓</span></h2><p class="profile-bio" id="profileBioText">—</p><div class="trust-row"><span>✓ حساب موثق</span><span>✓ عضو PRO</span><span>✓ نشط</span></div><div class="profile-infos" id="profileInfos"></div><div class="follow-row"><span class="badge" id="followersCount">0 متابع</span><span class="badge" id="followingCount">0 متابعو</span><button type="button" id="followBtn" style="background:#111;color:#fff" onclick="toggleFollowProfile()">متابعة</button></div><div class="profile-stats"><div><b id="statProjects">0</b><span>مشاريع</span></div><div><b id="statPhotos">0</b><span>تصاور</span></div><div><b id="statVideos">0</b><span>فيديوهات</span></div><div><b id="statStories">0</b><span>سطوريات</span></div></div><button type="button" class="btn" style="margin-top:12px" onclick="editProfile()">✏️ الملف الشخصي</button></div></div>
+<div class="card" style="margin-top:10px"><div class="publish-box"><input id="pubTitle" placeholder="عنوان"><textarea id="pubDesc" placeholder="وصف"></textarea><input type="file" id="pubPhotoFile" accept="image/*" style="display:none" onchange="onPubFile(this,'photo')"><input type="file" id="pubVideoFile" accept="video/*" style="display:none" onchange="onPubFile(this,'video')"><input type="file" id="pubStoryFile" accept="image/*,video/*" style="display:none" onchange="onPubFile(this,'story')"><div class="preview-box" id="pubPreview"></div><div class="row" style="display:flex;gap:6px;margin-top:8px"><button type="button" class="pub-ic" style="background:linear-gradient(145deg,#1F2937,#0F1115)" onclick="document.getElementById('pubPhotoFile').click()"><svg viewBox="0 0 24 24" fill="white"><path d="M4 7h3l2-3h6l2 3h3v13H4V7z"/><circle cx="12" cy="13" r="3.5" fill="#0F1115"/></svg> تصويرة</button><button type="button" class="pub-ic" style="background:linear-gradient(145deg,#0E5A43,#0B3D2E)" onclick="document.getElementById('pubVideoFile').click()"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7L8 5z"/></svg> فيديو</button><button type="button" class="pub-ic" style="background:linear-gradient(145deg,#FDE047,#CA8A04);color:#111" onclick="document.getElementById('pubStoryFile').click()"><svg viewBox="0 0 24 24" fill="#111"><path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2z"/></svg> سطوري</button></div><button type="button" class="btn" style="margin-top:8px" onclick="publishMedia()">نشر</button></div></div>
+<div class="profile-tabs"><button type="button" id="tab-p-projects" class="active" onclick="setProfileTab('projects')">مشاريع</button><button type="button" id="tab-p-photos" onclick="setProfileTab('photos')">تصاور</button><button type="button" id="tab-p-videos" onclick="setProfileTab('videos')">فيديوهات</button><button type="button" id="tab-p-stories" onclick="setProfileTab('stories')">سطوريات</button></div><div id="profileContent"></div>
+<div class="card"><input id="uFirst" placeholder="الاسم"><input id="uLast" placeholder="النسب"><textarea id="uBio" placeholder="الوصف"></textarea><input id="uEmail" placeholder="البريد"><input id="uPhone" placeholder="رقم الهاتف"><input id="uCity" placeholder="المكان"><button type="button" class="pick-btn" onclick="document.getElementById('uAvatarFile').click()">🖼️ تصويرة البروفيل</button><input type="file" id="uAvatarFile" accept="image/*" style="display:none" onchange="onUAvatarFile(this)"><div class="preview-box" id="uPreview"></div><button type="button" class="btn" onclick="saveProfile()">حفظ</button><br><br><button type="button" class="btn gold" onclick="document.getElementById('pinModal').classList.add('show')">لوحة المطور</button><br><br><button type="button" class="btn out" onclick="doLogout()">خروج</button></div></div>
+<div id="sec-admin" style="display:none"><div class="card"><h2>لوحة المطور PRO</h2><button type="button" class="btn gold" style="margin-top:10px" onclick="saveLimits()">حفظ</button></div><div class="card"><h3>كل المشاريع</h3><div id="adminList" style="margin-top:8px"></div></div><div class="card"><h3>رسائل الدعم</h3><div id="adminSupport" style="margin-top:8px"></div></div></div>
 </div>
 <div class="bottom-nav">
-<button type="button" onclick="showSection('home')" data-nav="home" class="active"><span class="ic">⌂</span><span>الرئيسية</span></button>
-<button type="button" onclick="showSection('reels')" data-nav="reels"><span class="ic">▶</span><span>Reels</span></button>
+<button type="button" onclick="showSection('home')" data-nav="home" class="active"><span class="nav-ic logo-home"><svg viewBox="0 0 24 24" fill="white"><path d="M12 2L2 12h3v9h6v-6h2v6h6v-9h3L12 2z"/></svg></span><span>الرئيسية</span></button>
+<button type="button" onclick="showSection('reels')" data-nav="reels"><span class="nav-ic logo-reels"><svg viewBox="0 0 24 24" fill="white"><path d="M8 5v14l11-7L8 5z"/></svg></span><span>Reels</span></button>
 <button type="button" onclick="openComposer()"><span class="plus">+</span><span>نشر</span></button>
-<button type="button" onclick="showSection('projects')" data-nav="projects"><span class="ic">▦</span><span>مشاريع</span></button>
-<button type="button" onclick="showSection('account')" data-nav="account"><span class="ic">●</span><span>حسابي</span></button>
+<button type="button" onclick="showSection('projects')" data-nav="projects"><span class="nav-ic logo-projects"><svg viewBox="0 0 24 24" fill="white"><path d="M10 4H4v16h16V8h-8l-2-4z"/></svg></span><span>مشاريع</span></button>
+<button type="button" onclick="showSection('account')" data-nav="account"><span class="nav-ic" style="background:linear-gradient(145deg,#F59E0B,#92400E)"><svg viewBox="0 0 24 24" fill="white"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 3.5-6 8-6s8 2 8 6"/></svg></span><span>حسابي</span></button>
 </div>
 </div>
-<div class="story-viewer" id="storyViewer"><img id="storyImg" src=""><div class="story-progress" id="storyProgress"></div><div style="display:flex;justify-content:space-between;padding:0 12px;color:#fff;position:relative;z-index:2"><b id="storyUser" style="font-size:12px">Mchrou3i</b><button type="button" onclick="closeStory()" style="background:none;border:0;color:#fff;font-size:20px">✕</button></div><div class="story-content"><h2 id="storyTitle">تصنيف</h2><p id="storyDesc">وصف</p><br><span class="pill" id="storyCount">0</span></div><div class="story-nav"><button type="button" onclick="prevStory()">‹ السابق</button><button type="button" onclick="openCategoryFromStory()">شوف المشاريع</button><button type="button" onclick="nextStory()">التالي ›</button></div></div>
-<div class="modal" id="composerModal"><div><div style="display:flex;justify-content:space-between;align-items:center"><h2>إنشاء مشروع في Mchrou3i</h2><button type="button" onclick="closeComposer()" style="border:0;background:none;font-size:20px">✕</button></div><hr style="margin:10px 0;border:0;border-top:1px solid #eee"><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="2000" placeholder="وصف المشروع..."></textarea><input id="pCity" placeholder="المدينة"><button type="button" class="pick-btn" onclick="document.getElementById('pFile').click()">🖼️ اختار تصويرة من تيليفونك</button><input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="onProjectFile(this)"><div class="preview-box" id="pPreview"></div><button type="button" class="btn" onclick="addProject()">نشر في Mchrou3i</button></div></div>
-<div class="modal" id="postModal"><div><button type="button" onclick="closePost()" style="float:left;border:0;background:none;font-size:20px">✕</button><div id="postDetail"></div><br><h3 style="font-size:13px">التعليقات</h3><div id="commentList"></div><div style="display:flex;gap:6px;margin-top:8px"><input id="commentInput" placeholder="تعليق..."><button type="button" class="btn" style="width:76px" onclick="addComment()">إرسال</button></div></div></div>
+<div class="share-sheet" id="shareSheet"><div><div style="display:flex;justify-content:space-between;align-items:center"><h2 id="shareTitle">برتاج المشروع</h2><button type="button" onclick="closeShare()" style="border:0;background:none;font-size:20px">✕</button></div><p class="small" id="shareDesc">شوف شكون غادي يشوف مشروعك</p><div class="share-grid"><button type="button" onclick="shareWhatsApp()"><span>💬</span>واتساب</button><button type="button" onclick="shareFacebook()"><span>📘</span>فيسبوك</button><button type="button" onclick="shareNative()"><span>📤</span>برتاج</button><button type="button" onclick="copyShareLink()"><span>🔗</span>نسخ الرابط</button></div><input id="shareLinkInput" readonly style="background:#F0F2F5"><button type="button" class="btn" onclick="copyShareLink()">نسخ الرابط</button></div></div>
+<div class="story-viewer" id="storyViewer"><img id="storyImg" src=""><div class="story-progress" id="storyProgress"></div><div style="display:flex;justify-content:space-between;padding:0 12px;color:#fff;position:relative;z-index:2"><b id="storyUser" style="font-size:12px">Mchrou3i PRO</b><button type="button" onclick="closeStory()" style="background:none;border:0;color:#fff;font-size:20px">✕</button></div><div class="story-content"><h2 id="storyTitle">تصنيف</h2><p id="storyDesc">وصف</p><br><span class="pill" id="storyCount">0</span></div><div class="story-nav"><button type="button" onclick="prevStory()">‹ السابق</button><button type="button" onclick="openCategoryFromStory()">شوف المشاريع</button><button type="button" onclick="nextStory()">التالي ›</button></div></div>
+<div class="modal" id="composerModal"><div><div style="display:flex;justify-content:space-between;align-items:center"><h2>إنشاء مشروع في Mchrou3i PRO</h2><button type="button" onclick="closeComposer()" style="border:0;background:none;font-size:20px">✕</button></div><hr style="margin:10px 0;border:0;border-top:1px solid #eee"><input id="pTitle" placeholder="اسم المشروع"><select id="pCat"></select><textarea id="pDesc" maxlength="2000" placeholder="وصف المشروع..."></textarea><input id="pCity" placeholder="المدينة"><button type="button" class="pick-btn" onclick="document.getElementById('pFile').click()">🖼️ اختار تصويرة من تيليفونك</button><input type="file" id="pFile" accept="image/*,video/*" style="display:none" onchange="onProjectFile(this)"><div class="preview-box" id="pPreview"></div><button type="button" class="btn" onclick="addProject()">نشر في Mchrou3i PRO</button></div></div>
+<div class="modal" id="postModal"><div><button type="button" onclick="closePost()" style="float:left;border:0;background:none;font-size:20px">✕</button><div id="postDetail"></div><br><div class="stats-bar" id="postDetailStats"></div><div id="postDetailActions" style="display:flex;gap:4px;margin-top:8px"></div><br><h3 style="font-size:13px">التعليقات</h3><div id="commentList"></div><div style="display:flex;gap:6px;margin-top:8px"><input id="commentInput" placeholder="تعليق..."><button type="button" class="btn" style="width:76px" onclick="addComment()">إرسال</button></div></div></div>
 <div class="modal" id="pinModal"><div><h2>رمز المطور</h2><input id="pinInput" type="password" placeholder="1234"><button type="button" class="btn" onclick="checkPin()">دخول</button><button type="button" class="btn out" style="margin-top:8px" onclick="closePin()">إلغاء</button></div></div>
 <div class="modal" id="editProfileModal"><div><h2>الملف الشخصي</h2><button type="button" class="pick-btn" onclick="document.getElementById('editAvatarFile').click()">🖼️ تصويرة البروفيل</button><input type="file" id="editAvatarFile" accept="image/*" style="display:none" onchange="onEditAvatarFile(this)"><button type="button" class="btn" onclick="saveProfilePhotos()">حفظ</button><button type="button" class="btn out" style="margin-top:8px" onclick="closeEditProfile()">إلغاء</button></div></div>
-
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <script>
-window.showSection = function(id){
-  try{
-    var all = document.querySelectorAll('[id^="sec-"]');
-    for(var i=0;i<all.length;i++){ all[i].style.display = "none"; }
-    var target = document.getElementById("sec-" + id);
-    if(target){ target.style.display = "block"; }
-    else { var h = document.getElementById("sec-home"); if(h) h.style.display="block"; }
-    var btns = document.querySelectorAll(".bottom-nav button");
-    for(var j=0;j<btns.length;j++){ btns[j].classList.toggle("active", btns[j].getAttribute("data-nav")===id); }
-    window.scrollTo(0,0);
-  }catch(e){}
-  try{ if(id==="account") renderProfile(); }catch(e){}
-  try{ if(id==="admin") loadAdmin(); }catch(e){}
-  try{ if(id==="reels") renderReels(); }catch(e){}
-  try{ if(id==="groups") renderGroups(); }catch(e){}
-  try{ if(id==="market") renderMarket(); }catch(e){}
-  try{ if(id==="projects"||id==="home") renderFeed(); }catch(e){}
-  try{ if(id==="support") renderSupport(); }catch(e){}
-};
-window.safeRender = function(){ try{ renderFeed(); }catch(e){} };
-window.openComposer = function(){ try{ document.getElementById("composerModal").classList.add("show"); }catch(e){} };
-window.closeComposer = function(){ try{ document.getElementById("composerModal").classList.remove("show"); }catch(e){} };
-window.closePost = function(){ try{ document.getElementById("postModal").classList.remove("show"); }catch(e){} };
-window.closePin = function(){ try{ document.getElementById("pinModal").classList.remove("show"); }catch(e){} };
-window.closeEditProfile = function(){ try{ document.getElementById("editProfileModal").classList.remove("show"); }catch(e){} };
-window.editProfile = function(){ try{ document.getElementById("editProfileModal").classList.add("show"); }catch(e){} };
-window.closeStory = function(){ try{ clearTimeout(storyTimer); document.getElementById("storyViewer").classList.remove("show"); }catch(e){} };
+window.showSection=function(id){try{var all=document.querySelectorAll('[id^="sec-"]');for(var i=0;i<all.length;i++)all[i].style.display="none";var t=document.getElementById("sec-"+id);if(t)t.style.display="block";else document.getElementById("sec-home").style.display="block";document.querySelectorAll(".bottom-nav button").forEach(b=>b.classList.toggle("active",b.getAttribute("data-nav")===id));window.scrollTo(0,0);}catch(e){}try{if(id==="account")renderProfile();}catch(e){}try{if(id==="admin")loadAdmin();}catch(e){}try{if(id==="reels")renderReels();}catch(e){}try{if(id==="groups")renderGroups();}catch(e){}try{if(id==="market")renderMarket();}catch(e){}try{if(id==="projects"||id==="home")renderFeed();}catch(e){}try{if(id==="support")renderSupport();}catch(e){}};
+window.safeRender=function(){try{renderFeed();}catch(e){}};
+window.openComposer=function(){try{document.getElementById("composerModal").classList.add("show");}catch(e){}};
+window.closeComposer=function(){try{document.getElementById("composerModal").classList.remove("show");}catch(e){}};
+window.closePost=function(){try{document.getElementById("postModal").classList.remove("show");}catch(e){}};
+window.closePin=function(){try{document.getElementById("pinModal").classList.remove("show");}catch(e){}};
+window.closeEditProfile=function(){try{document.getElementById("editProfileModal").classList.remove("show");}catch(e){}};
+window.editProfile=function(){try{document.getElementById("editProfileModal").classList.add("show");}catch(e){}};
+window.closeStory=function(){try{clearTimeout(storyTimer);document.getElementById("storyViewer").classList.remove("show");}catch(e){}};
+window.closeShare=function(){try{document.getElementById("shareSheet").classList.remove("show");}catch(e){}};
 </script>
 <script>
-var SUPABASE_URL = "حط هنا Project URL ديالك";
-var SUPABASE_KEY = "حط هنا anon key ديالك";
-var supabaseClient = null;
-try{
-  if(SUPABASE_URL.indexOf("http")===0 && SUPABASE_KEY.length>20){
-    supabaseClient = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-    var ss=document.getElementById("serverStatus"); if(ss) ss.textContent="السيرفر: مربوط مع Supabase ✅";
-  }
-}catch(e){}
-async function syncToServer(table, data){
-  if(!supabaseClient) return;
-  try{ await supabaseClient.from(table).insert(data); }catch(e){}
-}
+var SUPABASE_URL="حط هنا Project URL ديالك";var SUPABASE_KEY="حط هنا anon key ديالك";var supabaseClient=null;
+try{if(SUPABASE_URL.indexOf("http")===0&&SUPABASE_KEY.length>20){supabaseClient=supabase.createClient(SUPABASE_URL,SUPABASE_KEY);var ss=document.getElementById("serverStatus");if(ss)ss.textContent="السيرفر: مربوط مع Supabase ✅";}}catch(e){}
+async function syncToServer(t,d){if(!supabaseClient)return;try{await supabaseClient.from(t).insert(d);}catch(e){}}
 function safeJSON(k,d){try{var v=localStorage.getItem(k);if(!v)return d;var p=JSON.parse(v);return p==null?d:p;}catch(e){return d;}}
 function safeGet(k){try{return localStorage.getItem(k)||"";}catch(e){return "";}}
 function safeSet(k,v){try{localStorage.setItem(k,v);}catch(e){}}
@@ -287,85 +214,22 @@ function saveUsers(u){safeSet("mch_users",JSON.stringify(u));}
 function showError(m){var e=document.getElementById("authError");if(!e){alert(m);return;}e.style.display="block";e.textContent=m;setTimeout(function(){e.style.display="none";},5000);}
 function switchAuth(t){document.getElementById("tabLogin").classList.toggle("active",t==="login");document.getElementById("tabReg").classList.toggle("active",t==="register");document.getElementById("loginForm").style.display=t==="login"?"block":"none";document.getElementById("regForm").style.display=t==="register"?"block":"none";}
 window.switchAuth=switchAuth;
-window.enterApp=function(cu){
-  try{
-    if(cu) window.__cu=cu;
-    var s=cu||window.__cu||safeJSON("mch_session",null);
-    if(s) window.__cu=s;
-    var a=document.getElementById("authScreen");var b=document.getElementById("appScreen");
-    if(a)a.style.display="none";if(b)b.style.display="block";
-    var h=document.getElementById("heroName");if(h&&s)h.textContent=s.name||"صديقي";
-    try{if(window.syncUserUI)window.syncUserUI();}catch(e){}
-    try{if(window.loadData)window.loadData();}catch(e){}
-    try{if(window.applyLang)window.applyLang();}catch(e){}
-    window.showSection('home');
-  }catch(e){}
-};
-window.doRegister=function(){
-  try{
-    var first=document.getElementById("regFirst").value.trim();
-    var last=document.getElementById("regLast").value.trim();
-    var n=(first+" "+last).trim()||document.getElementById("regName").value.trim();
-    var e=document.getElementById("regEmail").value.trim().toLowerCase();
-    var phone=document.getElementById("regPhone").value.trim();
-    var c=document.getElementById("regCity").value.trim();
-    var p=document.getElementById("regPass").value;
-    var p2=document.getElementById("regPass2").value;
-    if(!n||!e||!p){showError("عمر الاسم والبريد وكلمة السر");return;}
-    if(e.indexOf("@")===-1){showError("البريد خاصو يكون فيه @");return;}
-    if(p.length<4){showError("كلمة السر 4 حروف على الأقل");return;}
-    if(p!==p2){showError("كلمة السر ماشي بحال بحال");return;}
-    var users=getUsers();
-    if(users.find(function(u){return u.email===e;})){showError("هاد البريد مسجل من قبل - دخل بيه");switchAuth('login');document.getElementById("loginEmail").value=e;document.getElementById("loginPass").value=p;return;}
-    users.push({first:first,last:last,name:n,email:e,phone:phone,city:c,pass:p,bio:"",avatar:""});
-    saveUsers(users);
-    var cu={first:first,last:last,name:n,email:e,phone:phone,city:c,bio:"",avatar:""};
-    safeSet("mch_session",JSON.stringify(cu));
-    syncToServer("profiles",{email:e,name:n,first_name:first,last_name:last,phone:phone,city:c,bio:"",avatar:""});
-    window.enterApp(cu);
-  }catch(err){alert("خطأ: "+err.message);}
-};
-window.doLogin=function(){
-  try{
-    var e=document.getElementById("loginEmail").value.trim().toLowerCase();
-    var p=document.getElementById("loginPass").value.trim();
-    if(!e||!p){showError("كتب البريد وكلمة السر");return;}
-    if(e.indexOf("@")===-1){showError("البريد خاصو يكون فيه @");return;}
-    var users=getUsers();
-    if(users.length===0){showError("ماكاين حتى حساب مسجل - دير حساب جديد أولا");switchAuth('register');document.getElementById("regEmail").value=e;return;}
-    var u=null;for(var i=0;i<users.length;i++){if(users[i].email===e){u=users[i];break;}}
-    if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");switchAuth('register');document.getElementById("regEmail").value=e;return;}
-    if(u.pass!==p){showError("كلمة السر غالطة");return;}
-    var cu={first:u.first||"",last:u.last||"",name:u.name,email:u.email,phone:u.phone||"",city:u.city||"",bio:u.bio||"",avatar:u.avatar||""};
-    safeSet("mch_session",JSON.stringify(cu));
-    window.enterApp(cu);
-  }catch(err){alert("خطأ في الدخول: "+err.message);}
-};
-window.forgotPass=function(){
-  var e=document.getElementById("loginEmail").value.trim().toLowerCase();
-  if(!e){showError("كتب البريد أولا");return;}
-  var users=getUsers();var u=null;for(var i=0;i<users.length;i++){if(users[i].email===e){u=users[i];break;}}
-  if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");switchAuth('register');return;}
-  alert("كلمة السر ديالك هي: "+u.pass);document.getElementById("loginPass").value=u.pass;
-};
+window.enterApp=function(cu){try{if(cu)window.__cu=cu;var s=cu||window.__cu||safeJSON("mch_session",null);if(s)window.__cu=s;var a=document.getElementById("authScreen");var b=document.getElementById("appScreen");if(a)a.style.display="none";if(b)b.style.display="block";var h=document.getElementById("heroName");if(h&&s)h.textContent=s.name||"صديقي";try{if(window.syncUserUI)window.syncUserUI();}catch(e){}try{if(window.loadData)window.loadData();}catch(e){}try{if(window.applyLang)window.applyLang();}catch(e){}window.showSection('home');}catch(e){}};
+window.doRegister=function(){try{var first=document.getElementById("regFirst").value.trim();var last=document.getElementById("regLast").value.trim();var n=(first+" "+last).trim()||document.getElementById("regName").value.trim();var e=document.getElementById("regEmail").value.trim().toLowerCase();var phone=document.getElementById("regPhone").value.trim();var c=document.getElementById("regCity").value.trim();var p=document.getElementById("regPass").value;var p2=document.getElementById("regPass2").value;if(!n||!e||!p){showError("عمر الاسم والبريد وكلمة السر");return;}if(e.indexOf("@")===-1){showError("البريد خاصو يكون فيه @");return;}if(p.length<4){showError("كلمة السر 4 حروف على الأقل");return;}if(p!==p2){showError("كلمة السر ماشي بحال بحال");return;}var users=getUsers();if(users.find(function(u){return u.email===e;})){showError("هاد البريد مسجل من قبل - دخل بيه");switchAuth('login');document.getElementById("loginEmail").value=e;document.getElementById("loginPass").value=p;return;}users.push({first:first,last:last,name:n,email:e,phone:phone,city:c,pass:p,bio:"",avatar:""});saveUsers(users);var cu={first:first,last:last,name:n,email:e,phone:phone,city:c,bio:"",avatar:""};safeSet("mch_session",JSON.stringify(cu));syncToServer("profiles",{email:e,name:n,first_name:first,last_name:last,phone:phone,city:c,bio:"",avatar:""});window.enterApp(cu);}catch(err){alert("خطأ: "+err.message);}};
+window.doLogin=function(){try{var e=document.getElementById("loginEmail").value.trim().toLowerCase();var p=document.getElementById("loginPass").value.trim();if(!e||!p){showError("كتب البريد وكلمة السر");return;}if(e.indexOf("@")===-1){showError("البريد خاصو يكون فيه @");return;}var users=getUsers();if(users.length===0){showError("ماكاين حتى حساب مسجل - دير حساب جديد أولا");switchAuth('register');document.getElementById("regEmail").value=e;return;}var u=null;for(var i=0;i<users.length;i++){if(users[i].email===e){u=users[i];break;}}if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");switchAuth('register');document.getElementById("regEmail").value=e;return;}if(u.pass!==p){showError("كلمة السر غالطة");return;}var cu={first:u.first||"",last:u.last||"",name:u.name,email:u.email,phone:u.phone||"",city:u.city||"",bio:u.bio||"",avatar:u.avatar||""};safeSet("mch_session",JSON.stringify(cu));window.enterApp(cu);}catch(err){alert("خطأ في الدخول: "+err.message);}};
+window.forgotPass=function(){var e=document.getElementById("loginEmail").value.trim().toLowerCase();if(!e){showError("كتب البريد أولا");return;}var users=getUsers();var u=null;for(var i=0;i<users.length;i++){if(users[i].email===e){u=users[i];break;}}if(!u){showError("هاد البريد مامسجلش - دير حساب جديد");switchAuth('register');return;}alert("كلمة السر ديالك هي: "+u.pass);document.getElementById("loginPass").value=u.pass;};
 </script>
 <script>
 let CUR_LANG=safeGet("mch_lang")||"ar";
-const T={
-ar:{all:"الكل",cat_all:"كل التصنيفات",projects:"مشاريع",comments_count:"تعليق",likes:"إعجاب",like:"إعجاب",liked:"أعجبني",comment:"تعليق",saved:"محفوظ",save_btn:"حفظ",view:"عرض",project_label:"مشروع",no_projects:"لا توجد مشاريع بعد - 0",be_first:"كون أول واحد ينشر!",first_project:"+ نشر أول مشروع",no_comments:"لا توجد تعليقات بعد",no_fav:"لا توجد مفضلة بعد",market_empty:"السوق خاوي دابا",no_inv:"لا توجد اختراعات بعد - 0",no_contract:"لا توجد اتفاقات بعد - 0",enter_group:"دخل للمجموعة",group_label:"مجموعة:",delete:"حذف",invention:"اختراع",no_photos:"لا توجد تصاور بعد",no_videos:"لا توجد فيديوهات بعد",no_stories:"لا توجد سطوريات بعد"},
-fr:{all:"Tout",cat_all:"Toutes les catégories",projects:"Projets",comments_count:"commentaires",likes:"J'aime",like:"J'aime",liked:"J'aime",comment:"Commenter",saved:"Enregistré",save_btn:"Enregistrer",view:"Voir",project_label:"Projet",no_projects:"Aucun projet - 0",be_first:"Sois le premier !",first_project:"+ Publier le premier projet",no_comments:"Aucun commentaire",no_fav:"Aucun favori",market_empty:"Le marché est vide",no_inv:"Aucune invention - 0",no_contract:"Aucun accord - 0",enter_group:"Entrer",group_label:"Groupe :",delete:"Supprimer",invention:"Invention",no_photos:"Aucune photo",no_videos:"Aucune vidéo",no_stories:"Aucune story"},
-en:{all:"All",cat_all:"All categories",projects:"Projects",comments_count:"comments",likes:"likes",like:"Like",liked:"Liked",comment:"Comment",saved:"Saved",save_btn:"Save",view:"View",project_label:"Project",no_projects:"No projects yet - 0",be_first:"Be the first!",first_project:"+ Publish first project",no_comments:"No comments yet",no_fav:"No favorites yet",market_empty:"Market is empty",no_inv:"No inventions yet - 0",no_contract:"No agreements yet - 0",enter_group:"Join",group_label:"Group:",delete:"Delete",invention:"Invention",no_photos:"No photos yet",no_videos:"No videos yet",no_stories:"No stories yet"},
-de:{all:"Alle",cat_all:"Alle Kategorien",projects:"Projekte",comments_count:"Kommentare",likes:"Gefällt mir",like:"Gefällt mir",liked:"Gefällt mir",comment:"Kommentieren",saved:"Gespeichert",save_btn:"Speichern",view:"Ansehen",project_label:"Projekt",no_projects:"Noch keine Projekte - 0",be_first:"Sei der Erste!",first_project:"+ Erstes Projekt",no_comments:"Noch keine Kommentare",no_fav:"Keine Favoriten",market_empty:"Markt ist leer",no_inv:"Keine Erfindungen - 0",no_contract:"Keine Vereinbarungen - 0",enter_group:"Beitreten",group_label:"Gruppe:",delete:"Löschen",invention:"Erfindung",no_photos:"Noch keine Fotos",no_videos:"Noch keine Videos",no_stories:"Noch keine Stories"},
-es:{all:"Todo",cat_all:"Todas las categorías",projects:"Proyectos",comments_count:"comentarios",likes:"Me gusta",like:"Me gusta",liked:"Me gusta",comment:"Comentar",saved:"Guardado",save_btn:"Guardar",view:"Ver",project_label:"Proyecto",no_projects:"Sin proyectos - 0",be_first:"¡Sé el primero!",first_project:"+ Publicar primer proyecto",no_comments:"Sin comentarios",no_fav:"Sin favoritos",market_empty:"El mercado está vacío",no_inv:"Sin inventos - 0",no_contract:"Sin acuerdos - 0",enter_group:"Entrar",group_label:"Grupo:",delete:"Eliminar",invention:"Invento",no_photos:"Sin fotos todavía",no_videos:"Sin vídeos todavía",no_stories:"Sin historias todavía"}
-};
+const T={ar:{all:"الكل",cat_all:"كل التصنيفات",projects:"مشاريع",comments_count:"تعليق",likes:"إعجاب",like:"إعجاب",liked:"أعجبني",comment:"تعليق",saved:"محفوظ",save_btn:"حفظ",view:"عرض",project_label:"مشروع",no_projects:"لا توجد مشاريع بعد - 0",be_first:"كون أول واحد ينشر!",first_project:"+ نشر أول مشروع",no_comments:"لا توجد تعليقات بعد",no_fav:"لا توجد مفضلة بعد",market_empty:"السوق خاوي دابا",no_inv:"لا توجد اختراعات بعد - 0",no_contract:"لا توجد اتفاقات بعد - 0",enter_group:"دخل للمجموعة",group_label:"مجموعة:",delete:"حذف",invention:"اختراع",no_photos:"لا توجد تصاور بعد",no_videos:"لا توجد فيديوهات بعد",no_stories:"لا توجد سطوريات بعد",shares:"مشاركة",share:"مشاركة",shared:"تمت المشاركة",write_comment:"كتب تعليق...",show_all_comments:"شوف كل التعليقات",hide_comments:"خبي التعليقات",views:"مشاهدة"},fr:{all:"Tout",cat_all:"Toutes les catégories",projects:"Projets",comments_count:"commentaires",likes:"J'aime",like:"J'aime",liked:"J'aime",comment:"Commenter",saved:"Enregistré",save_btn:"Enregistrer",view:"Voir",project_label:"Projet",no_projects:"Aucun projet - 0",be_first:"Sois le premier !",first_project:"+ Publier le premier projet",no_comments:"Aucun commentaire",no_fav:"Aucun favori",market_empty:"Le marché est vide",no_inv:"Aucune invention - 0",no_contract:"Aucun accord - 0",enter_group:"Entrer",group_label:"Groupe :",delete:"Supprimer",invention:"Invention",no_photos:"Aucune photo",no_videos:"Aucune vidéo",no_stories:"Aucune story",shares:"partages",share:"Partager",shared:"Partagé",write_comment:"Écrire un commentaire...",show_all_comments:"Voir tous les commentaires",hide_comments:"Masquer",views:"vues"},en:{all:"All",cat_all:"All categories",projects:"Projects",comments_count:"comments",likes:"likes",like:"Like",liked:"Liked",comment:"Comment",saved:"Saved",save_btn:"Save",view:"View",project_label:"Project",no_projects:"No projects yet - 0",be_first:"Be the first!",first_project:"+ Publish first project",no_comments:"No comments yet",no_fav:"No favorites yet",market_empty:"Market is empty",no_inv:"No inventions yet - 0",no_contract:"No agreements yet - 0",enter_group:"Join",group_label:"Group:",delete:"Delete",invention:"Invention",no_photos:"No photos yet",no_videos:"No videos yet",no_stories:"No stories yet",shares:"shares",share:"Share",shared:"Shared",write_comment:"Write a comment...",show_all_comments:"See all comments",hide_comments:"Hide comments",views:"views"},de:{all:"Alle",cat_all:"Alle Kategorien",projects:"Projekte",comments_count:"Kommentare",likes:"Gefällt mir",like:"Gefällt mir",liked:"Gefällt mir",comment:"Kommentieren",saved:"Gespeichert",save_btn:"Speichern",view:"Ansehen",project_label:"Projekt",no_projects:"Noch keine Projekte - 0",be_first:"Sei der Erste!",first_project:"+ Erstes Projekt",no_comments:"Noch keine Kommentare",no_fav:"Keine Favoriten",market_empty:"Markt ist leer",no_inv:"Keine Erfindungen - 0",no_contract:"Keine Vereinbarungen - 0",enter_group:"Beitreten",group_label:"Gruppe:",delete:"Löschen",invention:"Erfindung",no_photos:"Noch keine Fotos",no_videos:"Noch keine Videos",no_stories:"Noch keine Stories",shares:"Teilen",share:"Teilen",shared:"Geteilt",write_comment:"Kommentar schreiben...",show_all_comments:"Alle Kommentare ansehen",hide_comments:"Ausblenden",views:"Aufrufe"},es:{all:"Todo",cat_all:"Todas las categorías",projects:"Proyectos",comments_count:"comentarios",likes:"Me gusta",like:"Me gusta",liked:"Me gusta",comment:"Comentar",saved:"Guardado",save_btn:"Guardar",view:"Ver",project_label:"Proyecto",no_projects:"Sin proyectos - 0",be_first:"¡Sé el primero!",first_project:"+ Publicar primer proyecto",no_comments:"Sin comentarios",no_fav:"Sin favoritos",market_empty:"El mercado está vacío",no_inv:"Sin inventos - 0",no_contract:"Sin acuerdos - 0",enter_group:"Entrar",group_label:"Grupo:",delete:"Eliminar",invention:"Invento",no_photos:"Sin fotos todavía",no_videos:"Sin vídeos todavía",no_stories:"Sin historias todavía",shares:"compartidos",share:"Compartir",shared:"Compartido",write_comment:"Escribe un comentario...",show_all_comments:"Ver todos los comentarios",hide_comments:"Ocultar",views:"vistas"}};
 const CAT_T={ar:["مبرمجون","فلاحة","تكنولوجيا واختراعات","حرفيون","نساء","أكل ومقاهي","تجارة","تعليم","صحة وجمال","عقار","بيئة","رياضة","سياحة","خدمات"],fr:["Programmeurs","Agriculture","Technologie et inventions","Artisans","Femmes","Nourriture et cafés","Commerce","Éducation","Santé et beauté","Immobilier","Environnement","Sport","Tourisme","Services"],en:["Programmers","Farming","Tech & Inventions","Craftsmen","Women","Food & Cafes","Trade","Education","Health & Beauty","Real Estate","Environment","Sport","Tourism","Services"],de:["Programmierer","Landwirtschaft","Technologie & Erfindungen","Handwerker","Frauen","Essen & Cafés","Handel","Bildung","Gesundheit & Schönheit","Immobilien","Umwelt","Sport","Tourismus","Dienstleistungen"],es:["Programadores","Agricultura","Tecnología e inventos","Artesanos","Mujeres","Comida y cafés","Comercio","Educación","Salud y belleza","Inmobiliaria","Medio ambiente","Deporte","Turismo","Servicios"]};
 function tr(k){try{return (T[CUR_LANG]&&T[CUR_LANG][k])||T.ar[k]||k;}catch(e){return k;}}
 function catName(idx){try{return CAT_T[CUR_LANG][idx]||CAT_T.ar[idx];}catch(e){return "";}}
 let currentUser=safeJSON("mch_session",null)||window.__cu||null;
-let projects=safeJSON("mch_projects",[]);let inventions=safeJSON("mch_inventions",[]);let contracts=safeJSON("mch_contracts",[]);let reels=safeJSON("mch_reels",[]);let favs=safeJSON("mch_favs",[]);let likes=safeJSON("mch_likes",[]);let comments=safeJSON("mch_comments",{});
+let projects=safeJSON("mch_projects",[]);let inventions=safeJSON("mch_inventions",[]);let contracts=safeJSON("mch_contracts",[]);let reels=safeJSON("mch_reels",[]);let favs=safeJSON("mch_favs",[]);let likes=safeJSON("mch_likes",[]);let comments=safeJSON("mch_comments",{});let shares=safeJSON("mch_shares",{});let likeCounts=safeJSON("mch_like_counts",{});let viewCounts=safeJSON("mch_views",{});
 let myMedia=safeJSON("mch_my_media",[]);let supportMsgs=safeJSON("mch_support",[]);let follows=safeJSON("mch_follows",[]);
-if(!Array.isArray(projects))projects=[];if(!Array.isArray(inventions))inventions=[];if(!Array.isArray(contracts))contracts=[];if(!Array.isArray(reels))reels=[];if(!Array.isArray(favs))favs=[];if(!Array.isArray(likes))likes=[];if(!Array.isArray(myMedia))myMedia=[];if(!Array.isArray(supportMsgs))supportMsgs=[];if(!Array.isArray(follows))follows=[];if(typeof comments!=="object"||comments===null)comments={};
-let profileTab="projects";let clicks=0,currentPost=null,storyIndex=0,storyTimer=null,curFilter="";
+if(!Array.isArray(projects))projects=[];if(!Array.isArray(inventions))inventions=[];if(!Array.isArray(contracts))contracts=[];if(!Array.isArray(reels))reels=[];if(!Array.isArray(favs))favs=[];if(!Array.isArray(likes))likes=[];if(!Array.isArray(myMedia))myMedia=[];if(!Array.isArray(supportMsgs))supportMsgs=[];if(!Array.isArray(follows))follows=[];if(typeof comments!=="object"||comments===null)comments={};if(typeof shares!=="object"||shares===null)shares={};if(typeof likeCounts!=="object"||likeCounts===null)likeCounts={};if(typeof viewCounts!=="object"||viewCounts===null)viewCounts={};
+let profileTab="projects";let clicks=0,currentPost=null,storyIndex=0,storyTimer=null,curFilter="",currentSharePost=null,openComments={};
 let selectedPubMedia="",selectedPubType="photo",selectedProjectMedia="",selectedReelVideo="";
 function readFile(f,cb){let r=new FileReader();r.onload=e=>cb(e.target.result);r.readAsDataURL(f);}
 function onPubFile(input,type){let f=input.files[0];if(!f)return;selectedPubType=type;readFile(f,data=>{selectedPubMedia=data;let box=document.getElementById("pubPreview");box.style.display="block";box.innerHTML=type==="video"?'<video controls src="'+data+'"></video>':'<img src="'+data+'">';});}
@@ -386,9 +250,9 @@ function doLogout(){try{localStorage.removeItem("mch_session");}catch(e){}curren
 function syncUserUI(){try{if(window.__cu)currentUser=window.__cu;if(!currentUser)return;var a=document.getElementById("topAv");if(a)a.textContent=(currentUser.name||"م")[0];var b=document.getElementById("topAvBtn");if(b){b.textContent=(currentUser.name||"م")[0];if(currentUser.avatar){b.innerHTML='<img src="'+currentUser.avatar+'">';}}}catch(e){}}
 window.syncUserUI=syncUserUI;
 function setFilter(c,btn){curFilter=c;document.querySelectorAll(".filter-row button").forEach(b=>b.classList.remove("active"));if(btn)btn.classList.add("active");let f=document.getElementById("filterCat");if(f)f.value=c;try{renderFeed();}catch(e){}}
-function renderCats(){try{let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");if(sel){sel.innerHTML="";CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);sel.appendChild(o);});}if(f){f.innerHTML="";let o0=document.createElement("option");o0.value="";o0.textContent=tr("cat_all");f.appendChild(o0);CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);f.appendChild(o);});}let fr=document.getElementById("filterRow");if(fr){fr.innerHTML='<button type="button" class="active" onclick="setFilter(\'\',this)">'+tr("all")+'</button>'+CATS.slice(0,7).map((c,i)=>'<button type="button" onclick="setFilter(\''+c+'\',this)">'+catName(i)+'</button>').join("");}let g=document.getElementById("catGrid");if(g){g.innerHTML="";CATS.forEach((c,i)=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<img src='"+CAT_IMGS[c]+"' style='width:100%;height:88px;object-fit:cover;border-radius:14px;margin-bottom:8px'><b style='font-size:13px'>"+catName(i)+"</b><p class='small'>"+n+" "+tr("projects")+"</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showSection("projects");renderFeed();};g.appendChild(d);});}let st=document.getElementById("stories");if(st){st.innerHTML=CATS.map((c,i)=>{let n=projects.filter(p=>p.category===c).length;return "<div class='story' onclick='openStory("+i+")'><img src='"+CAT_IMGS[c]+"'><div class='dot'>"+catName(i)[0]+"</div><div class='bg'><span>"+catName(i)+"</span><span>"+n+" "+tr("projects")+"</span></div></div>";}).join("");}}catch(e){}}
+function renderCats(){try{let sel=document.getElementById("pCat");let f=document.getElementById("filterCat");if(sel){sel.innerHTML="";CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);sel.appendChild(o);});}if(f){f.innerHTML="";let o0=document.createElement("option");o0.value="";o0.textContent=tr("cat_all");f.appendChild(o0);CATS.forEach((c,i)=>{let o=document.createElement("option");o.value=c;o.textContent=catName(i);f.appendChild(o);});}let fr=document.getElementById("filterRow");if(fr){fr.innerHTML='<button type="button" class="active" onclick="setFilter(\'\',this)">'+tr("all")+'</button>'+CATS.slice(0,7).map((c,i)=>'<button type="button" onclick="setFilter(\''+c+'\',this)">'+catName(i)+'</button>').join("");}let g=document.getElementById("catGrid");if(g){g.innerHTML="";CATS.forEach((c,i)=>{let n=projects.filter(p=>p.category===c).length;let d=document.createElement("div");d.className="card";d.style.cursor="pointer";d.innerHTML="<img src='"+CAT_IMGS[c]+"' style='width:100%;height:88px;object-fit:cover;border-radius:12px;margin-bottom:8px'><b style='font-size:13px'>"+catName(i)+"</b><p class='small'>"+n+" "+tr("projects")+"</p>";d.onclick=()=>{document.getElementById("filterCat").value=c;showSection("projects");renderFeed();};g.appendChild(d);});}let st=document.getElementById("stories");if(st){st.innerHTML=CATS.map((c,i)=>{let n=projects.filter(p=>p.category===c).length;return "<div class='story' onclick='openStory("+i+")'><img src='"+CAT_IMGS[c]+"'><div class='dot'>"+catName(i)[0]+"</div><div class='bg'><span>"+catName(i)+"</span><span>"+n+" "+tr("projects")+"</span></div></div>";}).join("");}}catch(e){}}
 function openStory(i){storyIndex=i;renderStory();document.getElementById("storyViewer").classList.add("show");startStoryTimer();}
-function renderStory(){let c=CATS[storyIndex];let n=projects.filter(p=>p.category===c).length;document.getElementById("storyImg").src=CAT_IMGS[c];document.getElementById("storyProgress").innerHTML=CATS.map((_,idx)=>"<div><i style='width:"+(idx<storyIndex?100:idx===storyIndex?50:0)+"%'></i></div>").join("");document.getElementById("storyTitle").textContent=catName(storyIndex);document.getElementById("storyDesc").textContent=CAT_DESC_AR[storyIndex]||"";document.getElementById("storyCount").textContent=n+" "+tr("projects");document.getElementById("storyUser").textContent="Mchrou3i • "+catName(storyIndex);}
+function renderStory(){let c=CATS[storyIndex];let n=projects.filter(p=>p.category===c).length;document.getElementById("storyImg").src=CAT_IMGS[c];document.getElementById("storyProgress").innerHTML=CATS.map((_,idx)=>"<div><i style='width:"+(idx<storyIndex?100:idx===storyIndex?50:0)+"%'></i></div>").join("");document.getElementById("storyTitle").textContent=catName(storyIndex);document.getElementById("storyDesc").textContent=CAT_DESC_AR[storyIndex]||"";document.getElementById("storyCount").textContent=n+" "+tr("projects");document.getElementById("storyUser").textContent="Mchrou3i PRO • "+catName(storyIndex);}
 function startStoryTimer(){clearTimeout(storyTimer);storyTimer=setTimeout(()=>{if(storyIndex<CATS.length-1){storyIndex++;renderStory();startStoryTimer();}else closeStory();},4000);}
 function nextStory(){if(storyIndex<CATS.length-1){storyIndex++;renderStory();startStoryTimer();}else closeStory();}
 function prevStory(){if(storyIndex>0){storyIndex--;renderStory();startStoryTimer();}}
@@ -398,105 +262,53 @@ window.loadData=loadData;
 function escapeHtml(s){return String(s==null?"":s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
 function catLabel(cat){let i=CATS.indexOf(cat);return i>=0?catName(i):cat;}
 function isVideoSrc(src){return typeof src==="string" && (src.indexOf("data:video")==0 || src.indexOf(".mp4")>-1);}
-function postCard(p){let liked=likes.indexOf(p.id)>-1;let cmt=(comments[p.id]||[]).length;let img=p.image||CAT_IMGS[p.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(p.image);let fav=favs.indexOf(p.id)>-1;return '<div class="card"><div class="post-head"><div class="avatar">'+escapeHtml((p.owner_name||"م")[0])+'</div><div><b>'+escapeHtml(p.owner_name||"مستخدم")+'</b><span>'+escapeHtml(p.city||"")+' • '+catLabel(p.category||"")+'</span></div><span class="pill" style="margin-inline-start:auto">'+tr("project_label")+'</span></div><div class="post-text"><b>'+escapeHtml(p.title||"")+'</b><br>'+escapeHtml((p.description||"").slice(0,200))+'</div>'+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img class="post-img" src="'+img+'" onerror="this.src=\'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80\'">')+'<div class="small">'+(liked?1:0)+' '+tr("likes")+' • '+cmt+' '+tr("comments_count")+'</div><div class="post-actions"><button type="button" class="'+(liked?"liked":"")+'" onclick="toggleLike(\''+p.id+'\')">♥ '+(liked?tr("liked"):tr("like"))+'</button><button type="button" onclick="openPost(\''+p.id+'\')">💬 '+tr("comment")+'</button><button type="button" onclick="toggleFav(\''+p.id+'\')">'+(fav?"♥ "+tr("saved"):"♡ "+tr("save_btn"))+'</button><button type="button" onclick="openPost(\''+p.id+'\')">↗ '+tr("view")+'</button></div></div>';}
+function getLikeCount(p){if(likeCounts[p.id]!=null)return likeCounts[p.id];return likes.indexOf(p.id)>-1?1:0;}
+function getShareCount(p){return shares[p.id]||0;}
+function getCommentsArr(p){return comments[p.id]||[];}
+function getViews(p){return viewCounts[p.id]||Math.floor(120+Math.random()*400);}
+function commentsHtml(p){let list=getCommentsArr(p);let showAll=openComments[p.id];let toShow=showAll?list:list.slice(-2);let html="";if(list.length){html+=toShow.map(c=>"<div class='c-item'><div class='c-av'>"+escapeHtml((c.user||"م")[0])+"</div><div class='c-bubble'><b>"+escapeHtml(c.user)+"</b>"+escapeHtml(c.text)+"</div></div>").join("");if(list.length>2){html+="<button type='button' onclick=\"toggleComments('"+p.id+"')\" style='border:0;background:none;color:#0B3D2E;font-weight:800;font-size:11.5px;cursor:pointer;margin:4px 0'>"+(showAll?tr("hide_comments"):tr("show_all_comments")+" ("+list.length+")")+"</button>";}}else{html+="<p class='small' style='padding:4px 2px'>"+tr("no_comments")+"</p>";}return html;}
+function postCard(p){let liked=likes.indexOf(p.id)>-1;let likeN=getLikeCount(p);let cmt=getCommentsArr(p).length;let sh=getShareCount(p);let vw=getViews(p);let img=p.image||CAT_IMGS[p.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(p.image);let fav=favs.indexOf(p.id)>-1;let shared=sh>0;return '<div class="card"><div class="post-head"><div class="avatar">'+escapeHtml((p.owner_name||"م")[0])+'</div><div style="flex:1"><b>'+escapeHtml(p.owner_name||"مستخدم")+' <span class="verified">✓</span></b><span>'+escapeHtml(p.city||"الدار البيضاء")+' • '+catLabel(p.category||"")+'</span><span class="time">الآن • 👁 '+vw+' '+tr("views")+'</span></div><span class="pill">'+tr("project_label")+' PRO</span></div><div class="post-text"><b>'+escapeHtml(p.title||"")+'</b><br>'+escapeHtml((p.description||"").slice(0,200))+'</div>'+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img class="post-img" src="'+img+'" onclick="openPost(\''+p.id+'\')" onerror="this.src=\'https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=600&q=80\'">')+'<div class="stats-bar"><div class="left"><span><span class="heart-mini">♥</span> <b>'+likeN+'</b> '+tr("likes")+'</span><span><b>'+cmt+'</b> '+tr("comments_count")+'</span></div><span><b>'+sh+'</b> '+tr("shares")+' • 👁 '+vw+'</span></div><div class="post-actions"><button type="button" class="'+(liked?"liked":"")+'" onclick="toggleLike(\''+p.id+'\')">'+(liked?"♥":"♡")+' '+(liked?tr("liked"):tr("like"))+' • '+likeN+'</button><button type="button" class="'+(openComments[p.id]?"active-c":"")+'" onclick="toggleComments(\''+p.id+'\')">💬 '+tr("comment")+' • '+cmt+'</button><button type="button" class="'+(shared?"shared":"")+'" onclick="openShare(\''+p.id+'\')">↗ '+tr("share")+' • '+sh+'</button><button type="button" onclick="toggleFav(\''+p.id+'\')">'+(fav?"♥ "+tr("saved"):"♡ "+tr("save_btn"))+'</button></div><div class="comments-box"><div id="comments-'+p.id+'">'+commentsHtml(p)+'</div><div class="comment-input-row"><div class="avatar" style="width:28px;height:28px;font-size:11px">'+escapeHtml((currentUser&&currentUser.name?currentUser.name:"م")[0])+'</div><input id="input-'+p.id+'" placeholder="'+tr("write_comment")+'" onkeydown="if(event.key===\'Enter\')addInlineComment(\''+p.id+'\')"><button type="button" onclick="addInlineComment(\''+p.id+'\')">➤</button></div></div></div>';}
 function renderFeed(){try{let q=(document.getElementById("searchP").value||"").toLowerCase();let cat=(document.getElementById("filterCat")&&document.getElementById("filterCat").value)||curFilter;let list=projects.filter(p=>(!cat||p.category===cat)&&(!q||(p.title||"").toLowerCase().indexOf(q)>-1));let feedEl=document.getElementById("feed");if(feedEl)feedEl.innerHTML=list.length?list.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"<br>"+tr("be_first")+"</p><br><button type='button' class='btn' onclick='openComposer()'>"+tr("first_project")+"</button></div>";let pl=document.getElementById("projectList");if(pl)pl.innerHTML=feedEl?feedEl.innerHTML:"";renderFavs();}catch(e){}}
-function renderReels(){try{let data=reels.length?reels:DEFAULT_REELS;let row=document.getElementById("reelsRow");if(row)row.innerHTML=data.slice(0,5).map((r,i)=>"<div class='reel' onclick='showSection(\"reels\")'><video muted loop autoplay playsinline src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' poster='"+(r.img||CAT_IMGS["خدمات"])+"'></video><div class='rt'><b>"+escapeHtml(r.title)+"</b><br><span>"+escapeHtml(r.user||"")+"</span></div></div>").join("");let list=document.getElementById("reelsList");if(list)list.innerHTML=data.map((r,i)=>"<div class='card'><div class='post-head'><div class='avatar'>▶</div><div><b>"+escapeHtml(r.title)+"</b><span>Reel • "+escapeHtml(r.user||"")+"</span></div></div><div class='video-box'><video controls poster='"+(r.img||CAT_IMGS["خدمات"])+"'><source src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' type='video/mp4'></video></div><p style='font-size:12.5px;margin-top:8px'>"+escapeHtml(r.desc||"")+"</p></div>").join("");}catch(e){}}
+function renderReels(){try{let data=reels.length?reels:DEFAULT_REELS;let row=document.getElementById("reelsRow");if(row)row.innerHTML=data.slice(0,5).map((r,i)=>"<div class='reel' onclick='showSection(\"reels\")'><video muted loop autoplay playsinline src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' poster='"+(r.img||CAT_IMGS["خدمات"])+"'></video><div class='rt'><b>"+escapeHtml(r.title)+"</b><br><span>"+escapeHtml(r.user||"")+"</span></div></div>").join("");let list=document.getElementById("reelsList");if(list)list.innerHTML=data.map((r,i)=>"<div class='card'><div class='post-head'><div class='avatar'>▶</div><div><b>"+escapeHtml(r.title)+" <span class='verified'>✓</span></b><span>Reel PRO • "+escapeHtml(r.user||"")+"</span></div></div><div class='video-box'><video controls poster='"+(r.img||CAT_IMGS["خدمات"])+"'><source src='"+(r.video||REEL_VIDEOS[i%REEL_VIDEOS.length])+"' type='video/mp4'></video></div><p style='font-size:12.5px;margin-top:8px'>"+escapeHtml(r.desc||"")+"</p><div class='post-actions'><button type='button' onclick=\"openShare('reel"+i+"')\">↗ "+tr("share")+"</button><button type='button' onclick=\"openPost('"+(projects[0]?projects[0].id:"")+"')\">💬 "+tr("comment")+"</button></div></div>").join("");}catch(e){}}
 function addReel(){let t=document.getElementById("reelTitle").value.trim();let v=selectedReelVideo||REEL_VIDEOS[Math.floor(Math.random()*REEL_VIDEOS.length)];let d=document.getElementById("reelDesc").value.trim();if(!t)return alert("كتب عنوان الريل");reels.unshift({title:t,desc:d,user:currentUser?currentUser.name:"ضيف",video:v,img:CAT_IMGS["خدمات"]});safeSet("mch_reels",JSON.stringify(reels));selectedReelVideo="";document.getElementById("reelPreview").style.display="none";renderReels();alert("تم نشر الريل ✅");}
-function renderGroups(){try{let el=document.getElementById("groupsList");if(!el)return;el.innerHTML=CATS.map((c,i)=>"<div class='card'><img src='"+CAT_IMGS[c]+"' style='width:100%;height:100px;object-fit:cover;border-radius:14px;margin-bottom:8px'><div class='post-head'><div class='avatar'>"+catName(i)[0]+"</div><div><b>"+tr("group_label")+" "+catName(i)+"</b><span>"+projects.filter(p=>p.category===c).length+" "+tr("projects")+"</span></div></div><p class='small'>"+(CAT_DESC_AR[i]||"")+"</p><br><button type='button' class='btn out' onclick=\"document.getElementById('filterCat').value='"+c+"';showSection('projects');renderFeed()\">"+tr("enter_group")+"</button></div>").join("");}catch(e){}}
+function renderGroups(){try{let el=document.getElementById("groupsList");if(!el)return;el.innerHTML=CATS.map((c,i)=>"<div class='card'><img src='"+CAT_IMGS[c]+"' style='width:100%;height:100px;object-fit:cover;border-radius:12px;margin-bottom:8px'><div class='post-head'><div class='avatar'>"+catName(i)[0]+"</div><div><b>"+tr("group_label")+" "+catName(i)+" <span class='verified'>✓</span></b><span>"+projects.filter(p=>p.category===c).length+" "+tr("projects")+"</span></div></div><p class='small'>"+(CAT_DESC_AR[i]||"")+"</p><br><button type='button' class='btn out' onclick=\"document.getElementById('filterCat').value='"+c+"';showSection('projects');renderFeed()\">"+tr("enter_group")+"</button></div>").join("");}catch(e){}}
 function renderMarket(){try{let el=document.getElementById("marketList");if(!el)return;el.innerHTML=projects.length?projects.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("market_empty")+"</p></div>";}catch(e){}}
-function renderInventions(){try{let el=document.getElementById("invList");if(!el)return;el.innerHTML=inventions.length?inventions.map(i=>'<div class="card"><img src="'+CAT_IMGS["تكنولوجيا واختراعات"]+'" style="width:100%;height:100px;object-fit:cover;border-radius:14px;margin-bottom:8px"><div class="post-head"><div class="avatar">💡</div><div><b>'+escapeHtml(i.title||"")+'</b><span>'+tr("invention")+'</span></div></div><p style="font-size:12.5px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_inv")+"</p></div>";}catch(e){}}
+function renderInventions(){try{let el=document.getElementById("invList");if(!el)return;el.innerHTML=inventions.length?inventions.map(i=>'<div class="card"><img src="'+CAT_IMGS["تكنولوجيا واختراعات"]+'" style="width:100%;height:100px;object-fit:cover;border-radius:12px;margin-bottom:8px"><div class="post-head"><div class="avatar">💡</div><div><b>'+escapeHtml(i.title||"")+' <span class="verified">✓</span></b><span>'+tr("invention")+' PRO</span></div></div><p style="font-size:12.5px">'+escapeHtml(i.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_inv")+"</p></div>";}catch(e){}}
 function addInvention(){let t=document.getElementById("invTitle").value.trim();let d=document.getElementById("invDesc").value.trim();if(!t)return alert("كتب عنوان");inventions.unshift({id:"inv"+Date.now(),title:t,description:d});safeSet("mch_inventions",JSON.stringify(inventions));document.getElementById("invTitle").value="";document.getElementById("invDesc").value="";renderInventions();alert("تم نشر الاختراع ✅");}
-function renderContracts(){try{let el=document.getElementById("contractList");if(!el)return;el.innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+'</h3><p class="small">'+escapeHtml(c.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_contract")+"</p></div>";}catch(e){}}
-function addProject(){let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();let img=selectedProjectMedia||"";if(!t||!d)return alert("كمل الاسم والوصف");let newP={id:"local"+Date.now(),title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف",image:img};projects.unshift(newP);safeSet("mch_projects",JSON.stringify(projects));syncToServer("projects",{title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"",image:img});document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";selectedProjectMedia="";document.getElementById("pPreview").style.display="none";closeComposer();loadData();showSection("home");alert("تم نشر مشروعك ✅");}
-function toggleLike(id){if(likes.indexOf(id)>-1)likes=likes.filter(x=>x!==id);else likes.push(id);safeSet("mch_likes",JSON.stringify(likes));syncToServer("likes",{project_id:String(id),user_email:currentUser?currentUser.email:""});renderFeed();}
+function renderContracts(){try{let el=document.getElementById("contractList");if(!el)return;el.innerHTML=contracts.length?contracts.map(c=>'<div class="card"><h3>'+escapeHtml(c.title||"")+' <span class="verified">✓</span></h3><p class="small">'+escapeHtml(c.description||"")+'</p></div>').join(""):"<div class='card'><p class='small'>"+tr("no_contract")+"</p></div>";}catch(e){}}
+function addProject(){let t=document.getElementById("pTitle").value.trim();let d=document.getElementById("pDesc").value.trim();let cat=document.getElementById("pCat").value;let city=document.getElementById("pCity").value.trim();let img=selectedProjectMedia||"";if(!t||!d)return alert("كمل الاسم والوصف");let newP={id:"local"+Date.now(),title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف",image:img};projects.unshift(newP);safeSet("mch_projects",JSON.stringify(projects));syncToServer("projects",{title:t,description:d,category:cat,city:city,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"",image:img});document.getElementById("pTitle").value="";document.getElementById("pDesc").value="";selectedProjectMedia="";document.getElementById("pPreview").style.display="none";closeComposer();loadData();showSection("home");alert("تم نشر مشروعك PRO ✅");}
+function toggleLike(id){let wasLiked=likes.indexOf(id)>-1;if(wasLiked){likes=likes.filter(x=>x!==id);likeCounts[id]=Math.max(0,(likeCounts[id]||1)-1);}else{likes.push(id);likeCounts[id]=(likeCounts[id]||0)+1;}safeSet("mch_likes",JSON.stringify(likes));safeSet("mch_like_counts",JSON.stringify(likeCounts));syncToServer("likes",{project_id:String(id),user_email:currentUser?currentUser.email:""});renderFeed();}
 function toggleFav(id){if(favs.indexOf(id)>-1)favs=favs.filter(x=>x!==id);else favs.push(id);safeSet("mch_favs",JSON.stringify(favs));renderFeed();}
 function renderFavs(){try{let list=projects.filter(p=>favs.indexOf(p.id)>-1);let el=document.getElementById("favList");if(el)el.innerHTML=list.length?list.map(postCard).join(""):"<p class='small'>"+tr("no_fav")+"</p>";}catch(e){}}
-function openPost(id){currentPost=null;for(var i=0;i<projects.length;i++){if(String(projects[i].id)===String(id)){currentPost=projects[i];break;}}if(!currentPost)return;let img=currentPost.image||CAT_IMGS[currentPost.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(currentPost.image);document.getElementById("postDetail").innerHTML="<div class='post-head'><div class='avatar'>"+escapeHtml((currentPost.owner_name||"م")[0])+"</div><div><b>"+escapeHtml(currentPost.owner_name||"")+"</b><span>"+catLabel(currentPost.category||"")+" • "+escapeHtml(currentPost.city||"")+"</span></div></div>"+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img src="'+img+'" style="width:100%;height:160px;object-fit:cover;border-radius:14px;margin:8px 0">')+"<h2 style='font-size:15px'>"+escapeHtml(currentPost.title)+"</h2><p style='line-height:1.6;margin-top:6px;font-size:13px'>"+escapeHtml(currentPost.description||"")+"</p>";renderComments();document.getElementById("postModal").classList.add("show");}
+function toggleComments(id){openComments[id]=!openComments[id];let el=document.getElementById("comments-"+id);if(el){let p=projects.find(x=>String(x.id)===String(id));if(p)el.innerHTML=commentsHtml(p);}else{renderFeed();}let inp=document.getElementById("input-"+id);if(inp&&openComments[id])inp.focus();renderFeed();let el2=document.getElementById("comments-"+id);if(el2){let p2=projects.find(x=>String(x.id)===String(id));if(p2)el2.innerHTML=commentsHtml(p2);}}
+function addInlineComment(id){let inp=document.getElementById("input-"+id);if(!inp)return;let v=inp.value.trim();if(!v)return;if(!comments[id])comments[id]=[];comments[id].push({user:currentUser?currentUser.name:"ضيف",text:v});safeSet("mch_comments",JSON.stringify(comments));inp.value="";openComments[id]=true;renderFeed();}
+function openPost(id){currentPost=null;for(var i=0;i<projects.length;i++){if(String(projects[i].id)===String(id)){currentPost=projects[i];break;}}if(!currentPost)return;viewCounts[id]=(viewCounts[id]||0)+1;safeSet("mch_views",JSON.stringify(viewCounts));let img=currentPost.image||CAT_IMGS[currentPost.category]||CAT_IMGS["خدمات"];let isVideo=isVideoSrc(currentPost.image);let likeN=getLikeCount(currentPost);let cmt=getCommentsArr(currentPost).length;let sh=getShareCount(currentPost);document.getElementById("postDetail").innerHTML="<div class='post-head'><div class='avatar'>"+escapeHtml((currentPost.owner_name||"م")[0])+"</div><div><b>"+escapeHtml(currentPost.owner_name||"")+" <span class='verified'>✓</span></b><span>"+catLabel(currentPost.category||"")+" • "+escapeHtml(currentPost.city||"")+"</span></div></div>"+(isVideo?'<div class="video-box"><video controls src="'+img+'"></video></div>':'<img src="'+img+'" style="width:100%;height:160px;object-fit:cover;border-radius:12px;margin:8px 0">')+"<h2 style='font-size:15px'>"+escapeHtml(currentPost.title)+"</h2><p style='line-height:1.6;margin-top:6px;font-size:13px'>"+escapeHtml(currentPost.description||"")+"</p>";document.getElementById("postDetailStats").innerHTML="<div class='left'><span><span class='heart-mini'>♥</span> <b>"+likeN+"</b> "+tr("likes")+"</span><span><b>"+cmt+"</b> "+tr("comments_count")+"</span></div><span><b>"+sh+"</b> "+tr("shares")+"</span>";document.getElementById("postDetailActions").innerHTML="<button type='button' class='btn' style='flex:1' onclick=\"toggleLike('"+currentPost.id+"')\">♥ "+tr("like")+" • "+likeN+"</button><button type='button' class='btn out' style='flex:1' onclick=\"openShare('"+currentPost.id+"')\">↗ "+tr("share")+" • "+sh+"</button>";renderComments();document.getElementById("postModal").classList.add("show");}
 function renderComments(){let list=comments[currentPost.id]||[];document.getElementById("commentList").innerHTML=list.length?list.map(c=>"<div class='comment'><b>"+escapeHtml(c.user)+"</b><br>"+escapeHtml(c.text)+"</div>").join(""):"<p class='small'>"+tr("no_comments")+"</p>";}
 function addComment(){let v=document.getElementById("commentInput").value.trim();if(!v||!currentPost)return;if(!comments[currentPost.id])comments[currentPost.id]=[];comments[currentPost.id].push({user:currentUser?currentUser.name:"ضيف",text:v});safeSet("mch_comments",JSON.stringify(comments));document.getElementById("commentInput").value="";renderComments();renderFeed();}
-function addContract(){let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();if(!t||!d)return alert("كمل العنوان");let nc={id:"c"+Date.now(),title:t,description:d,owner_email:currentUser?currentUser.email:""};contracts.unshift(nc);safeSet("mch_contracts",JSON.stringify(contracts));loadData();alert("تم إنشاء الاتفاق ✅");}
-function sendSupport(){let n=document.getElementById("supName").value.trim();let m=document.getElementById("supMsg").value.trim();if(!m)return alert("كتب الرسالة");supportMsgs.unshift({name:n||(currentUser?currentUser.name:"ضيف"),message:m,email:currentUser?currentUser.email:"",date:new Date().toLocaleDateString()});safeSet("mch_support",JSON.stringify(supportMsgs));syncToServer("support_messages",{name:n,message:m,email:currentUser?currentUser.email:""});document.getElementById("supMsg").value="";renderSupport();alert("تم إرسال رسالتك للدعم ✅");}
-function renderSupport(){try{let el=document.getElementById("supportList");if(!el)return;el.innerHTML=supportMsgs.length?supportMsgs.map(s=>'<div class="card"><b>'+escapeHtml(s.name)+'</b><p class="small">'+escapeHtml(s.message)+'</p><span class="small">'+escapeHtml(s.date||"")+'</span></div>').join(""):"<div class='card'><p class='small'>لا توجد رسائل بعد</p></div>";}catch(e){}}
-function saveProfile(){
-let first=document.getElementById("uFirst").value.trim();let last=document.getElementById("uLast").value.trim();
-let name=(first+" "+last).trim()||(currentUser?currentUser.name:"");
-let bio=document.getElementById("uBio").value.trim();let email=document.getElementById("uEmail").value.trim();let phone=document.getElementById("uPhone").value.trim();let city=document.getElementById("uCity").value.trim();
-if(!currentUser) currentUser={};
-currentUser=Object.assign({},currentUser,{first:first,last:last,name:name,bio:bio,email:email,phone:phone,city:city});
-safeSet("mch_session",JSON.stringify(currentUser));
-let users=getUsers();let idx=-1;for(var i=0;i<users.length;i++){if(users[i].email===currentUser.email||users[i].email===email){idx=i;break;}}if(idx>=0){users[idx]=Object.assign({},users[idx],{first:first,last:last,name:name,bio:bio,email:email,phone:phone,city:city,avatar:currentUser.avatar});saveUsers(users);}
-syncUserUI();renderProfile();alert("تم حفظ حسابك ✅");
-}
-function saveProfilePhotos(){safeSet("mch_session",JSON.stringify(currentUser));closeEditProfile();syncUserUI();renderProfile();alert("تم حفظ التصاور ✅");}
+function getShareLink(id){let p=projects.find(x=>String(x.id)===String(id));let base=location.origin+location.pathname;let title=p?p.title:"Mchrou3i PRO";return base+"?post="+encodeURIComponent(id)+"&title="+encodeURIComponent(title);}
+function openShare(id){currentSharePost=projects.find(x=>String(x.id)===String(id))||{id:id,title:"Mchrou3i PRO"};let link=getShareLink(id);document.getElementById("shareTitle").textContent="↗ "+tr("share")+" - "+(currentSharePost.title||"");document.getElementById("shareDesc").textContent=currentSharePost.description||"Mchrou3i PRO - منصة المشاريع الاحترافية";document.getElementById("shareLinkInput").value=link;document.getElementById("shareSheet").classList.add("show");}
+function doCountShare(){if(!currentSharePost)return;let id=currentSharePost.id;shares[id]=(shares[id]||0)+1;safeSet("mch_shares",JSON.stringify(shares));renderFeed();}
+function shareWhatsApp(){if(!currentSharePost)return;doCountShare();let link=getShareLink(currentSharePost.id);let txt="شوف هاد المشروع في Mchrou3i PRO: "+currentSharePost.title+" "+link;window.open("https://wa.me/?text="+encodeURIComponent(txt),"_blank");closeShare();}
+function shareFacebook(){if(!currentSharePost)return;doCountShare();let link=getShareLink(currentSharePost.id);window.open("https://www.facebook.com/sharer/sharer.php?u="+encodeURIComponent(link),"_blank");closeShare();}
+function shareNative(){if(!currentSharePost)return;let link=getShareLink(currentSharePost.id);let txt="شوف هاد المشروع في Mchrou3i PRO: "+currentSharePost.title;if(navigator.share){navigator.share({title:currentSharePost.title,text:txt,url:link}).then(()=>{doCountShare();closeShare();}).catch(()=>{});}else{copyShareLink();}}
+function copyShareLink(){let inp=document.getElementById("shareLinkInput");if(inp){inp.select();try{navigator.clipboard.writeText(inp.value);}catch(e){document.execCommand("copy");}doCountShare();alert("تم نسخ الرابط PRO ✅ - "+inp.value);}closeShare();}
+function addContract(){let t=document.getElementById("ctTitle").value.trim();let d=document.getElementById("ctDesc").value.trim();if(!t||!d)return alert("كمل العنوان");let nc={id:"c"+Date.now(),title:t,description:d,owner_email:currentUser?currentUser.email:""};contracts.unshift(nc);safeSet("mch_contracts",JSON.stringify(contracts));loadData();alert("تم إنشاء الاتفاق PRO ✅");}
+function sendSupport(){let n=document.getElementById("supName").value.trim();let m=document.getElementById("supMsg").value.trim();if(!m)return alert("كتب الرسالة");supportMsgs.unshift({name:n||(currentUser?currentUser.name:"ضيف"),message:m,email:currentUser?currentUser.email:"",date:new Date().toLocaleDateString()});safeSet("mch_support",JSON.stringify(supportMsgs));syncToServer("support_messages",{name:n,message:m,email:currentUser?currentUser.email:""});document.getElementById("supMsg").value="";renderSupport();alert("تم إرسال رسالتك للدعم PRO ✅");}
+function renderSupport(){try{let el=document.getElementById("supportList");if(!el)return;el.innerHTML=supportMsgs.length?supportMsgs.map(s=>'<div class="card"><b>'+escapeHtml(s.name)+' <span class="verified">✓</span></b><p class="small">'+escapeHtml(s.message)+'</p><span class="small">'+escapeHtml(s.date||"")+'</span></div>').join(""):"<div class='card'><p class='small'>لا توجد رسائل بعد</p></div>";}catch(e){}}
+function saveProfile(){let first=document.getElementById("uFirst").value.trim();let last=document.getElementById("uLast").value.trim();let name=(first+" "+last).trim()||(currentUser?currentUser.name:"");let bio=document.getElementById("uBio").value.trim();let email=document.getElementById("uEmail").value.trim();let phone=document.getElementById("uPhone").value.trim();let city=document.getElementById("uCity").value.trim();if(!currentUser)currentUser={};currentUser=Object.assign({},currentUser,{first:first,last:last,name:name,bio:bio,email:email,phone:phone,city:city});safeSet("mch_session",JSON.stringify(currentUser));let users=getUsers();let idx=-1;for(var i=0;i<users.length;i++){if(users[i].email===currentUser.email||users[i].email===email){idx=i;break;}}if(idx>=0){users[idx]=Object.assign({},users[idx],{first:first,last:last,name:name,bio:bio,email:email,phone:phone,city:city,avatar:currentUser.avatar});saveUsers(users);}syncUserUI();renderProfile();alert("تم حفظ حسابك PRO ✅");}
+function saveProfilePhotos(){safeSet("mch_session",JSON.stringify(currentUser));closeEditProfile();syncUserUI();renderProfile();alert("تم حفظ التصاور PRO ✅");}
 function setProfileTab(tab){profileTab=tab;document.querySelectorAll(".profile-tabs button").forEach(b=>b.classList.remove("active"));let el=document.getElementById("tab-p-"+tab);if(el)el.classList.add("active");renderProfileContent();}
-function toggleFollowProfile(){
-  if(!currentUser) return;
-  let me=currentUser.email;
-  let idx=follows.indexOf(me);
-  if(idx>-1) follows.splice(idx,1); else follows.push(me);
-  safeSet("mch_follows",JSON.stringify(follows));
-  renderProfile();
-}
-function renderProfile(){
-try{
-if(window.__cu)currentUser=window.__cu;
-if(!currentUser){ document.getElementById("profileFullName").textContent="ضيف"; document.getElementById("profileBioText").textContent="—"; return; }
-document.getElementById("profileFullName").textContent=currentUser.name||"—";
-document.getElementById("profileBioText").textContent=currentUser.bio||"—";
-let av=document.getElementById("profileAvatar");av.innerHTML=currentUser.avatar?'<img src="'+currentUser.avatar+'">':escapeHtml((currentUser.name||"م")[0]);
-let infos=[];if(currentUser.city)infos.push("📍 "+currentUser.city);if(currentUser.phone)infos.push("📞 "+currentUser.phone);if(currentUser.email)infos.push("✉️ "+currentUser.email);
-document.getElementById("profileInfos").innerHTML=infos.map(s=>"<span>"+escapeHtml(s)+"</span>").join("");
-document.getElementById("uFirst").value=currentUser.first||"";document.getElementById("uLast").value=currentUser.last||"";document.getElementById("uBio").value=currentUser.bio||"";document.getElementById("uEmail").value=currentUser.email||"";document.getElementById("uPhone").value=currentUser.phone||"";document.getElementById("uCity").value=currentUser.city||"";
-let mine=projects.filter(p=>p.owner_email===currentUser.email);
-let photos=myMedia.filter(m=>m.type==="photo");let videos=myMedia.filter(m=>m.type==="video");let stories=myMedia.filter(m=>m.type==="story");
-document.getElementById("statProjects").textContent=mine.length;
-document.getElementById("statPhotos").textContent=photos.length;
-document.getElementById("statVideos").textContent=videos.length;
-document.getElementById("statStories").textContent=stories.length;
-document.getElementById("followersCount").textContent=follows.length+" متابع";
-document.getElementById("followingCount").textContent=follows.length+" متابعو";
-document.getElementById("followBtn").textContent=follows.indexOf(currentUser.email)>-1?"متابع ✅":"متابعة";
-renderProfileContent();
-}catch(e){}
-}
-function renderProfileContent(){
-try{
-let el=document.getElementById("profileContent");if(!el||!currentUser)return;
-if(profileTab==="projects"){let mine=projects.filter(p=>p.owner_email===currentUser.email);el.innerHTML=mine.length?mine.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"</p></div>";}
-if(profileTab==="photos"){let list=myMedia.filter(m=>m.type==="photo");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+"</b><img class='post-img' src='"+m.media+"'><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_photos")+"</p></div>";}
-if(profileTab==="videos"){let list=myMedia.filter(m=>m.type==="video");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+"</b><div class='video-box'><video controls src='"+m.media+"'></video></div><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_videos")+"</p></div>";}
-if(profileTab==="stories"){let list=myMedia.filter(m=>m.type==="story");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>✨ "+escapeHtml(m.title)+"</b>"+(m.media.indexOf("data:video")==0?'<div class="video-box"><video controls src="'+m.media+'"></video></div>':'<img class="post-img" src="'+m.media+'">')+"<p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_stories")+"</p></div>";}
-}catch(e){}
-}
-function publishMedia(){
-let title=document.getElementById("pubTitle").value.trim();let desc=document.getElementById("pubDesc").value.trim();let media=selectedPubMedia;
-if(!title)return alert("كتب عنوان");
-if(!media)return alert("ختار تصويرة ولا فيديو من تيليفونك");
-let type=selectedPubType;
-myMedia.unshift({id:"m"+Date.now(),type:type,title:title,desc:desc,media:media,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف"});
-safeSet("mch_my_media",JSON.stringify(myMedia));
-if(type!=="video"){projects.unshift({id:"local"+Date.now(),title:title,description:desc,category:"خدمات",city:currentUser?currentUser.city||"":"",owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف",image:media});safeSet("mch_projects",JSON.stringify(projects));}
-if(type==="video"){reels.unshift({title:title,desc:desc,user:currentUser?currentUser.name:"ضيف",video:media,img:CAT_IMGS["خدمات"]});safeSet("mch_reels",JSON.stringify(reels));}
-document.getElementById("pubTitle").value="";document.getElementById("pubDesc").value="";selectedPubMedia="";document.getElementById("pubPreview").style.display="none";document.getElementById("pubPreview").innerHTML="";
-renderProfile();renderFeed();renderReels();
-alert("تم النشر ✅");
-}
+function toggleFollowProfile(){if(!currentUser)return;let me=currentUser.email;let idx=follows.indexOf(me);if(idx>-1)follows.splice(idx,1);else follows.push(me);safeSet("mch_follows",JSON.stringify(follows));renderProfile();}
+function renderProfile(){try{if(window.__cu)currentUser=window.__cu;if(!currentUser){document.getElementById("profileFullName").textContent="ضيف";document.getElementById("profileBioText").textContent="—";return;}document.getElementById("profileFullName").innerHTML=escapeHtml(currentUser.name||"—")+' <span class="verified">✓</span>';document.getElementById("profileBioText").textContent=currentUser.bio||"—";let av=document.getElementById("profileAvatar");av.innerHTML=currentUser.avatar?'<img src="'+currentUser.avatar+'">':escapeHtml((currentUser.name||"م")[0]);let infos=[];if(currentUser.city)infos.push("📍 "+currentUser.city);if(currentUser.phone)infos.push("📞 "+currentUser.phone);if(currentUser.email)infos.push("✉️ "+currentUser.email);document.getElementById("profileInfos").innerHTML=infos.map(s=>"<span>"+escapeHtml(s)+"</span>").join("");document.getElementById("uFirst").value=currentUser.first||"";document.getElementById("uLast").value=currentUser.last||"";document.getElementById("uBio").value=currentUser.bio||"";document.getElementById("uEmail").value=currentUser.email||"";document.getElementById("uPhone").value=currentUser.phone||"";document.getElementById("uCity").value=currentUser.city||"";let mine=projects.filter(p=>p.owner_email===currentUser.email);let photos=myMedia.filter(m=>m.type==="photo");let videos=myMedia.filter(m=>m.type==="video");let stories=myMedia.filter(m=>m.type==="story");document.getElementById("statProjects").textContent=mine.length;document.getElementById("statPhotos").textContent=photos.length;document.getElementById("statVideos").textContent=videos.length;document.getElementById("statStories").textContent=stories.length;document.getElementById("followersCount").textContent=follows.length+" متابع";document.getElementById("followingCount").textContent=follows.length+" متابعو";document.getElementById("followBtn").textContent=follows.indexOf(currentUser.email)>-1?"متابع ✅":"متابعة";renderProfileContent();}catch(e){}}
+function renderProfileContent(){try{let el=document.getElementById("profileContent");if(!el||!currentUser)return;if(profileTab==="projects"){let mine=projects.filter(p=>p.owner_email===currentUser.email);el.innerHTML=mine.length?mine.map(postCard).join(""):"<div class='card'><p class='small'>"+tr("no_projects")+"</p></div>";}if(profileTab==="photos"){let list=myMedia.filter(m=>m.type==="photo");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+" <span class='verified'>✓</span></b><img class='post-img' src='"+m.media+"'><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_photos")+"</p></div>";}if(profileTab==="videos"){let list=myMedia.filter(m=>m.type==="video");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>"+escapeHtml(m.title)+"</b><div class='video-box'><video controls src='"+m.media+"'></video></div><p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_videos")+"</p></div>";}if(profileTab==="stories"){let list=myMedia.filter(m=>m.type==="story");el.innerHTML=list.length?list.map(m=>"<div class='card'><b>✨ "+escapeHtml(m.title)+"</b>"+(m.media.indexOf("data:video")==0?'<div class="video-box"><video controls src="'+m.media+'"></video></div>':'<img class="post-img" src="'+m.media+'">')+"<p class='small'>"+escapeHtml(m.desc||"")+"</p></div>").join(""):"<div class='card'><p class='small'>"+tr("no_stories")+"</p></div>";}}catch(e){}}
+function publishMedia(){let title=document.getElementById("pubTitle").value.trim();let desc=document.getElementById("pubDesc").value.trim();let media=selectedPubMedia;if(!title)return alert("كتب عنوان");if(!media)return alert("ختار تصويرة ولا فيديو من تيليفونك");let type=selectedPubType;myMedia.unshift({id:"m"+Date.now(),type:type,title:title,desc:desc,media:media,owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف"});safeSet("mch_my_media",JSON.stringify(myMedia));if(type!=="video"){projects.unshift({id:"local"+Date.now(),title:title,description:desc,category:"خدمات",city:currentUser?currentUser.city||"":"",owner_email:currentUser?currentUser.email:"",owner_name:currentUser?currentUser.name:"ضيف",image:media});safeSet("mch_projects",JSON.stringify(projects));}if(type==="video"){reels.unshift({title:title,desc:desc,user:currentUser?currentUser.name:"ضيف",video:media,img:CAT_IMGS["خدمات"]});safeSet("mch_reels",JSON.stringify(reels));}document.getElementById("pubTitle").value="";document.getElementById("pubDesc").value="";selectedPubMedia="";document.getElementById("pubPreview").style.display="none";document.getElementById("pubPreview").innerHTML="";renderProfile();renderFeed();renderReels();alert("تم النشر PRO ✅");}
 function loadAdmin(){try{let el=document.getElementById("adminList");if(!el)return;el.innerHTML=projects.map(p=>'<div class="card">'+escapeHtml(p.title)+' - '+escapeHtml(p.owner_name||"")+' <button type="button" class="btn" style="width:auto;padding:8px 14px;margin-top:8px" onclick="deleteProj(\''+p.id+'\')">'+tr("delete")+'</button></div>').join("")||tr("no_projects");let sup=document.getElementById("adminSupport");if(sup)sup.innerHTML=supportMsgs.map(s=>'<div class="card"><b>'+escapeHtml(s.name)+'</b><p class="small">'+escapeHtml(s.message)+'</p></div>').join("")||"لا توجد رسائل";}catch(e){}}
 function deleteProj(id){if(!confirm("حذف؟"))return;projects=projects.filter(p=>String(p.id)!==String(id));safeSet("mch_projects",JSON.stringify(projects));loadData();loadAdmin();}
-function saveLimits(){alert("تم ✅");}
+function saveLimits(){alert("تم PRO ✅");}
 var _logo=document.getElementById("logoBtn");if(_logo)_logo.addEventListener("click",()=>{clicks++;if(clicks>=5){clicks=0;document.getElementById("pinModal").classList.add("show");}setTimeout(()=>clicks=0,2000);});
 function checkPin(){if(document.getElementById("pinInput").value==="1234"){document.getElementById("pinModal").classList.remove("show");showSection("admin");}else alert("رمز خاطئ");}
-document.addEventListener("DOMContentLoaded",function(){
-var b1=document.getElementById("btnLogin");if(b1)b1.addEventListener("click",function(){window.doLogin();});
-var b2=document.getElementById("btnRegister");if(b2)b2.addEventListener("click",function(){window.doRegister();});
-var rf=document.getElementById("regFirst");if(rf)rf.addEventListener("input",function(){var f=document.getElementById("regFirst").value.trim();var l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();});
-var rl=document.getElementById("regLast");if(rl)rl.addEventListener("input",function(){var f=document.getElementById("regFirst").value.trim();var l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();});
-});
-try{
-var _s=safeJSON("mch_session",null);
-if(_s){window.__cu=_s;currentUser=_s;window.enterApp(_s);}
-else{document.getElementById("authScreen").style.display="flex";document.getElementById("appScreen").style.display="none";}
-}catch(e){document.getElementById("authScreen").style.display="flex";}
+document.addEventListener("DOMContentLoaded",function(){var b1=document.getElementById("btnLogin");if(b1)b1.addEventListener("click",function(){window.doLogin();});var b2=document.getElementById("btnRegister");if(b2)b2.addEventListener("click",function(){window.doRegister();});var rf=document.getElementById("regFirst");if(rf)rf.addEventListener("input",function(){var f=document.getElementById("regFirst").value.trim();var l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();});var rl=document.getElementById("regLast");if(rl)rl.addEventListener("input",function(){var f=document.getElementById("regFirst").value.trim();var l=document.getElementById("regLast").value.trim();document.getElementById("regName").value=(f+" "+l).trim();});});
+try{var _s=safeJSON("mch_session",null);if(_s){window.__cu=_s;currentUser=_s;window.enterApp(_s);}else{document.getElementById("authScreen").style.display="flex";document.getElementById("appScreen").style.display="none";}}catch(e){document.getElementById("authScreen").style.display="flex";}
 </script>
 </body>
 </html>
