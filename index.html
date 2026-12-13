@@ -97,3 +97,5 @@ var _logo=document.getElementById("logoBtn");if(_logo)_logo.addEventListener("cl
 function checkPin(){if(document.getElementById("pinInput").value===(devSettings.pin||"1234")){document.getElementById("pinModal").classList.remove("show");showSection("admin")}else alert("رمز خاطئ")}
 try{var _s=J("mch_session",null);if(_s){currentUser=_s;enterApp(_s)}else{document.getElementById("authScreen").style.display="flex";document.getElementById("appScreen").style.display="none"}}catch(e){document.getElementById("authScreen").style.display="flex"}
 </script>
+</body>
+</html>
