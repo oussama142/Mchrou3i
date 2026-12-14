@@ -30,7 +30,32 @@ input,textarea,select{width:100%;padding:13px;border:1.5px solid #E4E6EB;border-
 </style></head>
 <body><div id="toast"></div>
 <div class="splash" id="splash"><div class="splashLogo" id="splashLogo"><div class="splashBadge" id="splashBadge">0</div><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div><h1 style="font-size:34px;margin-top:16px">Mchrou3i</h1><p style="opacity:.8;margin-top:6px">MEIN PROJEKT • <span id="splashCount">0</span> LOGO</p><div class="splashBar"><div id="splashBarFill"></div></div></div>
-<div class="welcome" id="welcome"><div class="welcomeSlide active"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w1">Mchrou3i</h2><p data-i18n="w1s">مركز التواصل و المشاريع</p></div></div><div class="welcomeSlide"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w2">مشاريع</h2><p data-i18n="w2s">مشاريع ، فيديوهات ، سطوريات</p></div></div><div class="welcomeSlide"><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w3">تواصل</h2><p data-i18n="w3s">محادثات ، مجموعات ، سوق</p></div></div><div class="welcomeDots"><i class="on"></i><i></i><i></i></div><div class="welcomeBtns"><button class="btn out" id="btnWelcomeSkip" data-i18n="skip">تخطي</button><button class="btn gold" id="btnWelcomeNext" data-i18n="next">التالي ›</button></div></div>
+<script>
+(function(){
+  var bar = document.getElementById('splashBarFill');
+  var p = 0;
+  var iv = setInterval(function(){
+    p += 15;
+    if(p > 100) p = 100;
+    if(bar) bar.style.width = p + '%';
+    if(p >= 100){
+      clearInterval(iv);
+      setTimeout(function(){
+        var s = document.getElementById('splash');
+        if(s) s.classList.add('hide');
+        setTimeout(function(){ if(s) s.style.display = 'none'; }, 600);
+        var seen = null;
+        try{ seen = localStorage.getItem('mch_welcome4003'); }catch(e){}
+        if(!seen){
+          var w = document.getElementById('welcome');
+          if(w) w.classList.add('show');
+        }
+      }, 300);
+    }
+  }, 100);
+})();
+</script>
+  <div class="welcome" id="welcome"><div class="welcomeSlide active"><img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w1">Mchrou3i</h2><p data-i18n="w1s">مركز التواصل و المشاريع</p></div></div><div class="welcomeSlide"><img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w2">مشاريع</h2><p data-i18n="w2s">مشاريع ، فيديوهات ، سطوريات</p></div></div><div class="welcomeSlide"><img src="https://images.unsplash.com/photo-1500937386664-56d1dfef3854?w=800&q=80"><div class="welcomeContent"><h2 data-i18n="w3">تواصل</h2><p data-i18n="w3s">محادثات ، مجموعات ، سوق</p></div></div><div class="welcomeDots"><i class="on"></i><i></i><i></i></div><div class="welcomeBtns"><button class="btn out" id="btnWelcomeSkip" data-i18n="skip">تخطي</button><button class="btn gold" id="btnWelcomeNext" data-i18n="next">التالي ›</button></div></div>
 <div id="authScreen" class="auth"><div class="authc"><div class="authTop"><span>Mchrou3i ↑</span></div>
 <div class="alogoBig" id="authLogo"><div class="logoBadge" id="authLogoBadge">0</div><b>M<i>↑</i></b><small>MEIN PROJEKT</small></div>
 <h1 style="font-size:26px">Mchrou3i</h1>
