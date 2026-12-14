@@ -56,10 +56,9 @@ input,textarea,select{width:100%;padding:13px;border:1.5px solid #E4E6EB;border-
 <div class="modal" id="editModal"><div><h2>✏️ تعديل</h2><input id="editTitle" placeholder="عنوان"><textarea id="editDesc" placeholder="وصف"></textarea><button class="btn green" id="btnSaveEdit">حفظ التعديل</button><button class="btn out" onclick="document.getElementById('editModal').classList.remove('show')" style="margin-top:8px">إلغاء</button></div></div>
 <div class="modal" id="forgotModal"><div><h2>هل نسيت كلمة السر؟</h2><input id="forgotEmail" placeholder="البريد"><input id="forgotNewPass" type="password" placeholder="كلمة السر الجديدة"><button class="btn green" id="btnDoForgot">تبديل</button><button class="btn out" id="btnCloseForgot" style="margin-top:8px">إلغاء</button></div></div>
 <div class="modal" id="devPinModal"><div><h2>🛠️ لوحة المطور</h2><input id="devPinInput" type="password" placeholder="PIN"><button class="btn green" id="btnDevPinOk">دخول</button><button class="btn out" id="btnCloseDevPin" style="margin-top:8px">إلغاء</button></div></div>
-<div class="modal" id="devModal"><div><div style="display:flex;justify-content:space-between"><h2>🛠️ لوحة المطور</h2><button id="btnCloseDev" style="border:0;background:none;font-size:20px">✕</button></div><div class="devTab"><button data-devtab="stats" class="on">إحصائيات</button><button data-devtab="users">مستخدمون</button><button data-devtab="projects">مشاريع</button><button data-devtab="support">دعم</button></div><div id="devContent"></div><div style="display:flex;gap:6px;margin-top:10px;flex-wrap:wrap"><button class="btn small" id="btnDevExport">تصدير</button><button class="btn small out" id="btnDevBackup">نسخ احتياطي</button><button class="btn small red" id="btnDevClearAll">مسح الكل</button></div></div></div>
-<script>
-const SUPABASE_URL = "حط هنا Project URL ديالك";
-const SUPABASE_KEY = "حط هنا anon key ديالك";
+<div class="modal" id="devModal"><div><div
+const SUPABASE_URL = "حط هنا Project URL";
+const SUPABASE_KEY = "حط هنا anon key";
 function supaOn(){return SUPABASE_URL.indexOf("http")===0 && SUPABASE_KEY.length>20}
 async function dbSave(table,data){if(!supaOn())return null;try{let r=await fetch(SUPABASE_URL+"/rest/v1/"+table,{method:"POST",headers:{"apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY,"Content-Type":"application/json","Prefer":"return=representation"},body:JSON.stringify(data)});return await r.json()}catch(e){return null}}
 async function dbGetAll(table){if(!supaOn())return null;try{let r=await fetch(SUPABASE_URL+"/rest/v1/"+table+"?select=*&order=created_at.desc",{headers:{"apikey":SUPABASE_KEY,"Authorization":"Bearer "+SUPABASE_KEY}});let j=await r.json();return Array.isArray(j)?j:null}catch(e){return null}}
